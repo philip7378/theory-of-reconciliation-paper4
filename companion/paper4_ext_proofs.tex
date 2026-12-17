@@ -1,0 +1,428 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,bm}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage[
+  colorlinks=true,
+  linkcolor=blue,
+  citecolor=darkgray,
+  urlcolor=blue,
+  bookmarks=true,
+  bookmarksnumbered=true,
+  unicode=true,
+  pdftitle={The Theory of Reconciliation (Part I, Paper IV Companion): PR-P4-EXT Drive-Free Dynamics, No-Go XIV, and Quiet-Vacuum Coupling},
+  pdfauthor={Philip D. Efiong},
+  pdfsubject={Companion Proof Note to The Theory of Reconciliation, Part I: Algebraic Reconciliation, Paper IV (Revision v2.1)}
+]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\widowpenalty=10000
+\clubpenalty=10000
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem*{remark}{Scope Fence}
+
+\newcommand{\E}[1]{{\mdseries\textsc{E#1}}}
+\newcommand{\Mhat}{\hat{M}}
+\newcommand{\Hland}{H_{\mathrm{land}}}
+\newcommand{\Hcurr}{H_{\mathrm{curr}}}
+\newcommand{\Lamloc}{\hat{\Lambda}_G^{\mathrm{loc}}}
+\newcommand{\Dcov}{\mathcal{D}_{\mathrm{cov3}}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\cert}[1]{\texttt{#1}}
+\pdfstringdefDisableCommands{\def\E#1{E#1}\def\cert#1{#1}}
+
+\begin{document}
+\title{\bfseries Drive-Free Reconciliation Dynamics ($H \equiv 0$), No-Go~XIV,\\
+and Quiet-Vacuum Locally Triggered Coupling:\\[4pt]
+{\large Complete \texttt{PR-P4-EXT} Pure-CPU Verification Dossier and Cross-Paper Errata}\\[4pt]
+\normalsize\normalfont Companion Proof Note to \emph{The Theory of Reconciliation}, Part~I: \emph{Algebraic Reconciliation}, Paper~IV (Revision~v2.1)}
+\author{Philip D. Efiong}
+\date{December 2026\\[4pt]
+{\small ORCID: \href{https://orcid.org/0009-0001-8613-7969}{\texttt{0009-0001-8613-7969}}
+\quad$\cdot$\quad
+DOI: \href{https://doi.org/10.5281/zenodo.25328722}{\texttt{10.5281/zenodo.25328722}}}}
+\maketitle
+
+\begin{abstract}
+\noindent
+This standalone companion proof note records the complete symbolic derivations, basis-independent proofs, 6-graph spectroscopy tables, linear and nonlinear locally triggered coupling results, and cross-paper errata of Pre-Registration~\texttt{PR-P4-EXT} supporting Paper~IV (Revision~v2.1) of \emph{The Theory of Reconciliation} (Part~I: \emph{Algebraic Reconciliation}). All acceptance criteria and decision rules were SHA-256 locked prior to execution, leaving published Papers~I--III (DOIs~\texttt{10.5281/zenodo.24982546}, \texttt{10.5281/zenodo.25139844}, \texttt{10.5281/zenodo.25290741}) and immutable seal tag \texttt{part1-v2.0-seal} untouched. Three pure-CPU gates pass at machine precision ($10^{-16}$--$10^{-14}$):
+\textbf{(1) Block~\texttt{P4-D1} (\S\ref{sec:d1}, \E4{}/\E3{}):} exact symbolic $\mathbb{Q}$-arithmetic proves the 4-term Baker--Campbell--Hausdorff effective Hamiltonian $H_{\mathrm{bch}} := H_{\mathrm{eff}}(\tfrac{1}{2}[\mathcal{D}_1,\mathcal{D}_0])$ generated purely by causal ordering of two overlapping $H\equiv 0$ \texttt{cov3} bonds (zero symbolic residual; $\|H_{\mathrm{bch}}\|_F^2 = 8{,}095{,}145 / 272{,}097{,}792 \approx 0.029751$, $\|H_{\mathrm{bch}}\|_F \approx 0.172484$, exact $\chi_{012}$ overlap $-\sqrt{28{,}920{,}125 / 38{,}856{,}696} \approx -0.862715$), proves exact cancellation $[\mathcal{D}_1,\mathcal{D}_0](\mathcal{B}(K_3)) \equiv 0$, and certifies indefinite Hall--Cresser--Li--Andersson traceless-Choi Kossakowski spectra ($[-0.708138,+0.708138]$) and clean principal-branch \texttt{logm} across $\tau\in[0.05, 2.0]$;
+\textbf{(2) Block~\texttt{P4-D2} (\S\ref{sec:d2}, \E4{}/\E3{}):} basis-independent \textbf{No-Go~XIV} (\E4{}, extending Paper~II Companion's No-Gos~IX--XIII ledger) proves $\langle\chi_{ijk}\rangle_{\mathrm{NESS}} \equiv 0$ under every pure-$H\equiv 0$ \texttt{cov3} schedule and every $\Theta$-odd linear drive ($H_{\mathrm{curr}}$) despite permanently broken occurrence-order chirality ($\|\bar{\rho}_{\mathrm{fwd}}-\bar{\rho}_{\mathrm{rev}}\|_{\mathrm{HS}} = 0.0143$--$0.1008$), while 6-graph exact spectroscopy through \texttt{star\_N4+tail(2)} ($N=6, \dim 4{,}213$, exact dynamical $F=2.812750$) and \texttt{TRI\_7} ($N=7, \dim 30{,}537$) establishes the \E3{} \emph{Finite-Graph Overdamping Bound} $\max Q_{\mathrm{slow}} = 0.268722 < 1$; and
+\textbf{(3) Block~\texttt{P4-D3} (\S\ref{sec:d3}, \E4{}/\E3{}):} the linear \textbf{Silent-Vacuum Lemma} (\E4{}, $\|H_{\mathrm{sand}}P_{K_N}\|_F \le 3.16\times 10^{-15}$ on $P_3$--$P_5$) certifies strictly 3-site burden-sandwiched linear GKSL couplings ($r=1$) with $0.00\%$ idle vacuum heating that inject coherent Lie flux across all 3 tail bonds of \texttt{star\_N4+tail(3)} ($N=7$), lift outer tail ratios from $0.4092$ to $0.5967$ (native) and $0.7216$ (\texttt{XXX}), and cross into underdamped linear propagation ($N=5$ $Q_{\mathrm{slow}} = 1.6794 > 1$, vs.\ $Q_{\mathrm{slow}}=3.4424$ and sub-Poissonian $F=0.9355$ for core-only $\Hcurr$), separated strictly from the fenced nonlinear trigger $r_b = \alpha M_b(\rho^*)$ (\texttt{P4-D3b}, $16/16$ converged to $\le 5.02\times 10^{-14}$). Section~\ref{sec:errata} logs a transparent cross-paper errata note on Paper~III Companion Table~1 ($5/3 \to 221/127$ on $K_4$).
+\end{abstract}
+
+\tableofcontents
+\medskip
+
+% =========================================================================
+\section{Pre-Registration Governance, Series Bridges, and Dynamical Fano Formula}
+\label{sec:gov}
+% =========================================================================
+
+All mathematical hypotheses, graph edge lists, solver tolerances, and pass/fail gates were frozen prior to running any computation in \texttt{PreRegistration\_\allowbreak PR\_\allowbreak P4\_\allowbreak EXT.md}:
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+\item \textbf{Locked Pre-Registration SHA-256 (\texttt{PreRegistration\_PR\_P4\_EXT.md}):}\\
+\texttt{\footnotesize bf1a1f34525640ddfbe4a80ba2f588ceb362cede876f687fcd21c37f042be735}.
+\item \textbf{Certified Pure-CPU Result Archives (\texttt{float64}/\texttt{complex128} \& exact SymPy $\mathbb{Q}$):}
+  \begin{itemize}[leftmargin=1.4em,nosep]
+  \item \texttt{data/pr\_p4\_ext\_d1\_results.json} (\texttt{GATE D1: PASS}):\\
+  \texttt{\footnotesize 6e6047b8beb3251327bd602a219debe97772213e8ed21e6fed885caeecda4fe0}
+  \item \texttt{data/pr\_p4\_ext\_d2\_results.json} (\texttt{GATE D2: PASS}):\\
+  \texttt{\footnotesize 810d2aa3de85742a5416b6cfd8b4055ba31cb217d7785993e3f9e55fba9eea65}
+  \item \texttt{data/pr\_p4\_ext\_d3\_results.json} (\texttt{GATE D3: PASS}):\\
+  \texttt{\footnotesize 7e8925989e6c11cf107989f09e3bb2a9e6edc95c6175222b9cd61b1d3eab6430}
+  \end{itemize}
+\item \textbf{Non-Modification Guarantee:} Published Paper~I (\texttt{10.5281/\allowbreak zenodo.24982546}), Paper~II (\texttt{10.5281/\allowbreak zenodo.25139844}), Paper~III (\texttt{10.5281/\allowbreak zenodo.25290741}), the frozen pre-registration \texttt{PREREGISTRATION\_\allowbreak PAPER4.md}, \texttt{Rcf-document @ 505d269}, \texttt{artifacts- @ d482627}, and all prior \texttt{Rcf-Theory} release tags remain 100\% untouched.
+\end{itemize}
+
+\paragraph{Binding Series Bridges (\cert{r8.5} Metric Split, Vocabulary Bridge~A9, \& ``The Past Is Not a Location'').}
+Synchronizing with Paper~II~\S5.2--\S5.3 \cite{PaperII}, Paper~III~\S1.6 \cite{PaperIII}, and Paper~IV~\S1.2 \cite{PaperIV}:
+(i)~$g_{\mathrm{cov}}$ designates the internal single-site covariance metric ($L_* \approx 0.993848$), whereas $S = D\Gamma D$ ($D_{\mathrm{scale}} = 2.383511$) designates \emph{the Spatial Scaling Metric};
+(ii)~burden $\Mhat_G = \sum_b P_b^{(2)}$ is strictly a link-disagreement measure and per-bond budget balance ($M_b = W_b + J_b$), never a fluid; $K_G = \ker\Mhat_G$ is the zero-burden configuration set (structurally blocked on $z\ge 3$ graphs, never ``emptied'' as a spatial container); and
+(iii)~``the past'' is a completed irreversible occurrence ordering, never a stored spatial location (Paper~III~\S1.6).
+
+\paragraph{Inline Dynamical Jump-Counting Fano Factor and Analytic Validation.}
+Let $\mathcal{J}_{\mathrm{tot}}(\rho) := \sum_{b\in E}\sum_{q=1}^3 L_{b,q}\rho L_{b,q}^\dagger$ denote the total \texttt{cov3} jump superoperator, with stationary jump rate $\bar{M}_G = \Tr(\mathcal{J}_{\mathrm{tot}}(\rho^*)) = \Tr(\Mhat_G\rho^*)$ and $\mathcal{L}(\rho^*) = 0$. The asymptotic jump-counting Mandel/Fano factor of total reconciliation events $N_T$ is
+\begin{equation}
+\label{eq:fano-def}
+F \;:=\; \lim_{T\to\infty}\frac{\Var(N_T)}{\langle N_T\rangle}
+  \;=\; 1 \;-\; \frac{2}{\bar{M}_G}\Tr\!\Bigl(\mathcal{J}_{\mathrm{tot}}\,\mathcal{L}_{\mathrm{MP}}^{-1}\bigl(\mathcal{J}_{\mathrm{tot}}(\rho^*) - \bar{M}_G\,\rho^*\bigr)\Bigr),
+\end{equation}
+where $\mathcal{L}_{\mathrm{MP}}^{-1}$ is the Drazin/Moore--Penrose pseudoinverse restricted to the traceless subspace $\Tr X = 0$ (so $-\mathcal{L}_{\mathrm{MP}}^{-1}$ represents $\int_0^\infty e^{t\mathcal{L}}dt$). This dynamical full-counting-statistics observable is strictly distinct from the static operator variance ratio $\Var_{\rho^*}(\Mhat_G)/\bar{M}_G$. Prior to running Blocks~\texttt{P4-D2} and~\texttt{P4-D3}, the exact resolvent solver was validated on the standard coherently driven 2-level resonance-fluorescence system ($\Omega = 1.7$, $\gamma = 1.3$):
+\[
+  F_{\mathrm{analytic}} = 1 - \frac{6\Omega^2\gamma^2}{(2\Omega^2 + \gamma^2)^2} = 0.4748364273694511,
+  \qquad
+  F_{\mathrm{resolvent}} = 0.4748364273694509,
+\]
+matching the exact formula to $|\Delta F| = 2.22\times 10^{-16}$ and matching independent tilted-Liouvillian $\mathcal{L}(\chi) = \mathcal{L}_0 + e^\chi\mathcal{J}$ finite-difference cumulants ($F_{\mathrm{tilted}} = 0.474836474195$) to $4.68\times 10^{-8}$.
+
+% =========================================================================
+\section{Block \texttt{P4-D1}: Exact \texorpdfstring{$\mathbb{Q}$}{Q} Sequential BCH Effective Hamiltonian and Indefinite Kossakowski Analysis (\E4{}/\E3{})}
+\label{sec:d1}
+% =========================================================================
+
+On a 3-site two-bond segment $P_3 = (0,1,2)$ with bonds $b=0:(0,1)$ and $b=1:(1,2)$ ($\dim\mathcal{H} = 27$), each single-bond \texttt{cov3} generator $\mathcal{D}_b(\rho) = \sum_q L_{b,q}\rho L_{b,q}^\dagger - \tfrac{1}{2}\{P_b^{(2)},\rho\}$ has strictly zero canonical GKS coherent part ($H_{\mathrm{eff}}(\mathcal{D}_b) \equiv 0$). Following Hall, Cresser, Li, and Andersson~\cite{Hall2014}, any trace-preserving Hermiticity-preserving superoperator $\mathcal{L}$ on $\mathbb{C}^{d\times d}$ admits a unique traceless canonical effective Hamiltonian $H_{\mathrm{eff}}(\mathcal{L})$ and traceless-Choi Kossakowski projection $K_{\mathrm{traceless}}(\mathcal{L})$:
+\begin{align}
+\label{eq:gks-canon}
+Q(\mathcal{L}) &:= \frac{1}{d}\sum_{i,j=1}^d \mathcal{L}\bigl(|i\rangle\langle j|\bigr)\,|j\rangle\langle i|,
+\qquad
+H_{\mathrm{eff}}(\mathcal{L}) := \frac{\mathrm{i}}{2}\bigl(Q(\mathcal{L}) - Q(\mathcal{L})^\dagger\bigr), \\
+\label{eq:koss-proj}
+J(\mathcal{L}) &:= \sum_{i,j=1}^d \mathcal{L}\bigl(|i\rangle\langle j|\bigr)\otimes |i\rangle\langle j|,
+\qquad
+K_{\mathrm{traceless}}(\mathcal{L}) := P_\perp\, J(\mathcal{L})\, P_\perp,
+\qquad
+P_\perp := \mathbb{I}_{d^2} - |\Omega\rangle\langle\Omega|,
+\end{align}
+where $|\Omega\rangle := \tfrac{1}{\sqrt{d}}\sum_{i=1}^d |i\rangle\otimes|i\rangle$ (so $J(\mathcal{L})_{(a,i),(b,j)} = \langle a|\mathcal{L}(|i\rangle\langle j|)|b\rangle$). A generator $\mathcal{L}$ is Markovian (GKSL / CP-divisible) if and only if $K_{\mathrm{traceless}}(\mathcal{L}) \succeq 0$.
+
+\begin{theorem}[Exact $\mathbb{Q}$ Sequential Pure-\texttt{cov3} BCH Effective Hamiltonian, \E4{}]
+\label{thm:bch}
+For two overlapping \texttt{cov3} bonds $0=(0,1)$ and $1=(1,2)$ on $P_3$ ($H\equiv 0$), let $\mathcal{C}_{10} := \tfrac{1}{2}[\mathcal{D}_1,\mathcal{D}_0]$ be the leading Baker--Campbell--Hausdorff term of $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$. In exact symbolic $\mathbb{Q}$-arithmetic (SymPy runtime $57.87\,$s, residual identically $0$):
+\begin{enumerate}[leftmargin=1.6em,nosep]
+\item \textbf{Exact 4-Term Projection Identity:}
+\begin{equation}
+\label{eq:bch-exact}
+H_{\mathrm{bch}} := H_{\mathrm{eff}}(\mathcal{C}_{10})
+  = \frac{673}{5184}\,\mathrm{i}\bigl[P_1^{(2)}, P_0^{(2)}\bigr]
+  + \frac{275}{46656}\,\mathrm{i}\Bigl(\bigl[P_1^{(1)}, P_0^{(2)}\bigr] + \bigl[P_1^{(2)}, P_0^{(1)}\bigr]\Bigr)
+  + \frac{125}{46656}\,\mathrm{i}\bigl[P_1^{(1)}, P_0^{(1)}\bigr].
+\end{equation}
+\item \textbf{Exact Norm and Scalar Spin-Chirality Overlap:}
+\begin{equation}
+\|H_{\mathrm{bch}}\|_F^2 = \frac{8{,}095{,}145}{272{,}097{,}792} \approx 0.02975087,
+\qquad
+\|H_{\mathrm{bch}}\|_F \approx 0.17248439,
+\end{equation}
+while with $\chi_{012} := \mathbf{S}_0 \cdot (\mathbf{S}_1 \times \mathbf{S}_2)$ ($\|\chi_{012}\|_F^2 = 48$) and $\Tr(\chi_{012} H_{\mathrm{bch}}) = -\tfrac{12{,}025}{11{,}664}$, the normalized overlap satisfies
+\begin{equation}
+\frac{\bigl(\Tr(\chi_{012}H_{\mathrm{bch}})\bigr)^2}{\|\chi_{012}\|_F^2\,\|H_{\mathrm{bch}}\|_F^2}
+  = \frac{28{,}920{,}125}{38{,}856{,}696}
+  \quad\Longrightarrow\quad
+\mathrm{ov}(\chi_{012}, H_{\mathrm{bch}}) = -0.86271460 \;\;(86.3\%).
+\end{equation}
+\item \textbf{Symmetries and Exact $K_3$ Cancellation Fence:} $H_{\mathrm{bch}}$ reverses sign under causal-order exchange ($0\leftrightarrow 1$) and is strictly $\Theta$-odd ($\Theta(H_{\mathrm{bch}}) = -H_{\mathrm{bch}}$, so $-\mathrm{i}[H_{\mathrm{bch}},\cdot]$ is $\Theta$-even, consistent with Paper~II No-Go~X). Although $H_{\mathrm{bch}}$ alone has a non-zero off-kernel exit component $\|(I - P_{K_3})H_{\mathrm{bch}}P_{K_3}\|_F^2 = \tfrac{15{,}625}{714{,}256{,}704}$ ($\|...\|_F = 4.677167\times 10^{-3}$, with $P_{K_3}H_{\mathrm{bch}}P_{K_3} = 0$), the full commutator vanishes identically on the entire 16-dimensional kernel operator algebra: $[\mathcal{D}_1,\mathcal{D}_0](\mathcal{B}(K_3)) \equiv 0$.
+\end{enumerate}
+\end{theorem}
+
+\begin{remark}[Indefinite Kossakowski Spectrum \& Finite-$\tau$ Principal Branch]
+Whereas a single bond $\mathcal{D}_0$ is strictly GKSL ($K_{\mathrm{traceless}}(\mathcal{D}_0) \in [-3.49\times 10^{-15},\, 5.0]$), the BCH commutator $\mathcal{C}_{10}$ has symmetric indefinite traceless-Choi spectrum $[-0.708138, +0.708138]$ (Choi Hermiticity error $1.74\times 10^{-16}$). Table~\ref{tab:d1-tau} certifies the exact finite-step effective generator $\mathcal{L}_{\mathrm{eff}}(\tau) := \tfrac{1}{\tau}\ln(e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0})$ across $\tau\in[0.05, 2.0]$: all 729 eigenvalues of $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$ remain strictly positive real (zero branch-cut ambiguity), $\|H_{\mathrm{eff}}(\tau)\|_F = \tau\|H_{\mathrm{bch}}\|_F + O(\tau^3)$, and $\lambda_{\min}(K_{\mathrm{traceless}}) < 0$ for every $\tau > 0$ (confirming $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$ is a CP map that is not divisible into a single time-independent Markovian Lindbladian).
+\end{remark}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Block~\texttt{P4-D1} finite-$\tau$ principal-branch logarithm audit of $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$ on $P_3$ ($\dim\mathcal{H}^2 = 729$, \texttt{pr\_p4\_ext\_d1\_results.json}).}
+\label{tab:d1-tau}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+$\tau$ & Neg.\ Eigs & $\min\mathrm{Re}(\mu)$ & $\max|\arg\mu|$ (rad) & $\|\exp(\tau\mathcal{L}_{\mathrm{eff}})-\Phi_\tau\|_F$ & $\|H_{\mathrm{eff}}(\tau)\|_F$ & $\frac{\|H_{\mathrm{eff}}\|_F}{\tau\|H_{\mathrm{bch}}\|_F}$ & $\lambda_{\min}(K_{\mathrm{tr}})$ \\
+\midrule
+$0.05$ & $0$ & $0.904837$ & $4.63\times 10^{-15}$ & $1.40\times 10^{-13}$ & $0.008624$ & $1.000020$ & $-0.025864$ \\
+$0.10$ & $0$ & $0.818731$ & $1.68\times 10^{-15}$ & $1.23\times 10^{-13}$ & $0.017250$ & $1.000078$ & $-0.051692$ \\
+$0.20$ & $0$ & $0.670320$ & $3.57\times 10^{-15}$ & $1.22\times 10^{-13}$ & $0.034508$ & $1.000312$ & $-0.103284$ \\
+$0.50$ & $0$ & $0.367879$ & $1.96\times 10^{-15}$ & $8.85\times 10^{-14}$ & $0.086409$ & $1.001938$ & $-0.258295$ \\
+$1.00$ & $0$ & $0.135335$ & $3.79\times 10^{-15}$ & $7.72\times 10^{-14}$ & $0.173795$ & $1.007599$ & $-0.522400$ \\
+$2.00$ & $0$ & $0.018316$ & $6.58\times 10^{-14}$ & $5.44\times 10^{-14}$ & $0.354623$ & $1.027986$ & $-1.108673$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% =========================================================================
+\section{Block \texttt{P4-D2}: Formal No-Go~XIV (\E4{}) and 6-Graph \texorpdfstring{$H \equiv 0$}{H = 0} Spectroscopy (\E3{})}
+\label{sec:d2}
+% =========================================================================
+
+\subsection{Basis-Independent No-Go~XIV (\texorpdfstring{$\Theta$}{Theta}-Parity Spin-Chirality Wall, \E4{})}
+
+Continuing Paper~II Companion's obstruction ledger (No-Gos~IX--XIII~\cite{PaperII}), define basis-independent spin time-reversal on $(\mathbb{C}^3)^{\otimes N}$ by the anti-unitary involution $\Theta(A) := U_T A^* U_T^\dagger$ with $U_T := \bigotimes_{i=1}^N e^{-\mathrm{i}\pi S_i^y}$ (which maps $\mathbf{S}_i \mapsto -\mathbf{S}_i$ in any basis, avoiding reliance on any real-matrix basis choice).
+
+\begin{theorem}[No-Go~XIV: $\Theta$-Parity Spin-Chirality Wall, \E4{}]
+\label{thm:nogo-xiv}
+Every bond \texttt{cov3} dissipator $\mathcal{D}_b$ is strictly $\Theta$-even ($\mathcal{D}_b\circ\Theta = \Theta\circ\mathcal{D}_b$; verified numerically to Frobenius residual $3.81\times 10^{-15}$), while every 3-site scalar spin chirality operator $\chi_{ijk} := \mathbf{S}_i\cdot(\mathbf{S}_j\times\mathbf{S}_k)$ is strictly $\Theta$-odd ($\Theta(\chi_{ijk}) = -\chi_{ijk}$; residual $0.0$). Consequently:
+\begin{enumerate}[leftmargin=1.6em,nosep]
+\item Any finite composition $\Phi$ of pure-$H\equiv 0$ \texttt{cov3} maps---synchronous $e^{t\sum_b\mathcal{D}_b}$, periodic sequential $\prod_{b=m}^{1} e^{\tau\mathcal{D}_b}$, zero-parameter asynchronous projection $\prod_{b=m}^{1}\Pi_b$ ($\Pi_b := \lim_{\tau\to\infty} e^{\tau\mathcal{D}_b}$), or random-order convex mixture $\sum_{\pi} p_\pi \prod_b e^{\tau\mathcal{D}_{\pi(b)}}$---as well as any $\Theta$-odd linear Hamiltonian drive ($-\mathrm{i}r[H_{\mathrm{odd}},\cdot]$ with $\Theta(H_{\mathrm{odd}})=-H_{\mathrm{odd}}$, including $\Hcurr := \mathrm{i}[\Mhat_G,\Hland]$) commutes with $\Theta$: $\Phi\circ\Theta = \Theta\circ\Phi$.
+\item Whenever $\Phi$ admits a unique stationary state $\rho^*$ ($\Phi(\rho^*) = \rho^*$), $\Theta(\rho^*)$ is also stationary and therefore $\Theta(\rho^*) = \rho^*$, forcing $\langle\chi_{ijk}\rangle_{\rho^*} = \Tr(\chi_{ijk}\rho^*) = \Tr(\Theta(\chi_{ijk})\Theta(\rho^*))^* = -\langle\chi_{ijk}\rangle_{\rho^*}$, i.e.
+\begin{equation}
+\langle\chi_{ijk}\rangle_{\mathrm{NESS}} \;\equiv\; 0 \qquad \text{for every site triple } (i,j,k).
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\paragraph{Positive, Spatial-Mirror, and Transient Controls (\texttt{pr\_p4\_ext\_d2\_results.json}).}
+Four controls confirm that No-Go~XIV is sharp and non-vacuous:
+(i)~\emph{Pure-$H\equiv 0$ $K_4$:} $\bar{M}_{\mathrm{NESS}} = 1.740157480315 = \tfrac{221}{127}$ ($|\Delta| = 2.22\times 10^{-15}$), unreduced residual $2.93\times 10^{-15}$, dynamical $F = 1.048924$, and $\langle\chi_{ijk}\rangle = 0.0$ on all four triples;
+(ii)~\emph{$\Theta$-even positive control ($K_4 / \Lamloc$, $r=1$):} breaks $\Theta$-covariance of $\mathcal{L}$, yielding $\bar{M} = 1.877536$, $J = 0.193240$, unreduced residual $3.37\times 10^{-15}$, dynamical $F = 1.012282$, and non-zero stationary spin chirality $\langle\chi_{012}\rangle = +0.054366$, $\langle\chi_{013}\rangle = -0.183312$, $\langle\chi_{023}\rangle = +0.183312$, $\langle\chi_{123}\rangle = -0.054366$ ($\max|\langle\chi\rangle| = 0.183312$);
+(iii)~\emph{Spatial-mirror control (\texttt{house\_N5}):} under $\Hcurr$ ($\bar{M} = 2.198617$), $\langle\chi_{012}\rangle = 0.0$ by No-Go~XIV, while under uniform $\Hland$ ($\bar{M} = 1.509870$), $\langle\chi_{012}\rangle = 8.45\times 10^{-17}$ because \texttt{house\_N5}'s graph reflection $(1\leftrightarrow 2, 3\leftrightarrow 4)$ reverses triangle $(0,1,2)$; and
+(iv)~\emph{Transient chiral decay (\texttt{star\_z3\_N4}, $H\equiv 0$):} initializing $\rho(0)$ with $\langle\chi_{123}\rangle = +0.2880$ and evolving under pure $\Dcov$ drives $\langle\chi_{123}\rangle(t) = 0.1821\,(t{=}0.5) \to 0.1289\,(1) \to 0.0410\,(5) \to 0.0171\,(10) \to 1.26\times 10^{-3}\,(25) \to 2.88\times 10^{-6}\,(60) \to 8.54\times 10^{-11}\,(120) \to 1.32\times 10^{-20}\,(250)$.
+
+\subsection{6-Graph \texorpdfstring{$H \equiv 0$}{H = 0} Spectroscopy and the Finite-Graph Overdamping Bound (\E3{})}
+
+To ensure exact reproducibility of sequential and asynchronous bond orderings, we record the exact ordered edge lists used across all six frustrated graphs:
+\begin{itemize}[leftmargin=1.5em,nosep]
+\item \texttt{star\_z3\_N4} ($N=4$, $\dim_{\mathrm{comm}} = 91$): $[(0,1),(0,2),(0,3)]$.
+\item $K_4$ ($N=4$, $\dim_{\mathrm{comm}} = 91$): $[(0,1),(0,2),(0,3),(1,2),(1,3),(2,3)]$.
+\item \texttt{house\_N5} ($N=5$, $\dim_{\mathrm{comm}} = 603$): $[(0,1),(1,2),(2,0),(1,3),(2,4),(3,4)]$.
+\item \texttt{star\_N4+tail(1)} ($N=5$, $\dim_{\mathrm{comm}} = 603$): $[(0,1),(0,2),(0,3),(3,4)]$.
+\item \texttt{star\_N4+tail(2)} ($N=6$, $\dim_{\mathrm{comm}} = 4{,}213$): $[(0,1),(0,2),(0,3),(3,4),(4,5)]$.
+\item \texttt{TRI\_7} ($N=7$, $\dim_{\mathrm{comm}} = 30{,}537$): $[(0,1),(0,2),(0,3),(1,4),(2,4),(2,5),(3,5),(3,6),(1,6)]$.
+\end{itemize}
+For continuous-time synchronous generators $\mathcal{L}$, a nonzero mode $\lambda = -\Gamma + \mathrm{i}\omega$ is classified as \emph{slow} if $\Gamma \le 3\Delta$ ($\Delta := \min_{\lambda\ne 0}\Gamma$), with quality factor $Q := |\omega|/\Gamma$; for discrete-time cycle maps $\Phi$, a nonzero mode $\mu = r e^{\mathrm{i}\theta}$ ($0 < r < 1$) is classified as \emph{slow} if $r \ge 0.5$, with $Q_{\mathrm{disc}} := |\theta| / |\ln r|$. Table~\ref{tab:d2-spec} collects the certified 6-graph spectroscopy.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Block~\texttt{P4-D2} certified 6-graph $H\equiv 0$ spectroscopy (\texttt{pr\_p4\_ext\_d2\_results.json}). Every tested schedule satisfies $\langle\chi_{ijk}\rangle_{\mathrm{NESS}} = 0$ (No-Go~XIV) and $Q_{\mathrm{slow}} \le 0.268722 < 1$ (Finite-Graph Overdamping Bound, \E3{}), while asynchronous ordering permanently breaks forward-vs.-reverse occurrence chirality ($\|\bar{\rho}_{\mathrm{fwd}}-\bar{\rho}_{\mathrm{rev}}\|_{\mathrm{HS}} > 0$).}
+\label{tab:d2-spec}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+\textbf{Graph ($N, \dim_{\mathrm{comm}}$)} & \textbf{Schedule ($H\equiv 0$)} & \textbf{$\bar{M}$ / $\bar{M}_{\mathrm{avg}}$} & \textbf{Dyn.\ $F$} & \textbf{Gap $\Delta$ / $\max|\mu|$} & \textbf{$Q_{\mathrm{slow}}$} & \textbf{$Q_{\mathrm{all}}$} & \textbf{$\|\bar{\rho}_{\mathrm{fwd}}-\bar{\rho}_{\mathrm{rev}}\|_{\mathrm{HS}}$} & \textbf{Max Res.} \\
+\midrule
+\texttt{star\_z3\_N4} ($4, 91$) & Synchronous & $0.428611$ & $1.75240$ & $\Delta=0.11491$ & $0.0000$ & $0.0700$ & $0$ & $2.93\times 10^{-15}$ \\
+\texttt{star\_z3\_N4} ($4, 91$) & Seq.\ ($\tau=0.5$) & $0.432206$ & --- & $|\mu|=0.9437$ & $0.0762$ & $0.0762$ & $0.002352$ & --- \\
+\texttt{star\_z3\_N4} ($4, 91$) & Seq.\ ($\tau=1.0$) & $0.442273$ & --- & $|\mu|=0.8899$ & $0.1038$ & $0.1038$ & $0.004575$ & --- \\
+\texttt{star\_z3\_N4} ($4, 91$) & Seq.\ ($\tau=2.0$) & $0.474088$ & --- & $|\mu|=0.7889$ & $0.0061$ & $0.2679$ & $0.008256$ & --- \\
+\texttt{star\_z3\_N4} ($4, 91$) & Async.\ ($\tau=\infty$) & $0.589362$ & --- & $|\mu|=0.6317$ & $0.0109$ & $1.9406$ & $\mathbf{0.014285}$ & $1.62\times 10^{-13}$ \\
+\texttt{star\_z3\_N4} ($4, 91$) & Rand-$S_3$ ($\tau=0.5$) & $0.433359$ & --- & $|\mu|=0.9450$ & $0.0755$ & $0.0755$ & $0$ & --- \\
+\texttt{star\_z3\_N4} ($4, 91$) & Rand-$S_3$ ($\tau=\infty$) & $0.584245$ & --- & $|\mu|=0.7039$ & $0.0000$ & $1.2546$ & $0$ & --- \\
+\midrule
+$K_4$ ($4, 91$) & Synchronous & $\mathbf{1.740157}$ & $1.04892$ & $\Delta=1.58432$ & $\mathbf{0.2687}$ & $0.2687$ & $0$ & $2.93\times 10^{-15}$ \\
+$K_4$ ($4, 91$) & Seq.\ ($\tau=1.0$) & $1.754034$ & --- & $|\mu|=0.2039$ & $0.0000$ & $0.3216$ & $0.054491$ & --- \\
+$K_4$ ($4, 91$) & Async.\ ($\tau=\infty$) & $1.814104$ & --- & $|\mu|=0.1190$ & $0.0000$ & $0.8827$ & $\mathbf{0.100198}$ & $1.62\times 10^{-13}$ \\
+\midrule
+\texttt{house\_N5} ($5, 603$) & Synchronous & $1.172730$ & $2.22711$ & $\Delta=0.60055$ & $0.1590$ & $0.1590$ & $0$ & $4.85\times 10^{-15}$ \\
+\texttt{house\_N5} ($5, 603$) & Seq.\ ($\tau=1.0$) & $1.199258$ & --- & $|\mu|=0.5482$ & $0.0000$ & $0.1716$ & $0.040426$ & --- \\
+\texttt{house\_N5} ($5, 603$) & Async.\ ($\tau=\infty$) & $1.484704$ & --- & $|\mu|=0.2899$ & $0.0000$ & $1.0503$ & $\mathbf{0.100763}$ & $4.16\times 10^{-13}$ \\
+\midrule
+\texttt{star\_N4+tail(1)} ($5, 603$) & Synchronous & $0.493720$ & $2.43208$ & $\Delta=0.11439$ & $0.0000$ & $0.2250$ & $0$ & $5.51\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} ($5, 603$) & Seq.\ ($\tau=1.0$) & $0.506063$ & --- & $|\mu|=0.8940$ & $0.0843$ & $0.2364$ & $0.024021$ & --- \\
+\texttt{star\_N4+tail(1)} ($5, 603$) & Async.\ ($\tau=\infty$) & $0.690069$ & --- & $|\mu|=0.6374$ & $0.0000$ & $1.7683$ & $\mathbf{0.070611}$ & $4.14\times 10^{-13}$ \\
+\midrule
+\texttt{star\_N4+tail(2)} ($6, 4213$) & Sync.\ (top 30) & $0.538121$ & $\mathbf{2.81275}$ & $\Delta=0.10563$ & $0.0000$ & $0.0244$ & $0$ & $2.06\times 10^{-15}$ \\
+\texttt{TRI\_7} ($7, 30537$) & Sync.\ (top 20) & $1.981432$ & --- & $\Delta=0.52141$ & $0.1503$ & $0.1503$ & $0$ & $8.21\times 10^{-16}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{remark}[Distinction Between \E4{} No-Go~XIV and \E3{} Overdamping Bound]
+While No-Go~XIV ($\langle\chi_{ijk}\rangle_{\mathrm{NESS}}\equiv 0$) is a universal graph-independent \E4{} theorem, the slow-mode quality bound $\max Q_{\mathrm{slow}} = 0.268722 < 1$ (attained at $K_4/\text{sync}$) is explicitly graded \E3{} (\emph{Finite-Graph Overdamping Bound}) because it certifies all six tested graphs and schedules through $N=7$ rather than proving $Q_{\mathrm{slow}}<1$ for arbitrary $N$-site graphs. Note also that under zero-parameter asynchronous clearing ($\tau=\infty$), fast damped modes reach $Q_{\mathrm{all}} = 1.9406$ on \texttt{star\_z3\_N4} (with circulating instantaneous bond burden $[0.3995, 0.1899, 0]$), while all slow modes remain strictly overdamped ($Q_{\mathrm{slow}} = 0.0109$).
+\end{remark}
+
+% =========================================================================
+\section{Block \texttt{P4-D3}: Silent-Vacuum Lemma (\E4{}) and Quiet-Vacuum Locally Triggered Coupling (\E3{})}
+\label{sec:d3}
+% =========================================================================
+
+\subsection{Silent-Vacuum Lemma (\E4{})}
+
+Standard global exchange $H_{\mathrm{XXX}}$ heats the reconciled vacuum $K_G$ ($93.9\%$ background ticking in Paper~IV~\S5.4). Inside 100\% linear GKSL with a declared coupling parameter $r$, define the strictly 3-site burden-sandwiched Hermitian operators summed over all ordered pairs $(a,b)$ of adjacent edges sharing a vertex ($a\sim b$, $a\neq b$):
+\begin{equation}
+\label{eq:hsand-def}
+H_{\mathrm{sand}}^{\mathrm{native}} := \sum_{a\sim b} P_a^{(2)}\,P_b^{(1)}\,P_a^{(2)},
+\qquad
+H_{\mathrm{sand}}^{\mathrm{XXX}} := \sum_{a\sim b} P_a^{(2)}\,h_b^{\mathrm{XXX}}\,P_a^{(2)}.
+\end{equation}
+
+\begin{lemma}[Silent-Vacuum Lemma, \E4{}]
+\label{lem:silent-vac}
+On every graph $G=(V,E)$ admitting a reconciled vacuum $K_G := \ker\Mhat_G$, every bond projector satisfies $P_a^{(2)} P_{K_G} = 0$, and therefore both $H_{\mathrm{sand}}^{\mathrm{native}}$ and $H_{\mathrm{sand}}^{\mathrm{XXX}}$ vanish identically on $K_G$:
+\begin{equation}
+H_{\mathrm{sand}}\, P_{K_G} \;\equiv\; 0,
+\qquad
+\mathcal{L}_r(\rho) = -\mathrm{i}r[H_{\mathrm{sand}},\rho] + \Dcov(\rho) \equiv 0 \quad \forall\,\rho \in \mathcal{B}(K_G).
+\end{equation}
+\end{lemma}
+
+Explicit verification across open chains $P_3, P_4, P_5$ ($\dim K_N = 4$) confirms Hermiticity and exact vacuum silence to machine precision:
+$N=3$: $\|H_{\mathrm{sand}}^{\mathrm{native}}\|_F = 2.8464$ ($\|H P_K\|_F = 2.08\times 10^{-16}$), $\|H_{\mathrm{sand}}^{\mathrm{XXX}}\|_F = 6.7082$ ($4.35\times 10^{-16}$);
+$N=4$: $8.4410$ ($6.80\times 10^{-16}$), $17.5357$ ($1.07\times 10^{-15}$);
+$N=5$: $20.5244$ ($1.71\times 10^{-15}$), $37.9473$ ($3.16\times 10^{-15}$).
+Thus linear $H_{\mathrm{sand}}$ carries $0.00\%$ idle background heating on $K_G$ while switching on automatically wherever a frustrated $z\ge 3$ core or moving defect excites $P_a^{(2)} > 0$.
+
+\subsection{Block \texttt{P4-D3a}: Linear GKSL Comparison (\texorpdfstring{$r=1$}{r = 1}, \E3{})}
+
+Table~\ref{tab:d3a} compares all six linear GKSL protocols ($r=1$) across \texttt{star\_N4+tail(1..3)} ($N=5..7$) and \texttt{TRI\_7} ($N=7$, $\dim_{\mathrm{comm}} = 30{,}537$). Every solve satisfies unreduced stationarity residual $\le 5.51\times 10^{-15}$ and per-bond burden budget $|M_b - W_b - J_b| \le 3.44\times 10^{-15}$.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Block~\texttt{P4-D3a} linear GKSL comparison ($r=1$, \texttt{pr\_p4\_ext\_d3\_results.json}). Top block: \texttt{star\_N4+tail(1)} ($N=5$, exact 603-mode spectrum \& dynamical $F$). Middle block: \texttt{star\_N4+tail(3)} ($N=7, \dim 30{,}537$, exact 3-bond tail burden $M_{\mathrm{tail}}$, Lie flux $J_{\mathrm{tail}}$, and decay ratios $M_2/M_1, M_3/M_2$). Bottom block: \texttt{TRI\_7} ($N=7, 9$ edges, $30$ ordered adjacent edge pairs).}
+\label{tab:d3a}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+\multicolumn{7}{l}{\textbf{(a) \texttt{star\_N4+tail(1)} ($N=5, \dim_{\mathrm{comm}}=603$)}} \\
+\textbf{Protocol ($r=1$)} & $\bar{M}$ & $J_{\mathrm{tot}}$ & $M_{\mathrm{tail},1}$ ($J_{\mathrm{tail},1}$) & $Q_{\mathrm{slow}}$ ($Q_{\mathrm{all}}$) & Dyn.\ $F$ & Unred.\ Res. \\
+\midrule
+\texttt{pure\_H0} & $0.493720$ & $0.000000$ & $0.062120$ ($0.0000$) & $0.0000$ ($0.2250$) & $2.4321$ & $5.51\times 10^{-15}$ \\
+\texttt{core\_H\_land} & $0.887718$ & $0.295094$ & $0.214166$ ($0.1345$) & $3.7957$ ($3.7957$) & $1.2849$ & $4.03\times 10^{-15}$ \\
+\texttt{core\_H\_curr} & $1.201418$ & $0.646968$ & $0.248133$ ($0.1700$) & $\mathbf{3.4424}$ ($3.4424$) & $\mathbf{0.9355}$ & $4.11\times 10^{-15}$ \\
+\texttt{H\_sand\_native} & $0.516076$ & $0.051625$ & $0.084224$ ($0.0371$) & $0.9305$ ($2.2025$) & $2.5934$ & $4.45\times 10^{-15}$ \\
+\texttt{H\_sand\_XXX} & $0.699621$ & $0.187759$ & $0.148128$ ($0.0880$) & $\mathbf{1.6794}$ ($4.6529$) & $2.1394$ & $4.60\times 10^{-15}$ \\
+\texttt{global\_H\_XXX} & $0.645022$ & $0.171706$ & $0.098588$ ($0.0296$) & --- & $2.4133$ & $5.12\times 10^{-15}$ \\
+\midrule
+\multicolumn{7}{l}{\textbf{(b) \texttt{star\_N4+tail(3)} ($N=7, \dim_{\mathrm{comm}}=30{,}537$)}} \\
+\textbf{Protocol ($r=1$)} & $\bar{M}$ & $J_{\mathrm{tot}}$ & $M_{\mathrm{tail}} = [M_1, M_2, M_3]$ & $J_{\mathrm{tail}} = [J_1, J_2, J_3]$ & Ratios $[M_2/M_1, M_3/M_2]$ & Unred.\ Res. \\
+\midrule
+\texttt{pure\_H0} & $0.562888$ & $0.000000$ & $[0.07579, 0.03745, 0.01533]$ & $[0, 0, 0]$ & $[0.4941, 0.4092]$ & $1.40\times 10^{-15}$ \\
+\texttt{core\_H\_land} & $1.070592$ & $0.285124$ & $[0.24132, 0.10945, 0.04391]$ & $[0.12712, 0, 0]$ & $[0.4535, 0.4011]$ & $1.53\times 10^{-15}$ \\
+\texttt{core\_H\_curr} & $1.389783$ & $0.629761$ & $[0.26997, 0.11854, 0.04741]$ & $[0.15422, 0, 0]$ & $[0.4391, 0.3999]$ & $1.60\times 10^{-15}$ \\
+\texttt{H\_sand\_native} & $0.595747$ & $0.047422$ & $[0.08536, 0.04944, 0.02950]$ & $[0.01626, 0.00502, 0.01189]$ & $[\mathbf{0.5792}, \mathbf{0.5967}]$ & $1.82\times 10^{-15}$ \\
+\texttt{H\_sand\_XXX} & $0.895899$ & $0.257499$ & $[0.15802, 0.10348, 0.07467]$ & $[0.07074, 0.03014, 0.04262]$ & $[\mathbf{0.6549}, \mathbf{0.7216}]$ & $1.82\times 10^{-15}$ \\
+\texttt{global\_H\_XXX} & $0.930539$ & $0.269450$ & $[0.13992, 0.15352, 0.09190]$ & $[0.02451, 0.06837, 0.04018]$ & $[1.0973^*, 0.5986]$ & $1.75\times 10^{-15}$ \\
+\midrule
+\multicolumn{7}{l}{\textbf{(c) \texttt{TRI\_7} ($N=7, \dim_{\mathrm{comm}}=30{,}537$; 9 core edges, 30 ordered adjacent pairs)}} \\
+\textbf{Protocol ($r=1$)} & $\bar{M}$ & $W_{\mathrm{tot}}$ & $J_{\mathrm{tot}}$ & Budget Err. & Unred.\ Res. & $\min\mathrm{eig}(\rho^*)$ \\
+\midrule
+\texttt{pure\_H0} & $1.981432$ & $1.981432$ & $0.000000$ & $2.33\times 10^{-15}$ & $8.21\times 10^{-16}$ & $1.10\times 10^{-18}$ \\
+\texttt{core\_H\_land} & $2.693664$ & $2.106767$ & $0.586897$ & $2.64\times 10^{-15}$ & $1.59\times 10^{-15}$ & $3.13\times 10^{-19}$ \\
+\texttt{core\_H\_curr} & $3.727026$ & $1.396835$ & $2.330191$ & $2.83\times 10^{-15}$ & $1.74\times 10^{-15}$ & $-4.60\times 10^{-19}$ \\
+\texttt{H\_sand\_native} & $2.185997$ & $1.900390$ & $0.285607$ & $1.56\times 10^{-15}$ & $1.63\times 10^{-15}$ & $9.40\times 10^{-22}$ \\
+\texttt{H\_sand\_XXX} & $2.903837$ & $1.720019$ & $1.183818$ & $1.92\times 10^{-15}$ & $1.85\times 10^{-15}$ & $-2.38\times 10^{-19}$ \\
+\texttt{global\_H\_XXX} & $2.323152$ & $1.881785$ & $0.441367$ & $5.69\times 10^{-16}$ & $1.51\times 10^{-15}$ & $3.61\times 10^{-21}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\paragraph{Physical Diagnostics of Table~\ref{tab:d3a}.}
+Three subtle features in Table~\ref{tab:d3a} merit explicit notation:
+(1)~\emph{Elimination of the heated-vacuum inversion:} \texttt{global\_H\_XXX} produces an inverted tail ratio $M_2/M_1 = 1.0973^*$ on \texttt{star\_N4+tail(3)} purely because uniform $H_{\mathrm{XXX}}$ heats the unfrustrated tail vacuum directly; both silent-vacuum operators maintain monotone outward decay while boosting outer bond-3 burden $1.93\times$ (\texttt{H\_sand\_native}) and $4.87\times$ (\texttt{H\_sand\_XXX}) over $H\equiv 0$ and injecting non-zero coherent Lie flux $J_{\mathrm{tail}}$ into every tail bond (whereas core-only drives have $J_2 = J_3 \equiv 0$);
+(2)~\emph{Open-tip coordination ($J_3 > J_2$):} on \texttt{star\_N4+tail(3)}, bond~$2$ has two flanking tail neighbors ($1$ and $3$) whose Lie injections partially offset each other in the stationary balance, while the open tip bond~$3$ is flanked only on the interior side, causing $J_3 > J_2$ ($0.01189 > 0.00502$ native; $0.04262 > 0.03014$ \texttt{XXX}); and
+(3)~\emph{Pair-count normalization on \texttt{TRI\_7}:} \texttt{TRI\_7} has $9$ edges but $30$ ordered adjacent edge pairs $a\sim b$, explaining why raw unnormalized $H_{\mathrm{sand}}^{\mathrm{XXX}}$ ($\bar{M}=2.9038$) exceeds single-edge \texttt{global\_H\_XXX} ($\bar{M}=2.3232$) at unit $r=1$ (with the coupling $r$ explicitly declared as an external scale input, just as in standard linear GKSL).
+
+\subsection{Block \texttt{P4-D3b}: Fenced Nonlinear State-Dependent Trigger (\E3{}, Outside Linear GKSL)}
+
+Explicitly fenced \emph{outside} linear GKSL convexity, we test the state-dependent self-consistent local coupling $H(\rho^*) = \sum_{b\in E} r_b(\rho^*) h_b$ with $r_b(\rho^*) := \alpha M_b(\rho^*)$ ($\alpha \in \{1, 2, 5, 10\}$) for both $h_b = \tfrac{5}{3}P_b^{(1)}$ (\texttt{H\_land\_local}) and $h_b = h_b^{\mathrm{XXX}}$ (\texttt{H\_XXX\_local}) via Powell \texttt{hybr} root-finding plus final \texttt{rtol=1e-13} GMRES polish. All $16/16$ solves converge cleanly (Table~\ref{tab:d3b}: self-consistency error $\max_b |r_b - \alpha M_b| \le 5.02\times 10^{-14}$, unreduced residual $\le 3.88\times 10^{-15}$, budget error $\le 2.22\times 10^{-15}$).
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Block~\texttt{P4-D3b} fenced nonlinear local trigger $r_b = \alpha M_b(\rho^*)$ (16/16 converged, strictly outside linear GKSL, \texttt{pr\_p4\_ext\_d3\_results.json}).}
+\label{tab:d3b}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+\textbf{Graph} & \textbf{Model} & $\alpha$ & $\bar{M}$ & $J_{\mathrm{tot}}$ & $M_{\mathrm{tail}}$ & Ratio $M_2/M_1$ & Self-Cons.\ Err. & Unred.\ Res. \\
+\midrule
+\texttt{star\_N4+tail(1)} & \texttt{H\_land\_local} & $1.0$ & $0.586914$ & $0.058874$ & $[0.086358]$ & --- & $1.02\times 10^{-14}$ & $3.12\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} & \texttt{H\_land\_local} & $2.0$ & $0.730959$ & $0.155825$ & $[0.127381]$ & --- & $2.07\times 10^{-14}$ & $3.88\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} & \texttt{H\_land\_local} & $5.0$ & $0.845992$ & $0.239410$ & $[0.168995]$ & --- & $1.92\times 10^{-14}$ & $1.19\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} & \texttt{H\_land\_local} & $10.0$ & $0.879203$ & $0.267838$ & $[0.182282]$ & --- & $7.33\times 10^{-15}$ & $2.63\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} & \texttt{H\_XXX\_local} & $1.0$ & $0.525591$ & $0.031040$ & $[0.075731]$ & --- & $5.02\times 10^{-14}$ & $3.54\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} & \texttt{H\_XXX\_local} & $2.0$ & $0.580357$ & $0.090648$ & $[0.097135]$ & --- & $1.29\times 10^{-14}$ & $3.15\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} & \texttt{H\_XXX\_local} & $5.0$ & $0.646645$ & $0.177678$ & $[0.119122]$ & --- & $2.14\times 10^{-15}$ & $1.04\times 10^{-15}$ \\
+\texttt{star\_N4+tail(1)} & \texttt{H\_XXX\_local} & $10.0$ & $0.667303$ & $0.210745$ & $[0.126024]$ & --- & $2.53\times 10^{-15}$ & $2.11\times 10^{-15}$ \\
+\midrule
+\texttt{star\_N4+tail(2)} & \texttt{H\_land\_local} & $1.0$ & $0.664775$ & $0.067608$ & $[0.107756, 0.051033]$ & $0.4736$ & $1.97\times 10^{-14}$ & $1.67\times 10^{-15}$ \\
+\texttt{star\_N4+tail(2)} & \texttt{H\_land\_local} & $2.0$ & $0.879170$ & $0.194542$ & $[0.164485, 0.101949]$ & $0.6198$ & $5.97\times 10^{-15}$ & $2.16\times 10^{-15}$ \\
+\texttt{star\_N4+tail(2)} & \texttt{H\_land\_local} & $5.0$ & $1.068397$ & $0.313716$ & $[0.208851, 0.165629]$ & $0.7930$ & $3.52\times 10^{-15}$ & $7.00\times 10^{-16}$ \\
+\texttt{star\_N4+tail(2)} & \texttt{H\_land\_local} & $10.0$ & $1.124127$ & $0.352265$ & $[0.220951, 0.186811]$ & $\mathbf{0.8455}$ & $6.27\times 10^{-15}$ & $2.44\times 10^{-15}$ \\
+\texttt{star\_N4+tail(2)} & \texttt{H\_XXX\_local} & $1.0$ & $0.586206$ & $0.034008$ & $[0.092205, 0.040704]$ & $0.4415$ & $5.69\times 10^{-15}$ & $2.13\times 10^{-15}$ \\
+\texttt{star\_N4+tail(2)} & \texttt{H\_XXX\_local} & $2.0$ & $0.665965$ & $0.104132$ & $[0.116787, 0.062451]$ & $0.5347$ & $9.55\times 10^{-15}$ & $2.45\times 10^{-15}$ \\
+\texttt{star\_N4+tail(2)} & \texttt{H\_XXX\_local} & $5.0$ & $0.764300$ & $0.218595$ & $[0.136888, 0.100750]$ & $0.7360$ & $3.67\times 10^{-14}$ & $2.73\times 10^{-15}$ \\
+\texttt{star\_N4+tail(2)} & \texttt{H\_XXX\_local} & $10.0$ & $0.793367$ & $0.264557$ & $[0.140904, 0.118653]$ & $\mathbf{0.8421}$ & $4.86\times 10^{-15}$ & $1.39\times 10^{-15}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+% =========================================================================
+\section{Transparent Cross-Paper Errata Note and Reproducibility Ledger}
+\label{sec:errata}
+% =========================================================================
+
+\paragraph{Cross-Paper Errata Note on Paper~III Companion Proof Note Table~1 \cite{PaperIII}.}
+Without modifying the published Paper~III Zenodo record (\texttt{10.5281/zenodo.25290741}, per No-Retrofit discipline), we record one table misprint caught during independent clean-room verification:
+\begin{itemize}[leftmargin=1.5em,nosep]
+\item In Paper~III Companion Proof Note (\texttt{paper3\_ext\_proofs.pdf}) Table~1, the $K_4$ Casimir-freeze row ($H\equiv 0$, $H_{\mathrm{XXX}}$, $\Hland$, $\Hcurr$) printed $\bar{M} = 1.666667 = \tfrac{5}{3}$, which is the \emph{static ground-state floor} $\lambda_{\min}(\Mhat_{K_4}) = \tfrac{5}{3}$ rather than the exact pure-\texttt{cov3} stationary NESS burden.
+\item The exact pure-\texttt{cov3} NESS burden on $K_4$ is $\bar{M}_{\mathrm{NESS}}(K_4; r=0) = \tfrac{221}{127} = 1.740157480315$, proved symbolically over $\mathbb{Q}^{81}$ in Paper~IV~\S6.1 \cite{PaperIV} and re-certified in Block~\texttt{P4-D2} to $|\Delta| = 2.22\times 10^{-15}$ (with inline dynamical jump-counting Eq.~\eqref{eq:fano-def} $F = 1.048924$).
+\item The Casimir-bypass row on $K_4$ under $\Lamloc$ ($r=1$) in Paper~III Companion Table~1 is unaffected and re-verified here to machine precision: $\bar{M} = 1.877536$, $J = 0.193240$, dynamical $F = 1.012282$, and $\max|\langle\chi_{ijk}\rangle| = 0.183312$.
+\end{itemize}
+
+\paragraph{Standalone Offline Verification Suite.}
+Running \texttt{python3 verify\_all.py} inside a fresh isolated clone of \href{https://github.com/philip7378/theory-of-reconciliation-paper4}{\texttt{philip7378/theory-of-reconciliation-paper4}} (with zero sibling repositories) verifies:
+(1)~Paper~IV's core \E4{} algebraic identities (Two-Channel Link EoS, Agreement-Shear Scar Law, Universal Spin-Drain Lemma, exact $\mathbb{Q}^{81}$ bare $K_4$ NESS $= 221/127$, \texttt{star\_z3\_N4} $r=0$), all 15 archival Paper~IV JSON certificates, and 283/283 \texttt{numbers.tex} macro sync; and
+(2)~all \texttt{PR-P4-EXT} SHA-256 digests, live \texttt{P4-D1} BCH / Kossakowski / $K_3$ cancellation checks, live 2-state Fano validation ($2.22\times 10^{-16}$), live basis-independent No-Go~XIV and $K_4$ / $\Lamloc$ controls, live \texttt{star\_z3\_N4} sync/async($\infty$)/random spectroscopy, live Silent-Vacuum Lemma ($P_3$--$P_5$) and \texttt{star\_N4+tail(1)} linear \texttt{H\_sand} / \texttt{core\_H\_curr} checks, and complete residual/gate verification of all three certified JSONs (\texttt{exit 0}, 0-byte git diff). The complete pure-CPU generator scripts (\texttt{pr\_p4\_ext\_\{common,d1\_symbolic,d2\_spectroscopy,d3\_triggered\}.py}) are bundled in \texttt{proofs/full\_runs/} with zero hard-coded host paths.
+
+\begin{thebibliography}{9}
+
+\bibitem{PaperI}
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~I: The Algebra of Reconciliation}, Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.24982546}{\texttt{10.5281/zenodo.24982546}}.
+
+\bibitem{PaperII}
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~II: Emergent 3D Link Space, Time, and the Scaling Metric} (Revision~v2.1 + \texttt{PR-G} Companion Proof Note), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25139844}{\texttt{10.5281/zenodo.25139844}}.
+
+\bibitem{PaperIII}
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~III: Energy Bookkeeping, Curvature Quantization, and the $\mathbb{Z}_2$ Drive-Parity Theorem} (Revision~v2.1 + \texttt{PR-P3-EXT} Companion Proof Note), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25290741}{\texttt{10.5281/zenodo.25290741}}.
+
+\bibitem{PaperIV}
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity} (Revision~v2.1), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25328722}{\texttt{10.5281/zenodo.25328722}}; public repository: \href{https://github.com/philip7378/theory-of-reconciliation-paper4}{\texttt{github.com/philip7378/theory-of-reconciliation-paper4}}.
+
+\bibitem{Hall2014}
+M.~J.~W.~Hall, J.~D.~Cresser, L.~Li, and E.~Andersson, ``Canonical form of master equations and characterization of non-Markovianity,'' \emph{Phys.\ Rev.\ A} \textbf{89}, 042120 (2014).
+
+\bibitem{Lindblad1976}
+G.~Lindblad, ``On the generators of quantum dynamical semigroups,'' \emph{Commun.\ Math.\ Phys.} \textbf{48}, 119--130 (1976).
+
+\bibitem{AKLT1988}
+I.~Affleck, T.~Kennedy, E.~H.~Lieb, and H.~Tasaki, ``Rigorous results on valence-bond ground states in antiferromagnets,'' \emph{Commun.\ Math.\ Phys.} \textbf{115}, 477--500 (1988).
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,58 @@
+{
+  "title": "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-17",
+  "version": "1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Efiong, Philip D.",
+      "orcid": "0009-0001-8613-7969"
+    }
+  ],
+  "description": "Paper IV (Revision v2.1) of The Theory of Reconciliation (Part I: Algebraic Reconciliation): Excitations, Topological Defects, Chirality, and Burden Non-Additivity, together with its 8-page Companion Proof Note (Drive-Free Reconciliation Dynamics (H = 0), No-Go XIV, and Quiet-Vacuum Locally Triggered Coupling: Complete PR-P4-EXT Pure-CPU Verification Dossier and Cross-Paper Errata). Includes the compiled 26-page Paper IV manuscript (manuscript/main.pdf), the 8-page Companion Proof Note (companion/paper4_ext_proofs.pdf), full LaTeX sources and provenance-tagged macro generator (283/283 macros), both locked pre-registrations (PREREGISTRATION_PAPER4.md and PreRegistration_PR_P4_EXT.md), all 18 certified JSON datasets (15 archival Paper IV certificates + 3 PR-P4-EXT pure-CPU certificates), the portable pure-CPU PR-P4-EXT generator suite (proofs/full_runs/), and the standalone offline verification runner (verify_all.py). Dual-licensed: CC-BY-4.0 for manuscripts, documentation, and certified data; MIT for Python verification software.",
+  "keywords": [
+    "The Theory of Reconciliation",
+    "Algebraic Reconciliation",
+    "mathematical physics",
+    "Lindblad dynamics",
+    "open quantum systems",
+    "spin-1 AKLT",
+    "link equation of state",
+    "scalar spin chirality",
+    "No-Go XIV",
+    "silent-vacuum coupling",
+    "reproducible verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25290741",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25290741",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25139844",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24982546",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/philip7378/theory-of-reconciliation-paper4",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Reserved DOI: 10.5281/zenodo.25328722. Continues Paper III (DOI 10.5281/zenodo.25290741) and cites Paper II (DOI 10.5281/zenodo.25139844) and Paper I (DOI 10.5281/zenodo.24982546). Dual license: CC-BY-4.0 (manuscripts, PDFs, documentation, certified JSON datasets) and MIT (Python verification software). Synced from private Part I archival repository Rcf-Theory (immutable Part I seal tag part1-v2.0-seal @ 1a0c7d3; Paper IV Zenodo sync tag part1-v2.1-paper4-zenodo @ 4f80a51)."
+}

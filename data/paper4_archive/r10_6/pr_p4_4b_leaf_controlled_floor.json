@@ -1,0 +1,722 @@
+{
+  "gate": "PR-P4-4B",
+  "baseline_commit": {
+    "Rcf-Theory": "f186f86",
+    "artifacts-": "6d1f90a"
+  },
+  "residual_norm_rule": "All eigsh solves converged to tol = 1e-11 in exact Sz = 0 sector with J_tot^+ spin verification.",
+  "e0_fence": "Delta lambda_0(d; L_leaf=2) is named strictly leaf-controlled two-defect static frustration-floor non-additivity; force, binding potential, and Yukawa interaction remain fenced at E0 (Edit E6).",
+  "reference_theoretical_rates": {
+    "ln_3_inv_xi_AKLT": 1.098612289,
+    "two_ln_3_ln_9_half_xi_AKLT": 2.197224577
+  },
+  "part1_single_defect_Y22t_reference": {
+    "Y222_lambda0": 0.2006127471,
+    "Y22_t7_lambda0": 0.2095839692,
+    "Y22_inf_aitken_lambda0": 0.2096468305,
+    "series_t1_to_7": {
+      "t=1_N=6": {
+        "N": 6,
+        "num_edges": 5,
+        "Sz0_dim": 141,
+        "lambda_0": 0.17485949236765647,
+        "ground_spins_J": [
+          0
+        ],
+        "full_ground_multiplicity": 1,
+        "low_multiplet_spectrum": [
+          {
+            "energy_M": 0.1748594924,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.1965359265,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.225779728,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2438020195,
+            "spins_J": [
+              2
+            ],
+            "full_multiplicity": 5
+          }
+        ],
+        "bridge_bond_profile": []
+      },
+      "t=2_N=7": {
+        "N": 7,
+        "num_edges": 6,
+        "Sz0_dim": 393,
+        "lambda_0": 0.2006127470991868,
+        "ground_spins_J": [
+          1
+        ],
+        "full_ground_multiplicity": 3,
+        "low_multiplet_spectrum": [
+          {
+            "energy_M": 0.2006127471,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2263373658,
+            "spins_J": [
+              0,
+              0
+            ],
+            "full_multiplicity": 2
+          },
+          {
+            "energy_M": 0.2617917135,
+            "spins_J": [
+              1,
+              1
+            ],
+            "full_multiplicity": 6
+          },
+          {
+            "energy_M": 0.2704673545,
+            "spins_J": [
+              2
+            ],
+            "full_multiplicity": 5
+          }
+        ],
+        "bridge_bond_profile": []
+      },
+      "t=3_N=8": {
+        "N": 8,
+        "num_edges": 7,
+        "Sz0_dim": 1107,
+        "lambda_0": 0.2050263179371011,
+        "ground_spins_J": [
+          0
+        ],
+        "full_ground_multiplicity": 1,
+        "low_multiplet_spectrum": [
+          {
+            "energy_M": 0.2050263179,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.2107689856,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2475365567,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2601379521,
+            "spins_J": [
+              2
+            ],
+            "full_multiplicity": 5
+          }
+        ],
+        "bridge_bond_profile": []
+      },
+      "t=4_N=9": {
+        "N": 9,
+        "num_edges": 8,
+        "Sz0_dim": 3139,
+        "lambda_0": 0.2090595027697187,
+        "ground_spins_J": [
+          1
+        ],
+        "full_ground_multiplicity": 3,
+        "low_multiplet_spectrum": [
+          {
+            "energy_M": 0.2090595028,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2113039357,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.2475439349,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.251826685,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          }
+        ],
+        "bridge_bond_profile": []
+      },
+      "t=5_N=10": {
+        "N": 10,
+        "num_edges": 9,
+        "Sz0_dim": 8953,
+        "lambda_0": 0.2091078948962095,
+        "ground_spins_J": [
+          0
+        ],
+        "full_ground_multiplicity": 1,
+        "low_multiplet_spectrum": [
+          {
+            "energy_M": 0.2091078949,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.2098200687,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2503394083,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2518277536,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          }
+        ],
+        "bridge_bond_profile": []
+      },
+      "t=6_N=11": {
+        "N": 11,
+        "num_edges": 10,
+        "Sz0_dim": 25653,
+        "lambda_0": 0.2095835094788206,
+        "ground_spins_J": [
+          1
+        ],
+        "full_ground_multiplicity": 3,
+        "low_multiplet_spectrum": [
+          {
+            "energy_M": 0.2095835095,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2098249256,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.2503395036,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.2508270891,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          }
+        ],
+        "bridge_bond_profile": []
+      },
+      "t=7_N=12": {
+        "N": 12,
+        "num_edges": 11,
+        "Sz0_dim": 73789,
+        "lambda_0": 0.20958396917612104,
+        "ground_spins_J": [
+          0
+        ],
+        "full_ground_multiplicity": 1,
+        "low_multiplet_spectrum": [
+          {
+            "energy_M": 0.2095839692,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          },
+          {
+            "energy_M": 0.2096639899,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.250663496,
+            "spins_J": [
+              1
+            ],
+            "full_multiplicity": 3
+          },
+          {
+            "energy_M": 0.2508271006,
+            "spins_J": [
+              0
+            ],
+            "full_multiplicity": 1
+          }
+        ],
+        "bridge_bond_profile": []
+      }
+    }
+  },
+  "part2_dumbbell_Lleaf2_d1_to_5": {
+    "d=1_N=10": {
+      "d": 1,
+      "N": 10,
+      "Sz0_dim": 8953,
+      "lambda_0": 0.3222730095,
+      "ground_spins_J": [
+        0
+      ],
+      "full_ground_multiplicity": 1,
+      "Delta_lambda0_vs_2Y22inf": -0.0970206515,
+      "Delta_lambda0_vs_2Y22_t7": -0.0968949289,
+      "Delta_lambda0_vs_2Y222": -0.0789524847,
+      "local_step_rate_abs_Delta_lambda0_inf": null,
+      "low_multiplet_spectrum": [
+        {
+          "energy_M": 0.3222730095,
+          "spins_J": [
+            0
+          ],
+          "full_multiplicity": 1
+        },
+        {
+          "energy_M": 0.3287975389,
+          "spins_J": [
+            1
+          ],
+          "full_multiplicity": 3
+        },
+        {
+          "energy_M": 0.342139544,
+          "spins_J": [
+            1,
+            1
+          ],
+          "full_multiplicity": 6
+        },
+        {
+          "energy_M": 0.3426228481,
+          "spins_J": [
+            2
+          ],
+          "full_multiplicity": 5
+        }
+      ],
+      "bridge_bond_profile": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "m_b": 0.1618377987,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0206260855
+        }
+      ]
+    },
+    "d=2_N=11": {
+      "d": 2,
+      "N": 11,
+      "Sz0_dim": 25653,
+      "lambda_0": 0.3981429357,
+      "ground_spins_J": [
+        1
+      ],
+      "full_ground_multiplicity": 3,
+      "Delta_lambda0_vs_2Y22inf": -0.0211507254,
+      "Delta_lambda0_vs_2Y22_t7": -0.0210250027,
+      "Delta_lambda0_vs_2Y222": -0.0030825585,
+      "local_step_rate_abs_Delta_lambda0_inf": 1.52325,
+      "low_multiplet_spectrum": [
+        {
+          "energy_M": 0.3981429357,
+          "spins_J": [
+            1
+          ],
+          "full_multiplicity": 3
+        },
+        {
+          "energy_M": 0.4182684796,
+          "spins_J": [
+            0
+          ],
+          "full_multiplicity": 1
+        },
+        {
+          "energy_M": 0.4280348435,
+          "spins_J": [
+            0,
+            0
+          ],
+          "full_multiplicity": 2
+        },
+        {
+          "energy_M": 0.4431633982,
+          "spins_J": [
+            2
+          ],
+          "full_multiplicity": 5
+        }
+      ],
+      "bridge_bond_profile": [
+        {
+          "edge": [
+            0,
+            10
+          ],
+          "m_b": 0.0738852704,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0979338562
+        },
+        {
+          "edge": [
+            10,
+            1
+          ],
+          "m_b": 0.0738852704,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0979338562
+        }
+      ]
+    },
+    "d=3_N=12": {
+      "d": 3,
+      "N": 12,
+      "Sz0_dim": 73789,
+      "lambda_0": 0.4090744641,
+      "ground_spins_J": [
+        0
+      ],
+      "full_ground_multiplicity": 1,
+      "Delta_lambda0_vs_2Y22inf": -0.0102191969,
+      "Delta_lambda0_vs_2Y22_t7": -0.0100934742,
+      "Delta_lambda0_vs_2Y222": 0.0078489699,
+      "local_step_rate_abs_Delta_lambda0_inf": 0.727406,
+      "low_multiplet_spectrum": [
+        {
+          "energy_M": 0.4090744641,
+          "spins_J": [
+            0
+          ],
+          "full_multiplicity": 1
+        },
+        {
+          "energy_M": 0.4159496022,
+          "spins_J": [
+            1
+          ],
+          "full_multiplicity": 3
+        },
+        {
+          "energy_M": 0.4480643671,
+          "spins_J": [
+            1,
+            1
+          ],
+          "full_multiplicity": 6
+        },
+        {
+          "energy_M": 0.4489724388,
+          "spins_J": [
+            2
+          ],
+          "full_multiplicity": 5
+        }
+      ],
+      "bridge_bond_profile": [
+        {
+          "edge": [
+            0,
+            10
+          ],
+          "m_b": 0.0696427875,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0678935918
+        },
+        {
+          "edge": [
+            10,
+            11
+          ],
+          "m_b": 0.0105654192,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.2311337275
+        },
+        {
+          "edge": [
+            11,
+            1
+          ],
+          "m_b": 0.0696427875,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0678935918
+        }
+      ]
+    },
+    "d=4_N=13": {
+      "d": 4,
+      "N": 13,
+      "Sz0_dim": 212941,
+      "lambda_0": 0.417502456,
+      "ground_spins_J": [
+        1
+      ],
+      "full_ground_multiplicity": 3,
+      "Delta_lambda0_vs_2Y22inf": -0.001791205,
+      "Delta_lambda0_vs_2Y22_t7": -0.0016654823,
+      "Delta_lambda0_vs_2Y222": 0.0162769618,
+      "local_step_rate_abs_Delta_lambda0_inf": 1.741379,
+      "low_multiplet_spectrum": [
+        {
+          "energy_M": 0.417502456,
+          "spins_J": [
+            1
+          ],
+          "full_multiplicity": 3
+        },
+        {
+          "energy_M": 0.4218895752,
+          "spins_J": [
+            0
+          ],
+          "full_multiplicity": 1
+        },
+        {
+          "energy_M": 0.4539711734,
+          "spins_J": [
+            0,
+            0
+          ],
+          "full_multiplicity": 2
+        },
+        {
+          "energy_M": 0.4613612241,
+          "spins_J": [
+            1,
+            1
+          ],
+          "full_multiplicity": 6
+        }
+      ],
+      "bridge_bond_profile": [
+        {
+          "edge": [
+            0,
+            10
+          ],
+          "m_b": 0.0697890771,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0359823385
+        },
+        {
+          "edge": [
+            10,
+            11
+          ],
+          "m_b": 0.0062982475,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0671300906
+        },
+        {
+          "edge": [
+            11,
+            12
+          ],
+          "m_b": 0.0062982475,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0671300906
+        },
+        {
+          "edge": [
+            12,
+            1
+          ],
+          "m_b": 0.0697890771,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0359823385
+        }
+      ]
+    },
+    "d=5_N=14": {
+      "d": 5,
+      "N": 14,
+      "Sz0_dim": 616227,
+      "lambda_0": 0.4180006112,
+      "ground_spins_J": [
+        0
+      ],
+      "full_ground_multiplicity": 1,
+      "Delta_lambda0_vs_2Y22inf": -0.0012930498,
+      "Delta_lambda0_vs_2Y22_t7": -0.0011673272,
+      "Delta_lambda0_vs_2Y222": 0.016775117,
+      "local_step_rate_abs_Delta_lambda0_inf": 0.325885,
+      "low_multiplet_spectrum": [
+        {
+          "energy_M": 0.4180006112,
+          "spins_J": [
+            0
+          ],
+          "full_multiplicity": 1
+        },
+        {
+          "energy_M": 0.4195724066,
+          "spins_J": [
+            1
+          ],
+          "full_multiplicity": 3
+        },
+        {
+          "energy_M": 0.4592906107,
+          "spins_J": [
+            1,
+            1
+          ],
+          "full_multiplicity": 6
+        },
+        {
+          "energy_M": 0.463043364,
+          "spins_J": [
+            0,
+            0
+          ],
+          "full_multiplicity": 2
+        }
+      ],
+      "bridge_bond_profile": [
+        {
+          "edge": [
+            0,
+            10
+          ],
+          "m_b": 0.069815339,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0324667792
+        },
+        {
+          "edge": [
+            10,
+            11
+          ],
+          "m_b": 0.0058489705,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0460858993
+        },
+        {
+          "edge": [
+            11,
+            12
+          ],
+          "m_b": 0.0011310208,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0380756209
+        },
+        {
+          "edge": [
+            12,
+            13
+          ],
+          "m_b": 0.0058489705,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0460858993
+        },
+        {
+          "edge": [
+            13,
+            1
+          ],
+          "m_b": 0.069815339,
+          "Delta_Sigma_agr_vs_inf_AKLT": 0.0324667792
+        }
+      ]
+    }
+  },
+  "part3_exploratory_Lleaf1_comparison": {
+    "_grade": "PREFLIGHT_EXPLORATORY (retained from P4 for L_leaf=1 vs L_leaf=2 comparison)",
+    "star_tail_inf_floor": 0.1868840119,
+    "by_d": {
+      "d=1_N=6": {
+        "lambda_0": 0.2408194911,
+        "ground_spins_J": [
+          0
+        ],
+        "Delta_lambda0_vs_2star_tail_inf": -0.1329485327,
+        "local_step_rate_abs": null
+      },
+      "d=2_N=7": {
+        "lambda_0": 0.332543645,
+        "ground_spins_J": [
+          3
+        ],
+        "Delta_lambda0_vs_2star_tail_inf": -0.0412243788,
+        "local_step_rate_abs": 1.170932
+      },
+      "d=3_N=8": {
+        "lambda_0": 0.34201844,
+        "ground_spins_J": [
+          0
+        ],
+        "Delta_lambda0_vs_2star_tail_inf": -0.0317495838,
+        "local_step_rate_abs": 0.26115
+      },
+      "d=4_N=9": {
+        "lambda_0": 0.3652081475,
+        "ground_spins_J": [
+          3
+        ],
+        "Delta_lambda0_vs_2star_tail_inf": -0.0085598763,
+        "local_step_rate_abs": 1.310794
+      },
+      "d=5_N=10": {
+        "lambda_0": 0.3679559944,
+        "ground_spins_J": [
+          0
+        ],
+        "Delta_lambda0_vs_2star_tail_inf": -0.0058120294,
+        "local_step_rate_abs": 0.387156
+      },
+      "d=6_N=11": {
+        "lambda_0": 0.3723835286,
+        "ground_spins_J": [
+          3
+        ],
+        "Delta_lambda0_vs_2star_tail_inf": -0.0013844952,
+        "local_step_rate_abs": 1.434594
+      }
+    }
+  }
+}

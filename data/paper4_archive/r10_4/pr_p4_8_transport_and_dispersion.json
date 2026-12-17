@@ -1,0 +1,2580 @@
+{
+  "gate": "PR-P4-8",
+  "preregistration_commit": {
+    "Rcf-Theory": "660f7af",
+    "artifacts-": "f98c917"
+  },
+  "residual_norm_rule": "All operator/stationarity residuals explicitly declare their norm (fro or max_abs).",
+  "superoperator_self_audit": {
+    "C4": {
+      "ladder_norm_rel_err": 6.661338147750939e-16,
+      "reduced_vs_full_liouv_fro_residual_unit_X": 1.0582346020329108e-14,
+      "supermatrix_sector_sum_vs_full_fro_residual_unit_X": 1.0122487952699227e-14,
+      "relative_fro_residual": 2.460695010674103e-15
+    },
+    "C6": {
+      "ladder_norm_rel_err": 1.2212453270876722e-15,
+      "reduced_vs_full_liouv_fro_residual_unit_X": 4.783657011997803e-14,
+      "supermatrix_sector_sum_vs_full_fro_residual_unit_X": 4.750645813306091e-14,
+      "relative_fro_residual": 7.25928856072467e-15
+    }
+  },
+  "part1a_resistance_energy_r_scans": {
+    "ring_C4_z2": {
+      "0.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.0,
+        "W_recoil": 0.0,
+        "S_cross": 0.0,
+        "R_M_pct": null,
+        "R_E_pct": null,
+        "ness_fro_residual": 4.4e-15
+      },
+      "0.25": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.33239246,
+        "W_recoil": 0.18692034,
+        "S_cross": 0.66478493,
+        "R_M_pct": 56.2348,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 1.74e-15
+      },
+      "0.5": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.47263832,
+        "W_recoil": 0.26531869,
+        "S_cross": 0.94527664,
+        "R_M_pct": 56.1357,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 1.11e-15
+      },
+      "1.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.54672252,
+        "W_recoil": 0.30600557,
+        "S_cross": 1.09344504,
+        "R_M_pct": 55.9709,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 1.58e-15
+      },
+      "2.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.57486009,
+        "W_recoil": 0.32117611,
+        "S_cross": 1.14972019,
+        "R_M_pct": 55.8703,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 1.22e-15
+      },
+      "5.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.58410355,
+        "W_recoil": 0.32611645,
+        "S_cross": 1.16820709,
+        "R_M_pct": 55.832,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 2.44e-15
+      },
+      "10.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.58548549,
+        "W_recoil": 0.3268531,
+        "S_cross": 1.17097098,
+        "R_M_pct": 55.826,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 2.43e-15
+      }
+    },
+    "ring_C6_z2": {
+      "0.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.0,
+        "W_recoil": 0.0,
+        "S_cross": 0.0,
+        "R_M_pct": null,
+        "R_E_pct": null,
+        "ness_fro_residual": 2.35e-14
+      },
+      "0.25": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.58483598,
+        "W_recoil": 0.43536744,
+        "S_cross": 1.16967196,
+        "R_M_pct": 74.4427,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 2.31e-14
+      },
+      "0.5": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.75980296,
+        "W_recoil": 0.52769519,
+        "S_cross": 1.51960593,
+        "R_M_pct": 69.4516,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 2.59e-14
+      },
+      "1.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.84906834,
+        "W_recoil": 0.56356299,
+        "S_cross": 1.69813667,
+        "R_M_pct": 66.3743,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 5.83e-14
+      },
+      "2.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.88352035,
+        "W_recoil": 0.57335603,
+        "S_cross": 1.7670407,
+        "R_M_pct": 64.8945,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 2.25e-14
+      },
+      "5.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.89338919,
+        "W_recoil": 0.57251097,
+        "S_cross": 1.78677837,
+        "R_M_pct": 64.083,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 2.39e-14
+      },
+      "10.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.89418003,
+        "W_recoil": 0.57124925,
+        "S_cross": 1.78836005,
+        "R_M_pct": 63.8853,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 2.44e-14
+      }
+    },
+    "star_N4_z3": {
+      "0.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.428611,
+        "W_recoil": 0.428611,
+        "S_cross": 0.85722199,
+        "R_M_pct": 100.0,
+        "R_E_pct": null,
+        "ness_fro_residual": 5.91e-14
+      },
+      "0.05": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.42998997,
+        "W_recoil": 0.42749503,
+        "S_cross": 0.85997994,
+        "R_M_pct": 99.4198,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 6.23e-15
+      },
+      "0.25": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.45291716,
+        "W_recoil": 0.40707658,
+        "S_cross": 0.90583433,
+        "R_M_pct": 89.8788,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 7.11e-15
+      },
+      "0.5": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.48157861,
+        "W_recoil": 0.37912898,
+        "S_cross": 0.96315721,
+        "R_M_pct": 78.7263,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 4.08e-15
+      },
+      "1.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.50391254,
+        "W_recoil": 0.35580013,
+        "S_cross": 1.00782508,
+        "R_M_pct": 70.6075,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 9.94e-15
+      },
+      "2.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.51214215,
+        "W_recoil": 0.34626161,
+        "S_cross": 1.02428429,
+        "R_M_pct": 67.6104,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 3.16e-15
+      },
+      "5.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.51454279,
+        "W_recoil": 0.3431772,
+        "S_cross": 1.02908558,
+        "R_M_pct": 66.6956,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 1.12e-14
+      },
+      "10.0": {
+        "commutant_kernel_dim": 1,
+        "M_bar": 0.51488129,
+        "W_recoil": 0.34272082,
+        "S_cross": 1.02976258,
+        "R_M_pct": 66.5631,
+        "R_E_pct": 100.0,
+        "ness_fro_residual": 4.76e-15
+      }
+    }
+  },
+  "part1b_liouvillian_dispersion": {
+    "C4": {
+      "m=0_K=0.0pi": {
+        "0.0": {
+          "sector_dim": 29,
+          "sector_slowest": {
+            "Gamma": 0.19532763,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.19532763,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.858572,
+            "M_overlap": 0.858572,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.474476
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 2.03225408,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.862342,
+            "M_overlap": 0.0,
+            "Jflux_overlap": 0.862342,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.86803095,
+            "abs_omega": 0.05121813,
+            "M_biorth_amp": 0.609806,
+            "M_overlap": 0.135758
+          }
+        },
+        "0.25": {
+          "sector_dim": 29,
+          "sector_slowest": {
+            "Gamma": 0.21826711,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.21826711,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.85243,
+            "M_overlap": 0.852335,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.311369
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.21826711,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.85243,
+            "M_overlap": 0.852335,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.311369
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.68201704,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 1.160818,
+            "M_overlap": 0.791011
+          }
+        },
+        "0.5": {
+          "sector_dim": 29,
+          "sector_slowest": {
+            "Gamma": 0.2181995,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.2181995,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.853987,
+            "M_overlap": 0.853927,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.252974
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.2181995,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.853987,
+            "M_overlap": 0.853927,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.252974
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.68009599,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 1.124972,
+            "M_overlap": 0.793555
+          }
+        },
+        "1.0": {
+          "sector_dim": 29,
+          "sector_slowest": {
+            "Gamma": 0.2142408,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.2142408,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.856345,
+            "M_overlap": 0.856322,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.22765
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.2142408,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.856345,
+            "M_overlap": 0.856322,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.22765
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.67963944,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 1.117533,
+            "M_overlap": 0.794009
+          }
+        },
+        "2.0": {
+          "sector_dim": 29,
+          "sector_slowest": {
+            "Gamma": 0.2122312,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.2122312,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.85724,
+            "M_overlap": 0.857233,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.219608
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.2122312,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.85724,
+            "M_overlap": 0.857233,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.219608
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.6795266,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 1.115763,
+            "M_overlap": 0.794111
+          }
+        },
+        "5.0": {
+          "sector_dim": 29,
+          "sector_slowest": {
+            "Gamma": 0.21153907,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.21153907,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.857511,
+            "M_overlap": 0.85751,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.217169
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.21153907,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.857511,
+            "M_overlap": 0.85751,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.217169
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.67949509,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 1.115274,
+            "M_overlap": 0.794138
+          }
+        },
+        "10.0": {
+          "sector_dim": 29,
+          "sector_slowest": {
+            "Gamma": 0.21143468,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.21143468,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.857551,
+            "M_overlap": 0.85755,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.216813
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.21143468,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.857551,
+            "M_overlap": 0.85755,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.216813
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.67949059,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 1.115204,
+            "M_overlap": 0.794142
+          }
+        }
+      },
+      "m=1_K=0.5pi": {
+        "0.0": {
+          "sector_dim": 18,
+          "sector_slowest": {
+            "Gamma": 0.50754001,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.50754001,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.327124,
+            "M_overlap": 0.0,
+            "Jflux_overlap": 0.308292,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.30593384,
+            "abs_omega": 0.03606075,
+            "subspace_overlap": 0.67831,
+            "M_overlap": 0.0,
+            "Jflux_overlap": 0.627456,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.26943566,
+            "abs_omega": 0.08113665,
+            "M_biorth_amp": 0.836222,
+            "M_overlap": 0.241805
+          }
+        },
+        "0.25": {
+          "sector_dim": 18,
+          "sector_slowest": {
+            "Gamma": 0.53674673,
+            "abs_omega": 0.51073342
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.53674673,
+            "abs_omega": 0.51073342,
+            "subspace_overlap": 0.3591,
+            "M_overlap": 0.187826,
+            "Jflux_overlap": 0.164847,
+            "M_biorth_amp": 0.142998
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.43111595,
+            "abs_omega": 0.46725021,
+            "subspace_overlap": 0.589598,
+            "M_overlap": 0.275927,
+            "Jflux_overlap": 0.305182,
+            "M_biorth_amp": 0.338991
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.43111595,
+            "abs_omega": 0.46725021,
+            "M_biorth_amp": 0.338991,
+            "M_overlap": 0.275927
+          }
+        },
+        "0.5": {
+          "sector_dim": 18,
+          "sector_slowest": {
+            "Gamma": 0.53966336,
+            "abs_omega": 1.00963638
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.53966336,
+            "abs_omega": 1.00963638,
+            "subspace_overlap": 0.372556,
+            "M_overlap": 0.194365,
+            "Jflux_overlap": 0.175987,
+            "M_biorth_amp": 0.138347
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.44589298,
+            "abs_omega": 0.97287179,
+            "subspace_overlap": 0.552404,
+            "M_overlap": 0.237536,
+            "Jflux_overlap": 0.308446,
+            "M_biorth_amp": 0.34521
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.44589298,
+            "abs_omega": 0.97287179,
+            "M_biorth_amp": 0.34521,
+            "M_overlap": 0.237536
+          }
+        },
+        "1.0": {
+          "sector_dim": 18,
+          "sector_slowest": {
+            "Gamma": 0.54019162,
+            "abs_omega": 2.00616186
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.54019162,
+            "abs_omega": 2.00616186,
+            "subspace_overlap": 0.359956,
+            "M_overlap": 0.184909,
+            "Jflux_overlap": 0.174514,
+            "M_biorth_amp": 0.133791
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.45638458,
+            "abs_omega": 1.98218226,
+            "subspace_overlap": 0.515653,
+            "M_overlap": 0.215291,
+            "Jflux_overlap": 0.297285,
+            "M_biorth_amp": 0.350159
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.45638458,
+            "abs_omega": 1.98218226,
+            "M_biorth_amp": 0.350159,
+            "M_overlap": 0.215291
+          }
+        },
+        "2.0": {
+          "sector_dim": 18,
+          "sector_slowest": {
+            "Gamma": 0.54013383,
+            "abs_omega": 4.00331002
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.54013383,
+            "abs_omega": 4.00331002,
+            "subspace_overlap": 0.310517,
+            "M_overlap": 0.148954,
+            "Jflux_overlap": 0.161464,
+            "M_biorth_amp": 0.129285
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.46069841,
+            "abs_omega": 3.99013254,
+            "subspace_overlap": 0.495175,
+            "M_overlap": 0.20355,
+            "Jflux_overlap": 0.290617,
+            "M_biorth_amp": 0.348886
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.94084375,
+            "abs_omega": 1.98227174,
+            "M_biorth_amp": 0.414142,
+            "M_overlap": 0.152223
+          }
+        },
+        "5.0": {
+          "sector_dim": 18,
+          "sector_slowest": {
+            "Gamma": 0.54012166,
+            "abs_omega": 10.00133702
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.54012166,
+            "abs_omega": 10.00133702,
+            "subspace_overlap": 0.25615,
+            "M_overlap": 0.109984,
+            "Jflux_overlap": 0.14616,
+            "M_biorth_amp": 0.125597
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.46216338,
+            "abs_omega": 9.99591641,
+            "subspace_overlap": 0.487066,
+            "M_overlap": 0.198762,
+            "Jflux_overlap": 0.288127,
+            "M_biorth_amp": 0.347725
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.94378106,
+            "abs_omega": 4.99241765,
+            "M_biorth_amp": 0.466455,
+            "M_overlap": 0.160695
+          }
+        },
+        "10.0": {
+          "sector_dim": 18,
+          "sector_slowest": {
+            "Gamma": 0.54012589,
+            "abs_omega": 20.00066801
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.54012589,
+            "abs_omega": 20.00066801,
+            "subspace_overlap": 0.242693,
+            "M_overlap": 0.100405,
+            "Jflux_overlap": 0.142288,
+            "M_biorth_amp": 0.124759
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.46238506,
+            "abs_omega": 19.99794772,
+            "subspace_overlap": 0.48578,
+            "M_overlap": 0.197994,
+            "Jflux_overlap": 0.287741,
+            "M_biorth_amp": 0.347512
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.94427483,
+            "abs_omega": 9.99616727,
+            "M_biorth_amp": 0.476268,
+            "M_overlap": 0.16193
+          }
+        }
+      },
+      "m=2_K=1.0pi": {
+        "0.0": {
+          "sector_dim": 26,
+          "sector_slowest": {
+            "Gamma": 0.61911495,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.83333333,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.287197,
+            "M_overlap": 0.287185,
+            "Jflux_overlap": 1.2e-05,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 2.4455322,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.744921,
+            "M_overlap": 0.744921,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.083743
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.84985939,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.680272,
+            "M_overlap": 0.683994
+          }
+        },
+        "0.25": {
+          "sector_dim": 26,
+          "sector_slowest": {
+            "Gamma": 0.61632192,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.83028864,
+            "abs_omega": 1.00280332,
+            "subspace_overlap": 0.324595,
+            "M_overlap": 0.192619,
+            "Jflux_overlap": 0.131976,
+            "M_biorth_amp": 0.081649
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 2.5675368,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.452122,
+            "M_overlap": 0.374191,
+            "Jflux_overlap": 0.077931,
+            "M_biorth_amp": 0.077997
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.76348056,
+            "abs_omega": 0.99962114,
+            "M_biorth_amp": 0.433729,
+            "M_overlap": 0.216568
+          }
+        },
+        "0.5": {
+          "sector_dim": 26,
+          "sector_slowest": {
+            "Gamma": 0.61129534,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.82774968,
+            "abs_omega": 2.00322107,
+            "subspace_overlap": 0.255883,
+            "M_overlap": 0.117001,
+            "Jflux_overlap": 0.138882,
+            "M_biorth_amp": 0.099938
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.4865508,
+            "abs_omega": 1.58840254,
+            "subspace_overlap": 0.402811,
+            "M_overlap": 0.222639,
+            "Jflux_overlap": 0.180172,
+            "M_biorth_amp": 0.315752
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.4865508,
+            "abs_omega": 1.58840254,
+            "M_biorth_amp": 0.315752,
+            "M_overlap": 0.222639
+          }
+        },
+        "1.0": {
+          "sector_dim": 26,
+          "sector_slowest": {
+            "Gamma": 0.60718623,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.82628575,
+            "abs_omega": 4.00106447,
+            "subspace_overlap": 0.198591,
+            "M_overlap": 0.067188,
+            "Jflux_overlap": 0.131403,
+            "M_biorth_amp": 0.108662
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.4583194,
+            "abs_omega": 3.05632996,
+            "subspace_overlap": 0.357812,
+            "M_overlap": 0.164118,
+            "Jflux_overlap": 0.193694,
+            "M_biorth_amp": 0.322199
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.4583194,
+            "abs_omega": 3.05632996,
+            "M_biorth_amp": 0.322199,
+            "M_overlap": 0.164118
+          }
+        },
+        "2.0": {
+          "sector_dim": 26,
+          "sector_slowest": {
+            "Gamma": 0.60556617,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.82690058,
+            "abs_omega": 7.99991555,
+            "subspace_overlap": 0.176825,
+            "M_overlap": 0.049582,
+            "Jflux_overlap": 0.127244,
+            "M_biorth_amp": 0.110003
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.44478105,
+            "abs_omega": 6.03223729,
+            "subspace_overlap": 0.321166,
+            "M_overlap": 0.13022,
+            "Jflux_overlap": 0.190946,
+            "M_biorth_amp": 0.333948
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 3.32744598,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.45708,
+            "M_overlap": 0.178715
+          }
+        },
+        "5.0": {
+          "sector_dim": 26,
+          "sector_slowest": {
+            "Gamma": 0.60504499,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.82740382,
+            "abs_omega": 19.9998425,
+            "subspace_overlap": 0.170446,
+            "M_overlap": 0.044311,
+            "Jflux_overlap": 0.126135,
+            "M_biorth_amp": 0.109872
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.43941696,
+            "abs_omega": 15.01359289,
+            "subspace_overlap": 0.307841,
+            "M_overlap": 0.118177,
+            "Jflux_overlap": 0.189664,
+            "M_biorth_amp": 0.339091
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 3.33225022,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.529746,
+            "M_overlap": 0.17568
+          }
+        },
+        "10.0": {
+          "sector_dim": 26,
+          "sector_slowest": {
+            "Gamma": 0.60496777,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.82749452,
+            "abs_omega": 39.99991098,
+            "subspace_overlap": 0.16954,
+            "M_overlap": 0.043549,
+            "Jflux_overlap": 0.125992,
+            "M_biorth_amp": 0.109821
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.43856216,
+            "abs_omega": 30.00685305,
+            "subspace_overlap": 0.305816,
+            "M_overlap": 0.116354,
+            "Jflux_overlap": 0.189462,
+            "M_biorth_amp": 0.339923
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 3.33305657,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.542545,
+            "M_overlap": 0.175174
+          }
+        }
+      }
+    },
+    "C6": {
+      "m=0_K=0.0pi": {
+        "0.0": {
+          "sector_dim": 733,
+          "sector_slowest": {
+            "Gamma": 0.1685254,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.1685254,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.913455,
+            "M_overlap": 0.913455,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.37029
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.45717557,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.915857,
+            "M_overlap": 0.915853,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.73421875,
+            "abs_omega": 0.00408556,
+            "M_biorth_amp": 1.398189,
+            "M_overlap": 0.372515
+          }
+        },
+        "0.25": {
+          "sector_dim": 733,
+          "sector_slowest": {
+            "Gamma": 0.24330567,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.24330567,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.917302,
+            "M_overlap": 0.9173,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.186897
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.24330567,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.917302,
+            "M_overlap": 0.9173,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.186897
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.95862963,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.861834,
+            "M_overlap": 0.112632
+          }
+        },
+        "0.5": {
+          "sector_dim": 733,
+          "sector_slowest": {
+            "Gamma": 0.26329839,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.26329839,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.922629,
+            "M_overlap": 0.922619,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.154994
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.26329839,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.922629,
+            "M_overlap": 0.922619,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.154994
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 0.94356575,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.317956,
+            "M_overlap": 0.33137
+          }
+        },
+        "1.0": {
+          "sector_dim": 733,
+          "sector_slowest": {
+            "Gamma": 0.269095,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.269095,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.9271,
+            "M_overlap": 0.927084,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.140053
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.269095,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.9271,
+            "M_overlap": 0.927084,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.140053
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 0.9757757,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.364544,
+            "M_overlap": 0.421112
+          }
+        },
+        "2.0": {
+          "sector_dim": 733,
+          "sector_slowest": {
+            "Gamma": 0.26974339,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.26974339,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.929559,
+            "M_overlap": 0.92955,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.134519
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.26974339,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.929559,
+            "M_overlap": 0.92955,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.134519
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 0.98556392,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.362101,
+            "M_overlap": 0.485249
+          }
+        },
+        "5.0": {
+          "sector_dim": 733,
+          "sector_slowest": {
+            "Gamma": 0.26859158,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.26859158,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.930774,
+            "M_overlap": 0.930771,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.133481
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.26859158,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.930774,
+            "M_overlap": 0.930771,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.133481
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 0.98076556,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.322718,
+            "M_overlap": 0.538948
+          }
+        },
+        "10.0": {
+          "sector_dim": 733,
+          "sector_slowest": {
+            "Gamma": 0.26804281,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.26804281,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.931017,
+            "M_overlap": 0.931016,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.133593
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.26804281,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.931017,
+            "M_overlap": 0.931016,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.133593
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.01789152,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.387532,
+            "M_overlap": 0.405377
+          }
+        }
+      },
+      "m=1_K=0.333333pi": {
+        "0.0": {
+          "sector_dim": 676,
+          "sector_slowest": {
+            "Gamma": 0.46463735,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.46463735,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.058425,
+            "M_overlap": 0.0,
+            "Jflux_overlap": 0.058421,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.9395899,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.305715,
+            "M_overlap": 0.305715,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.401281
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.91863289,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 3.198844,
+            "M_overlap": 0.01446
+          }
+        },
+        "0.25": {
+          "sector_dim": 676,
+          "sector_slowest": {
+            "Gamma": 0.51088504,
+            "abs_omega": 0.45481582
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.51088504,
+            "abs_omega": 0.45481582,
+            "subspace_overlap": 0.164513,
+            "M_overlap": 0.106957,
+            "Jflux_overlap": 0.055533,
+            "M_biorth_amp": 0.089605
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.67116286,
+            "abs_omega": 0.47671204,
+            "subspace_overlap": 0.224877,
+            "M_overlap": 0.103593,
+            "Jflux_overlap": 0.118526,
+            "M_biorth_amp": 0.052189
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.85007839,
+            "abs_omega": 0.35835825,
+            "M_biorth_amp": 0.74829,
+            "M_overlap": 0.00871
+          }
+        },
+        "0.5": {
+          "sector_dim": 676,
+          "sector_slowest": {
+            "Gamma": 0.53087811,
+            "abs_omega": 0.89700738
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.53087811,
+            "abs_omega": 0.89700738,
+            "subspace_overlap": 0.177429,
+            "M_overlap": 0.098609,
+            "Jflux_overlap": 0.077023,
+            "M_biorth_amp": 0.06659
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.02466136,
+            "abs_omega": 0.85625302,
+            "subspace_overlap": 0.228873,
+            "M_overlap": 0.125619,
+            "Jflux_overlap": 0.102266,
+            "M_biorth_amp": 0.11248
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.23495479,
+            "abs_omega": 0.68520418,
+            "M_biorth_amp": 0.668082,
+            "M_overlap": 0.084942
+          }
+        },
+        "1.0": {
+          "sector_dim": 676,
+          "sector_slowest": {
+            "Gamma": 0.54177837,
+            "abs_omega": 1.78104146
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.54177837,
+            "abs_omega": 1.78104146,
+            "subspace_overlap": 0.159482,
+            "M_overlap": 0.082275,
+            "Jflux_overlap": 0.076391,
+            "M_biorth_amp": 0.051555
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.04619618,
+            "abs_omega": 1.70663716,
+            "subspace_overlap": 0.216869,
+            "M_overlap": 0.106667,
+            "Jflux_overlap": 0.109427,
+            "M_biorth_amp": 0.075507
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.19747031,
+            "abs_omega": 1.343557,
+            "M_biorth_amp": 0.279982,
+            "M_overlap": 0.067735
+          }
+        },
+        "2.0": {
+          "sector_dim": 676,
+          "sector_slowest": {
+            "Gamma": 0.54747967,
+            "abs_omega": 3.55203792
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.54747967,
+            "abs_omega": 3.55203792,
+            "subspace_overlap": 0.100549,
+            "M_overlap": 0.049426,
+            "Jflux_overlap": 0.050899,
+            "M_biorth_amp": 0.040545
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.80124063,
+            "abs_omega": 2.95651482,
+            "subspace_overlap": 0.162242,
+            "M_overlap": 0.066108,
+            "Jflux_overlap": 0.094835,
+            "M_biorth_amp": 0.107455
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.21373023,
+            "abs_omega": 2.67032092,
+            "M_biorth_amp": 0.218736,
+            "M_overlap": 0.045634
+          }
+        },
+        "5.0": {
+          "sector_dim": 676,
+          "sector_slowest": {
+            "Gamma": 0.55239704,
+            "abs_omega": 8.87235757
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.55239704,
+            "abs_omega": 8.87235757,
+            "subspace_overlap": 0.020877,
+            "M_overlap": 0.009968,
+            "Jflux_overlap": 0.01073,
+            "M_biorth_amp": 0.03046
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.801338,
+            "abs_omega": 7.41136695,
+            "subspace_overlap": 0.113966,
+            "M_overlap": 0.044451,
+            "Jflux_overlap": 0.068814,
+            "M_biorth_amp": 0.105738
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.8569598,
+            "abs_omega": 0.00552536,
+            "M_biorth_amp": 0.264596,
+            "M_overlap": 0.01818
+          }
+        },
+        "10.0": {
+          "sector_dim": 676,
+          "sector_slowest": {
+            "Gamma": 0.55635247,
+            "abs_omega": 17.74638449
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.55635247,
+            "abs_omega": 17.74638449,
+            "subspace_overlap": 0.002957,
+            "M_overlap": 0.001306,
+            "Jflux_overlap": 0.001419,
+            "M_biorth_amp": 0.025481
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.80244041,
+            "abs_omega": 14.82810059,
+            "subspace_overlap": 0.083487,
+            "M_overlap": 0.031255,
+            "Jflux_overlap": 0.051745,
+            "M_biorth_amp": 0.104932
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 4.24941221,
+            "abs_omega": 10.00287549,
+            "M_biorth_amp": 0.162764,
+            "M_overlap": 0.030663
+          }
+        }
+      },
+      "m=2_K=0.666667pi": {
+        "0.0": {
+          "sector_dim": 722,
+          "sector_slowest": {
+            "Gamma": 0.55938309,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.55938309,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.147003,
+            "M_overlap": 0.0,
+            "Jflux_overlap": 0.146968,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 2.16248707,
+            "abs_omega": 0.12835976,
+            "subspace_overlap": 0.343463,
+            "M_overlap": 0.343463,
+            "Jflux_overlap": 0.0,
+            "M_biorth_amp": 0.277493
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.3153199,
+            "abs_omega": 0.00447518,
+            "M_biorth_amp": 1.339308,
+            "M_overlap": 0.013762
+          }
+        },
+        "0.25": {
+          "sector_dim": 722,
+          "sector_slowest": {
+            "Gamma": 0.60460616,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.60460616,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.00847,
+            "M_overlap": 0.002222,
+            "Jflux_overlap": 0.005726,
+            "M_biorth_amp": 0.079958
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.65083602,
+            "abs_omega": 0.45561605,
+            "subspace_overlap": 0.172153,
+            "M_overlap": 0.101304,
+            "Jflux_overlap": 0.069933,
+            "M_biorth_amp": 0.066286
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.60982391,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.600116,
+            "M_overlap": 0.002337
+          }
+        },
+        "0.5": {
+          "sector_dim": 722,
+          "sector_slowest": {
+            "Gamma": 0.61978578,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.61978578,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.008957,
+            "M_overlap": 0.000463,
+            "Jflux_overlap": 0.008443,
+            "M_biorth_amp": 0.058336
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.66315349,
+            "abs_omega": 0.90904889,
+            "subspace_overlap": 0.158748,
+            "M_overlap": 0.088413,
+            "Jflux_overlap": 0.069941,
+            "M_biorth_amp": 0.057093
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.41470595,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.369453,
+            "M_overlap": 0.002505
+          }
+        },
+        "1.0": {
+          "sector_dim": 722,
+          "sector_slowest": {
+            "Gamma": 0.62834541,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.62834541,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.005912,
+            "M_overlap": 1e-06,
+            "Jflux_overlap": 0.00587,
+            "M_biorth_amp": 0.040367
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.93353944,
+            "abs_omega": 2.12552517,
+            "subspace_overlap": 0.121404,
+            "M_overlap": 0.048476,
+            "Jflux_overlap": 0.070528,
+            "M_biorth_amp": 0.133953
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.35893152,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.168316,
+            "M_overlap": 0.018421
+          }
+        },
+        "2.0": {
+          "sector_dim": 722,
+          "sector_slowest": {
+            "Gamma": 0.63181471,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.63181471,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.001938,
+            "M_overlap": 5.3e-05,
+            "Jflux_overlap": 0.00184,
+            "M_biorth_amp": 0.032259
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.94295027,
+            "abs_omega": 4.24387354,
+            "subspace_overlap": 0.079459,
+            "M_overlap": 0.031424,
+            "Jflux_overlap": 0.046553,
+            "M_biorth_amp": 0.120442
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 4.57938798,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.251467,
+            "M_overlap": 0.014946
+          }
+        },
+        "5.0": {
+          "sector_dim": 722,
+          "sector_slowest": {
+            "Gamma": 0.63306341,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.63306341,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.000309,
+            "M_overlap": 0.000127,
+            "Jflux_overlap": 0.000175,
+            "M_biorth_amp": 0.028798
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 3.18893445,
+            "abs_omega": 14.7423426,
+            "subspace_overlap": 0.043314,
+            "M_overlap": 0.014016,
+            "Jflux_overlap": 0.029061,
+            "M_biorth_amp": 0.090244
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 4.58088919,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.435328,
+            "M_overlap": 0.015935
+          }
+        },
+        "10.0": {
+          "sector_dim": 722,
+          "sector_slowest": {
+            "Gamma": 0.63356954,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.63356954,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.000178,
+            "M_overlap": 0.00012,
+            "Jflux_overlap": 1.8e-05,
+            "M_biorth_amp": 0.027879
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 3.69400433,
+            "abs_omega": 32.48065965,
+            "subspace_overlap": 0.038406,
+            "M_overlap": 0.010971,
+            "Jflux_overlap": 0.027142,
+            "M_biorth_amp": 0.085283
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 4.58287826,
+            "abs_omega": 0.0,
+            "M_biorth_amp": 0.460742,
+            "M_overlap": 0.015736
+          }
+        }
+      },
+      "m=3_K=1.0pi": {
+        "0.0": {
+          "sector_dim": 684,
+          "sector_slowest": {
+            "Gamma": 0.61318865,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.65408866,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.250236,
+            "M_overlap": 0.0,
+            "Jflux_overlap": 0.250236,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.83333333,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.477998,
+            "M_overlap": 0.477542,
+            "Jflux_overlap": 0.000457,
+            "M_biorth_amp": 0.0
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.7714375,
+            "abs_omega": 0.15589395,
+            "M_biorth_amp": 1.094967,
+            "M_overlap": 0.272406
+          }
+        },
+        "0.25": {
+          "sector_dim": 684,
+          "sector_slowest": {
+            "Gamma": 0.61606204,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.67645499,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.178398,
+            "M_overlap": 0.140668,
+            "Jflux_overlap": 0.03773,
+            "M_biorth_amp": 0.007758
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 0.83622843,
+            "abs_omega": 0.76400441,
+            "subspace_overlap": 0.27875,
+            "M_overlap": 0.160818,
+            "Jflux_overlap": 0.117931,
+            "M_biorth_amp": 0.056794
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.56710489,
+            "abs_omega": 0.09957449,
+            "M_biorth_amp": 0.727824,
+            "M_overlap": 0.006802
+          }
+        },
+        "0.5": {
+          "sector_dim": 684,
+          "sector_slowest": {
+            "Gamma": 0.622149,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.68601007,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.079982,
+            "M_overlap": 0.07606,
+            "Jflux_overlap": 0.003922,
+            "M_biorth_amp": 0.001189
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.4498426,
+            "abs_omega": 1.75058083,
+            "subspace_overlap": 0.199573,
+            "M_overlap": 0.08792,
+            "Jflux_overlap": 0.111653,
+            "M_biorth_amp": 0.109225
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 1.45831301,
+            "abs_omega": 0.40515665,
+            "M_biorth_amp": 0.362441,
+            "M_overlap": 0.009543
+          }
+        },
+        "1.0": {
+          "sector_dim": 684,
+          "sector_slowest": {
+            "Gamma": 0.62468773,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.69760855,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.021835,
+            "M_overlap": 0.021727,
+            "Jflux_overlap": 0.000107,
+            "M_biorth_amp": 0.002898
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 1.83079061,
+            "abs_omega": 2.63652849,
+            "subspace_overlap": 0.109961,
+            "M_overlap": 0.044085,
+            "Jflux_overlap": 0.065876,
+            "M_biorth_amp": 0.09033
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.31154247,
+            "abs_omega": 1.38869093,
+            "M_biorth_amp": 0.167053,
+            "M_overlap": 0.029572
+          }
+        },
+        "2.0": {
+          "sector_dim": 684,
+          "sector_slowest": {
+            "Gamma": 0.63802156,
+            "abs_omega": 0.0
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.71745246,
+            "abs_omega": 0.0,
+            "subspace_overlap": 0.004668,
+            "M_overlap": 0.00452,
+            "Jflux_overlap": 0.000149,
+            "M_biorth_amp": 0.000204
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 2.19072095,
+            "abs_omega": 8.58880165,
+            "subspace_overlap": 0.077198,
+            "M_overlap": 0.019039,
+            "Jflux_overlap": 0.058159,
+            "M_biorth_amp": 0.093555
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 2.0928998,
+            "abs_omega": 1.50264511,
+            "M_biorth_amp": 0.213804,
+            "M_overlap": 0.01214
+          }
+        },
+        "5.0": {
+          "sector_dim": 684,
+          "sector_slowest": {
+            "Gamma": 0.76135079,
+            "abs_omega": 0.11813082
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.84934379,
+            "abs_omega": 0.10813686,
+            "subspace_overlap": 0.000643,
+            "M_overlap": 0.000624,
+            "Jflux_overlap": 1.9e-05,
+            "M_biorth_amp": 0.022348
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 2.19632361,
+            "abs_omega": 21.48652169,
+            "subspace_overlap": 0.055198,
+            "M_overlap": 0.012626,
+            "Jflux_overlap": 0.042572,
+            "M_biorth_amp": 0.084132
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 3.68497479,
+            "abs_omega": 8.37341843,
+            "M_biorth_amp": 0.118525,
+            "M_overlap": 0.021638
+          }
+        },
+        "10.0": {
+          "sector_dim": 684,
+          "sector_slowest": {
+            "Gamma": 0.76207998,
+            "abs_omega": 0.34371491
+          },
+          "slowest_burden_current_visible": {
+            "Gamma": 0.85031729,
+            "abs_omega": 0.33720166,
+            "subspace_overlap": 0.000188,
+            "M_overlap": 0.000185,
+            "Jflux_overlap": 4e-06,
+            "M_biorth_amp": 0.015948
+          },
+          "dominant_burden_current_mode": {
+            "Gamma": 2.44737423,
+            "abs_omega": 26.42445606,
+            "subspace_overlap": 0.047733,
+            "M_overlap": 0.021076,
+            "Jflux_overlap": 0.026656,
+            "M_biorth_amp": 0.087115
+          },
+          "dominant_M_biorthogonal_mode": {
+            "Gamma": 4.73557802,
+            "abs_omega": 22.14451859,
+            "M_biorth_amp": 0.120933,
+            "M_overlap": 0.020187
+          }
+        }
+      }
+    },
+    "C4_DeltaSz1_triplon_coherence": {
+      "m=0_K=0.0pi": {
+        "0.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.32407342,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.39237478,
+            "abs_omega": 0.0,
+            "overlap": 0.0
+          }
+        },
+        "0.25": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.32241329,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.44522469,
+            "abs_omega": 0.75985938,
+            "overlap": 0.0
+          }
+        },
+        "0.5": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.32033647,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.4757695,
+            "abs_omega": 1.51053819,
+            "overlap": 0.0
+          }
+        },
+        "1.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.31900608,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.49039124,
+            "abs_omega": 3.00521158,
+            "overlap": 0.0
+          }
+        },
+        "2.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.31904003,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.49596204,
+            "abs_omega": 6.00181587,
+            "overlap": 0.0
+          }
+        },
+        "5.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.31953707,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.49826437,
+            "abs_omega": 15.00040894,
+            "overlap": 0.0
+          }
+        },
+        "10.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.31967992,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.49869653,
+            "abs_omega": 30.00016095,
+            "overlap": 0.0
+          }
+        }
+      },
+      "m=1_K=0.5pi": {
+        "0.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.36811869,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.36811869,
+            "abs_omega": 0.0,
+            "overlap": 0.038652
+          }
+        },
+        "0.25": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.38580956,
+            "abs_omega": 0.72175933
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.38580956,
+            "abs_omega": 0.72175933,
+            "overlap": 0.202414
+          }
+        },
+        "0.5": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.41727836,
+            "abs_omega": 1.47553554
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.41727836,
+            "abs_omega": 1.47553554,
+            "overlap": 0.368029
+          }
+        },
+        "1.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.43186989,
+            "abs_omega": 2.98568668
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.43186989,
+            "abs_omega": 2.98568668,
+            "overlap": 0.504393
+          }
+        },
+        "2.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.43757984,
+            "abs_omega": 5.99214156
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.43757984,
+            "abs_omega": 5.99214156,
+            "overlap": 0.585374
+          }
+        },
+        "5.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.43974896,
+            "abs_omega": 14.99670221
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.43974896,
+            "abs_omega": 14.99670221,
+            "overlap": 0.628853
+          }
+        },
+        "10.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.44009797,
+            "abs_omega": 29.99833672
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.44009797,
+            "abs_omega": 29.99833672,
+            "overlap": 0.637421
+          }
+        }
+      },
+      "m=2_K=1.0pi": {
+        "0.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.16666667,
+            "abs_omega": 0.0
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.16666667,
+            "abs_omega": 0.0,
+            "overlap": 0.267343
+          }
+        },
+        "0.25": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.1995398,
+            "abs_omega": 0.22087005
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.1995398,
+            "abs_omega": 0.22087005,
+            "overlap": 0.455292
+          }
+        },
+        "0.5": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.21502536,
+            "abs_omega": 0.47752611
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.21502536,
+            "abs_omega": 0.47752611,
+            "overlap": 0.581965
+          }
+        },
+        "1.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.22133678,
+            "abs_omega": 0.98641169
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.22133678,
+            "abs_omega": 0.98641169,
+            "overlap": 0.738293
+          }
+        },
+        "2.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.22255409,
+            "abs_omega": 1.99261793
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.22255409,
+            "abs_omega": 1.99261793,
+            "overlap": 0.861813
+          }
+        },
+        "5.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.22237657,
+            "abs_omega": 4.99693824
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.22237657,
+            "abs_omega": 4.99693824,
+            "overlap": 0.933318
+          }
+        },
+        "10.0": {
+          "sector_dim": 254,
+          "slowest": {
+            "Gamma": 0.22226763,
+            "abs_omega": 9.99845991
+          },
+          "triplon_coherence_mode": {
+            "Gamma": 0.22226763,
+            "abs_omega": 9.99845991,
+            "overlap": 0.947363
+          }
+        }
+      }
+    }
+  },
+  "part2_propagation_and_attenuation": {
+    "N5_homogeneous_stationary_NESS_r_sweep": {
+      "r0_reconciled_vac_evolved_at_r1": {
+        "stationary_background": false,
+        "r_dynamics": 1.0,
+        "t_max": 5.0,
+        "bg_bond_M": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bg_M_tot": 0.0,
+        "launch_Dtr_bond0": 0.536465,
+        "launch_Dtr_full": 0.666603,
+        "launch_abs_dM0": 0.370401,
+        "peak_Dtr_det_bond": 0.136839,
+        "norm_state_trans_bond_det_over_bond0": 0.255076,
+        "norm_state_trans_bond_det_over_full0": 0.205279,
+        "peak_abs_dM_det": 0.041279,
+        "norm_burden_trans_peak_det_over_dM0": 0.111443,
+        "time_integrated_burden_ratio_det_over_b0": 0.383271,
+        "t_peak_state_det": 1.65,
+        "ballistic_r_t_peak_state": 1.65,
+        "t_peak_burden_det": 2.65,
+        "ballistic_r_t_peak_burden": 2.65,
+        "tau_mid_BG_at_state_peak": 0.225533,
+        "tau_mid_EXC_at_state_peak": 0.329464,
+        "excess_Delta_tau_mid": 0.103931,
+        "sz_block_vs_full_sx_expm_max_abs_err": 2.2e-14
+      },
+      "stationary_NESS_r=0.25": {
+        "stationary_background": true,
+        "r_dynamics": 0.25,
+        "t_max": 14.0,
+        "bg_bond_M": [
+          0.02917,
+          0.05196,
+          0.05196,
+          0.02917
+        ],
+        "bg_M_tot": 0.16226,
+        "launch_Dtr_bond0": 0.510674,
+        "launch_Dtr_full": 0.757716,
+        "launch_abs_dM0": 0.348549,
+        "peak_Dtr_det_bond": 0.069122,
+        "norm_state_trans_bond_det_over_bond0": 0.135355,
+        "norm_state_trans_bond_det_over_full0": 0.091224,
+        "peak_abs_dM_det": 0.014747,
+        "norm_burden_trans_peak_det_over_dM0": 0.04231,
+        "time_integrated_burden_ratio_det_over_b0": 0.273073,
+        "t_peak_state_det": 5.6,
+        "ballistic_r_t_peak_state": 1.4,
+        "t_peak_burden_det": 5.85455,
+        "ballistic_r_t_peak_burden": 1.4636,
+        "tau_mid_BG_at_state_peak": 0.581976,
+        "tau_mid_EXC_at_state_peak": 0.947805,
+        "excess_Delta_tau_mid": 0.365829,
+        "ness_commutant_fro_residual": 4.03e-16
+      },
+      "stationary_NESS_r=0.5": {
+        "stationary_background": true,
+        "r_dynamics": 0.5,
+        "t_max": 11.0,
+        "bg_bond_M": [
+          0.04123,
+          0.06636,
+          0.06636,
+          0.04123
+        ],
+        "bg_M_tot": 0.21518,
+        "launch_Dtr_bond0": 0.501307,
+        "launch_Dtr_full": 0.769856,
+        "launch_abs_dM0": 0.338591,
+        "peak_Dtr_det_bond": 0.121713,
+        "norm_state_trans_bond_det_over_bond0": 0.242791,
+        "norm_state_trans_bond_det_over_full0": 0.158098,
+        "peak_abs_dM_det": 0.029823,
+        "norm_burden_trans_peak_det_over_dM0": 0.088078,
+        "time_integrated_burden_ratio_det_over_b0": 0.402158,
+        "t_peak_state_det": 3.2,
+        "ballistic_r_t_peak_state": 1.6,
+        "t_peak_burden_det": 3.9,
+        "ballistic_r_t_peak_burden": 1.95,
+        "tau_mid_BG_at_state_peak": 0.424701,
+        "tau_mid_EXC_at_state_peak": 0.719222,
+        "excess_Delta_tau_mid": 0.29452,
+        "ness_commutant_fro_residual": 3.72e-16
+      },
+      "stationary_NESS_r=1.0": {
+        "stationary_background": true,
+        "r_dynamics": 1.0,
+        "t_max": 5.5,
+        "bg_bond_M": [
+          0.04686,
+          0.06989,
+          0.06989,
+          0.04686
+        ],
+        "bg_M_tot": 0.2335,
+        "launch_Dtr_bond0": 0.497705,
+        "launch_Dtr_full": 0.780631,
+        "launch_abs_dM0": 0.33345,
+        "peak_Dtr_det_bond": 0.179494,
+        "norm_state_trans_bond_det_over_bond0": 0.360644,
+        "norm_state_trans_bond_det_over_full0": 0.229935,
+        "peak_abs_dM_det": 0.05366,
+        "norm_burden_trans_peak_det_over_dM0": 0.160923,
+        "time_integrated_burden_ratio_det_over_b0": 0.49336,
+        "t_peak_state_det": 1.75,
+        "ballistic_r_t_peak_state": 1.75,
+        "t_peak_burden_det": 2.4,
+        "ballistic_r_t_peak_burden": 2.4,
+        "tau_mid_BG_at_state_peak": 0.24463,
+        "tau_mid_EXC_at_state_peak": 0.452788,
+        "excess_Delta_tau_mid": 0.208158,
+        "sz_block_vs_full_sx_expm_max_abs_err": 1.11e-14,
+        "ness_commutant_fro_residual": 5.41e-16
+      },
+      "stationary_NESS_r=3.0": {
+        "stationary_background": true,
+        "r_dynamics": 3.0,
+        "t_max": 1.83333,
+        "bg_bond_M": [
+          0.04854,
+          0.07106,
+          0.07106,
+          0.04854
+        ],
+        "bg_M_tot": 0.2392,
+        "launch_Dtr_bond0": 0.497484,
+        "launch_Dtr_full": 0.786577,
+        "launch_abs_dM0": 0.331351,
+        "peak_Dtr_det_bond": 0.243422,
+        "norm_state_trans_bond_det_over_bond0": 0.489307,
+        "norm_state_trans_bond_det_over_full0": 0.30947,
+        "peak_abs_dM_det": 0.103781,
+        "norm_burden_trans_peak_det_over_dM0": 0.313207,
+        "time_integrated_burden_ratio_det_over_b0": 0.67953,
+        "t_peak_state_det": 0.61667,
+        "ballistic_r_t_peak_state": 1.85,
+        "t_peak_burden_det": 1.03333,
+        "ballistic_r_t_peak_burden": 3.1,
+        "tau_mid_BG_at_state_peak": 0.087644,
+        "tau_mid_EXC_at_state_peak": 0.177559,
+        "excess_Delta_tau_mid": 0.089915,
+        "ness_commutant_fro_residual": 1.92e-15
+      },
+      "stationary_NESS_r=10.0": {
+        "stationary_background": true,
+        "r_dynamics": 10.0,
+        "t_max": 0.55,
+        "bg_bond_M": [
+          0.04815,
+          0.07138,
+          0.07138,
+          0.04815
+        ],
+        "bg_M_tot": 0.23906,
+        "launch_Dtr_bond0": 0.49805,
+        "launch_Dtr_full": 0.788874,
+        "launch_abs_dM0": 0.331468,
+        "peak_Dtr_det_bond": 0.315821,
+        "norm_state_trans_bond_det_over_bond0": 0.634116,
+        "norm_state_trans_bond_det_over_full0": 0.400344,
+        "peak_abs_dM_det": 0.154393,
+        "norm_burden_trans_peak_det_over_dM0": 0.465786,
+        "time_integrated_burden_ratio_det_over_b0": 0.837023,
+        "t_peak_state_det": 0.35,
+        "ballistic_r_t_peak_state": 3.5,
+        "t_peak_burden_det": 0.355,
+        "ballistic_r_t_peak_burden": 3.55,
+        "tau_mid_BG_at_state_peak": 0.049969,
+        "tau_mid_EXC_at_state_peak": 0.107442,
+        "excess_Delta_tau_mid": 0.057473,
+        "ness_commutant_fro_residual": 6.97e-15
+      },
+      "stationary_NESS_r=30.0": {
+        "stationary_background": true,
+        "r_dynamics": 30.0,
+        "t_max": 0.18333,
+        "bg_bond_M": [
+          0.04805,
+          0.07144,
+          0.07144,
+          0.04805
+        ],
+        "bg_M_tot": 0.23898,
+        "launch_Dtr_bond0": 0.498164,
+        "launch_Dtr_full": 0.789276,
+        "launch_abs_dM0": 0.331525,
+        "peak_Dtr_det_bond": 0.348859,
+        "norm_state_trans_bond_det_over_bond0": 0.70029,
+        "norm_state_trans_bond_det_over_full0": 0.441999,
+        "peak_abs_dM_det": 0.176621,
+        "norm_burden_trans_peak_det_over_dM0": 0.532753,
+        "time_integrated_burden_ratio_det_over_b0": 0.902546,
+        "t_peak_state_det": 0.11667,
+        "ballistic_r_t_peak_state": 3.5,
+        "t_peak_burden_det": 0.12,
+        "ballistic_r_t_peak_burden": 3.6,
+        "tau_mid_BG_at_state_peak": 0.016669,
+        "tau_mid_EXC_at_state_peak": 0.036273,
+        "excess_Delta_tau_mid": 0.019604,
+        "ness_commutant_fro_residual": 2.07e-14
+      }
+    },
+    "N5_decaying_Phi1_saturated_transient_r1": {
+      "stationary_background": false,
+      "r_dynamics": 1.0,
+      "t_max": 5.0,
+      "bg_bond_M": [
+        0.13882,
+        1.0,
+        0.13882,
+        -0.0
+      ],
+      "bg_M_tot": 1.27764,
+      "launch_Dtr_bond0": 0.402463,
+      "launch_Dtr_full": 0.486799,
+      "launch_abs_dM0": 0.277791,
+      "peak_Dtr_det_bond": 0.03829,
+      "norm_state_trans_bond_det_over_bond0": 0.095139,
+      "norm_state_trans_bond_det_over_full0": 0.078656,
+      "peak_abs_dM_det": 0.009886,
+      "norm_burden_trans_peak_det_over_dM0": 0.035589,
+      "time_integrated_burden_ratio_det_over_b0": 0.168489,
+      "t_peak_state_det": 1.55,
+      "ballistic_r_t_peak_state": 1.55,
+      "t_peak_burden_det": 2.9,
+      "ballistic_r_t_peak_burden": 2.9,
+      "tau_mid_BG_at_state_peak": 0.903658,
+      "tau_mid_EXC_at_state_peak": 0.952254,
+      "excess_Delta_tau_mid": 0.048596
+    },
+    "N5_z2_vs_z3_junction": {
+      "straight_z2_spine_r=0.25_NESS": {
+        "stationary_background": true,
+        "r_dynamics": 0.25,
+        "t_max": 14.0,
+        "bg_bond_M": [
+          0.04025,
+          0.08117,
+          0.04025
+        ],
+        "bg_M_tot": 0.16167,
+        "launch_Dtr_bond0": 0.519465,
+        "launch_Dtr_full": 0.669465,
+        "launch_abs_dM0": 0.328662,
+        "peak_Dtr_det_bond": 0.075495,
+        "norm_state_trans_bond_det_over_bond0": 0.145332,
+        "norm_state_trans_bond_det_over_full0": 0.112769,
+        "peak_abs_dM_det": 0.012484,
+        "norm_burden_trans_peak_det_over_dM0": 0.037984,
+        "time_integrated_burden_ratio_det_over_b0": 0.260118,
+        "t_peak_state_det": 3.5,
+        "ballistic_r_t_peak_state": 0.875,
+        "t_peak_burden_det": 3.22,
+        "ballistic_r_t_peak_burden": 0.805,
+        "tau_mid_BG_at_state_peak": 0.284109,
+        "tau_mid_EXC_at_state_peak": 0.363017,
+        "excess_Delta_tau_mid": 0.078908,
+        "ness_fro_residual": 2.7e-16
+      },
+      "z3_junction_v1_r=0.25_NESS": {
+        "stationary_background": true,
+        "r_dynamics": 0.25,
+        "t_max": 14.0,
+        "bg_bond_M": [
+          0.14771,
+          0.18154,
+          0.08356,
+          0.14771
+        ],
+        "bg_M_tot": 0.56052,
+        "launch_Dtr_bond0": 0.395248,
+        "launch_Dtr_full": 0.542733,
+        "launch_abs_dM0": 0.284688,
+        "peak_Dtr_det_bond": 0.019407,
+        "norm_state_trans_bond_det_over_bond0": 0.049101,
+        "norm_state_trans_bond_det_over_full0": 0.035758,
+        "peak_abs_dM_det": 0.003216,
+        "norm_burden_trans_peak_det_over_dM0": 0.011298,
+        "time_integrated_burden_ratio_det_over_b0": 0.084732,
+        "t_peak_state_det": 2.66,
+        "ballistic_r_t_peak_state": 0.665,
+        "t_peak_burden_det": 2.52,
+        "ballistic_r_t_peak_burden": 0.63,
+        "tau_mid_BG_at_state_peak": 0.875805,
+        "tau_mid_EXC_at_state_peak": 0.938812,
+        "excess_Delta_tau_mid": 0.063007,
+        "ness_fro_residual": 2.88e-16
+      },
+      "straight_z2_spine_r=1.0_NESS": {
+        "stationary_background": true,
+        "r_dynamics": 1.0,
+        "t_max": 4.5,
+        "bg_bond_M": [
+          0.0612,
+          0.12818,
+          0.0612
+        ],
+        "bg_M_tot": 0.25058,
+        "launch_Dtr_bond0": 0.512384,
+        "launch_Dtr_full": 0.65433,
+        "launch_abs_dM0": 0.308593,
+        "peak_Dtr_det_bond": 0.137531,
+        "norm_state_trans_bond_det_over_bond0": 0.268414,
+        "norm_state_trans_bond_det_over_full0": 0.210186,
+        "peak_abs_dM_det": 0.063157,
+        "norm_burden_trans_peak_det_over_dM0": 0.204662,
+        "time_integrated_burden_ratio_det_over_b0": 0.53454,
+        "t_peak_state_det": 2.205,
+        "ballistic_r_t_peak_state": 2.205,
+        "t_peak_burden_det": 1.8,
+        "ballistic_r_t_peak_burden": 1.8,
+        "tau_mid_BG_at_state_peak": 0.282642,
+        "tau_mid_EXC_at_state_peak": 0.364394,
+        "excess_Delta_tau_mid": 0.081752,
+        "ness_fro_residual": 4.19e-16
+      },
+      "z3_junction_v1_r=1.0_NESS": {
+        "stationary_background": true,
+        "r_dynamics": 1.0,
+        "t_max": 4.5,
+        "bg_bond_M": [
+          0.17209,
+          0.20225,
+          0.09859,
+          0.17209
+        ],
+        "bg_M_tot": 0.64502,
+        "launch_Dtr_bond0": 0.371335,
+        "launch_Dtr_full": 0.518206,
+        "launch_abs_dM0": 0.254557,
+        "peak_Dtr_det_bond": 0.074789,
+        "norm_state_trans_bond_det_over_bond0": 0.201405,
+        "norm_state_trans_bond_det_over_full0": 0.144323,
+        "peak_abs_dM_det": 0.02571,
+        "norm_burden_trans_peak_det_over_dM0": 0.100998,
+        "time_integrated_burden_ratio_det_over_b0": 0.390672,
+        "t_peak_state_det": 1.575,
+        "ballistic_r_t_peak_state": 1.575,
+        "t_peak_burden_det": 1.485,
+        "ballistic_r_t_peak_burden": 1.485,
+        "tau_mid_BG_at_state_peak": 0.589587,
+        "tau_mid_EXC_at_state_peak": 0.653745,
+        "excess_Delta_tau_mid": 0.064158,
+        "ness_fro_residual": 8e-16
+      },
+      "straight_z2_r0_vac_probed_at_r1": {
+        "stationary_background": false,
+        "r_dynamics": 1.0,
+        "t_max": 5.0,
+        "bg_bond_M": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bg_M_tot": 0.0,
+        "launch_Dtr_bond0": 0.536263,
+        "launch_Dtr_full": 0.666059,
+        "launch_abs_dM0": 0.370635,
+        "peak_Dtr_det_bond": 0.162997,
+        "norm_state_trans_bond_det_over_bond0": 0.303949,
+        "norm_state_trans_bond_det_over_full0": 0.244718,
+        "peak_abs_dM_det": 0.056208,
+        "norm_burden_trans_peak_det_over_dM0": 0.151653,
+        "time_integrated_burden_ratio_det_over_b0": 0.498358,
+        "t_peak_state_det": 1.25,
+        "ballistic_r_t_peak_state": 1.25,
+        "t_peak_burden_det": 1.9,
+        "ballistic_r_t_peak_burden": 1.9,
+        "tau_mid_BG_at_state_peak": 0.0776,
+        "tau_mid_EXC_at_state_peak": 0.132445,
+        "excess_Delta_tau_mid": 0.054845
+      },
+      "z3_junction_r0_cov3_stat_probed_at_r1": {
+        "stationary_background": false,
+        "r_dynamics": 1.0,
+        "t_max": 5.0,
+        "bg_bond_M": [
+          0.13651,
+          0.15858,
+          0.06212,
+          0.13651
+        ],
+        "bg_M_tot": 0.49372,
+        "launch_Dtr_bond0": 0.421835,
+        "launch_Dtr_full": 0.537685,
+        "launch_abs_dM0": 0.300106,
+        "peak_Dtr_det_bond": 0.052225,
+        "norm_state_trans_bond_det_over_bond0": 0.123803,
+        "norm_state_trans_bond_det_over_full0": 0.097128,
+        "peak_abs_dM_det": 0.021752,
+        "norm_burden_trans_peak_det_over_dM0": 0.072481,
+        "time_integrated_burden_ratio_det_over_b0": 0.348236,
+        "t_peak_state_det": 1.85,
+        "ballistic_r_t_peak_state": 1.85,
+        "t_peak_burden_det": 1.7,
+        "ballistic_r_t_peak_burden": 1.7,
+        "tau_mid_BG_at_state_peak": 0.658734,
+        "tau_mid_EXC_at_state_peak": 0.734188,
+        "excess_Delta_tau_mid": 0.075454,
+        "r0_cov3_fro_residual": 2.96e-16
+      }
+    },
+    "N6_center_vertex_z2_vs_z3_junction_r1_NESS": {
+      "straight_z2_5spine_r=1.0_NESS": {
+        "stationary_background": true,
+        "r_dynamics": 1.0,
+        "t_max": 5.5,
+        "bg_bond_M": [
+          0.04686,
+          0.06989,
+          0.06989,
+          0.04686
+        ],
+        "bg_M_tot": 0.2335,
+        "launch_Dtr_bond0": 0.497705,
+        "launch_Dtr_full": 0.780631,
+        "launch_abs_dM0": 0.33345,
+        "peak_Dtr_det_bond": 0.179437,
+        "norm_state_trans_bond_det_over_bond0": 0.360528,
+        "norm_state_trans_bond_det_over_full0": 0.229861,
+        "peak_abs_dM_det": 0.05365,
+        "norm_burden_trans_peak_det_over_dM0": 0.160893,
+        "time_integrated_burden_ratio_det_over_b0": 0.493337,
+        "t_peak_state_det": 1.76,
+        "ballistic_r_t_peak_state": 1.76,
+        "t_peak_burden_det": 2.365,
+        "ballistic_r_t_peak_burden": 2.365,
+        "tau_mid_BG_at_state_peak": 0.246027,
+        "tau_mid_EXC_at_state_peak": 0.456028,
+        "excess_Delta_tau_mid": 0.21,
+        "ness_fro_residual": 1.44e-15
+      },
+      "z3_center_junction_v2_r=1.0_NESS": {
+        "stationary_background": true,
+        "r_dynamics": 1.0,
+        "t_max": 5.5,
+        "bg_bond_M": [
+          0.11052,
+          0.20726,
+          0.20726,
+          0.11052,
+          0.15938
+        ],
+        "bg_M_tot": 0.79494,
+        "launch_Dtr_bond0": 0.444883,
+        "launch_Dtr_full": 0.556278,
+        "launch_abs_dM0": 0.285846,
+        "peak_Dtr_det_bond": 0.035943,
+        "norm_state_trans_bond_det_over_bond0": 0.080793,
+        "norm_state_trans_bond_det_over_full0": 0.064614,
+        "peak_abs_dM_det": 0.01272,
+        "norm_burden_trans_peak_det_over_dM0": 0.044499,
+        "time_integrated_burden_ratio_det_over_b0": 0.163578,
+        "t_peak_state_det": 1.54,
+        "ballistic_r_t_peak_state": 1.54,
+        "t_peak_burden_det": 2.365,
+        "ballistic_r_t_peak_burden": 2.365,
+        "tau_mid_BG_at_state_peak": 0.883791,
+        "tau_mid_EXC_at_state_peak": 0.941045,
+        "excess_Delta_tau_mid": 0.057254,
+        "ness_fro_residual": 6.66e-16
+      }
+    },
+    "N6_homogeneous_stationary_NESS_r_sweep": {
+      "stationary_NESS_r=0.25": {
+        "stationary_background": true,
+        "r_dynamics": 0.25,
+        "t_max": 16.0,
+        "bg_bond_M": [
+          0.04098,
+          0.08437,
+          0.08609,
+          0.08437,
+          0.04098
+        ],
+        "bg_M_tot": 0.33679,
+        "launch_Dtr_bond0": 0.517158,
+        "launch_Dtr_full": 0.659288,
+        "launch_abs_dM0": 0.329022,
+        "peak_Dtr_det_bond": 0.021686,
+        "norm_state_trans_bond_det_over_bond0": 0.041932,
+        "norm_state_trans_bond_det_over_full0": 0.032893,
+        "peak_abs_dM_det": 0.00237,
+        "norm_burden_trans_peak_det_over_dM0": 0.007202,
+        "time_integrated_burden_ratio_det_over_b0": 0.061136,
+        "t_peak_state_det": 6.4,
+        "ballistic_r_t_peak_state": 1.6,
+        "t_peak_burden_det": 6.69091,
+        "ballistic_r_t_peak_burden": 1.6727,
+        "tau_mid_BG_at_state_peak": 1.63093,
+        "tau_mid_EXC_at_state_peak": 1.812853,
+        "excess_Delta_tau_mid": 0.181923,
+        "ness_commutant_fro_residual": 8.19e-16
+      },
+      "stationary_NESS_r=0.5": {
+        "stationary_background": true,
+        "r_dynamics": 0.5,
+        "t_max": 13.0,
+        "bg_bond_M": [
+          0.06363,
+          0.11968,
+          0.1119,
+          0.11968,
+          0.06363
+        ],
+        "bg_M_tot": 0.47852,
+        "launch_Dtr_bond0": 0.5105,
+        "launch_Dtr_full": 0.641286,
+        "launch_abs_dM0": 0.306792,
+        "peak_Dtr_det_bond": 0.036223,
+        "norm_state_trans_bond_det_over_bond0": 0.070956,
+        "norm_state_trans_bond_det_over_full0": 0.056485,
+        "peak_abs_dM_det": 0.008268,
+        "norm_burden_trans_peak_det_over_dM0": 0.026949,
+        "time_integrated_burden_ratio_det_over_b0": 0.155541,
+        "t_peak_state_det": 4.13636,
+        "ballistic_r_t_peak_state": 2.0682,
+        "t_peak_burden_det": 5.2,
+        "ballistic_r_t_peak_burden": 2.6,
+        "tau_mid_BG_at_state_peak": 1.452965,
+        "tau_mid_EXC_at_state_peak": 1.619537,
+        "excess_Delta_tau_mid": 0.166572,
+        "ness_commutant_fro_residual": 1.39e-15
+      },
+      "stationary_NESS_r=1.0": {
+        "stationary_background": true,
+        "r_dynamics": 1.0,
+        "t_max": 6.5,
+        "bg_bond_M": [
+          0.078,
+          0.1378,
+          0.11829,
+          0.1378,
+          0.078
+        ],
+        "bg_M_tot": 0.54989,
+        "launch_Dtr_bond0": 0.508178,
+        "launch_Dtr_full": 0.628174,
+        "launch_abs_dM0": 0.292449,
+        "peak_Dtr_det_bond": 0.070513,
+        "norm_state_trans_bond_det_over_bond0": 0.138756,
+        "norm_state_trans_bond_det_over_full0": 0.11225,
+        "peak_abs_dM_det": 0.024207,
+        "norm_burden_trans_peak_det_over_dM0": 0.082773,
+        "time_integrated_burden_ratio_det_over_b0": 0.298461,
+        "t_peak_state_det": 3.19091,
+        "ballistic_r_t_peak_state": 3.1909,
+        "t_peak_burden_det": 2.95455,
+        "ballistic_r_t_peak_burden": 2.9545,
+        "tau_mid_BG_at_state_peak": 1.256864,
+        "tau_mid_EXC_at_state_peak": 1.456205,
+        "excess_Delta_tau_mid": 0.199341,
+        "ness_commutant_fro_residual": 1.48e-15
+      },
+      "stationary_NESS_r=3.0": {
+        "stationary_background": true,
+        "r_dynamics": 3.0,
+        "t_max": 2.16667,
+        "bg_bond_M": [
+          0.08482,
+          0.14689,
+          0.11613,
+          0.14689,
+          0.08482
+        ],
+        "bg_M_tot": 0.57955,
+        "launch_Dtr_bond0": 0.508625,
+        "launch_Dtr_full": 0.622174,
+        "launch_abs_dM0": 0.285144,
+        "peak_Dtr_det_bond": 0.137397,
+        "norm_state_trans_bond_det_over_bond0": 0.270135,
+        "norm_state_trans_bond_det_over_full0": 0.220834,
+        "peak_abs_dM_det": 0.064801,
+        "norm_burden_trans_peak_det_over_dM0": 0.227256,
+        "time_integrated_burden_ratio_det_over_b0": 0.500277,
+        "t_peak_state_det": 1.14242,
+        "ballistic_r_t_peak_state": 3.4273,
+        "t_peak_burden_det": 1.12273,
+        "ballistic_r_t_peak_burden": 3.3682,
+        "tau_mid_BG_at_state_peak": 0.468302,
+        "tau_mid_EXC_at_state_peak": 0.583421,
+        "excess_Delta_tau_mid": 0.115119,
+        "ness_commutant_fro_residual": 4.87e-15
+      },
+      "stationary_NESS_r=10.0": {
+        "stationary_background": true,
+        "r_dynamics": 10.0,
+        "t_max": 0.65,
+        "bg_bond_M": [
+          0.08615,
+          0.14939,
+          0.11331,
+          0.14939,
+          0.08615
+        ],
+        "bg_M_tot": 0.58439,
+        "launch_Dtr_bond0": 0.508173,
+        "launch_Dtr_full": 0.619964,
+        "launch_abs_dM0": 0.283945,
+        "peak_Dtr_det_bond": 0.180952,
+        "norm_state_trans_bond_det_over_bond0": 0.356084,
+        "norm_state_trans_bond_det_over_full0": 0.291875,
+        "peak_abs_dM_det": 0.102019,
+        "norm_burden_trans_peak_det_over_dM0": 0.359291,
+        "time_integrated_burden_ratio_det_over_b0": 0.619305,
+        "t_peak_state_det": 0.34864,
+        "ballistic_r_t_peak_state": 3.4864,
+        "t_peak_burden_det": 0.36045,
+        "ballistic_r_t_peak_burden": 3.6045,
+        "tau_mid_BG_at_state_peak": 0.143666,
+        "tau_mid_EXC_at_state_peak": 0.187349,
+        "excess_Delta_tau_mid": 0.043683,
+        "ness_commutant_fro_residual": 4.44e-14
+      },
+      "stationary_NESS_r=30.0": {
+        "stationary_background": true,
+        "r_dynamics": 30.0,
+        "t_max": 0.21667,
+        "bg_bond_M": [
+          0.08663,
+          0.14988,
+          0.11269,
+          0.14988,
+          0.08663
+        ],
+        "bg_M_tot": 0.58571,
+        "launch_Dtr_bond0": 0.507548,
+        "launch_Dtr_full": 0.618829,
+        "launch_abs_dM0": 0.283697,
+        "peak_Dtr_det_bond": 0.196715,
+        "norm_state_trans_bond_det_over_bond0": 0.387579,
+        "norm_state_trans_bond_det_over_full0": 0.317883,
+        "peak_abs_dM_det": 0.118471,
+        "norm_burden_trans_peak_det_over_dM0": 0.417597,
+        "time_integrated_burden_ratio_det_over_b0": 0.66268,
+        "t_peak_state_det": 0.11621,
+        "ballistic_r_t_peak_state": 3.4864,
+        "t_peak_burden_det": 0.12409,
+        "ballistic_r_t_peak_burden": 3.7227,
+        "tau_mid_BG_at_state_peak": 0.047931,
+        "tau_mid_EXC_at_state_peak": 0.063578,
+        "excess_Delta_tau_mid": 0.015647,
+        "ness_commutant_fro_residual": 2.7e-13
+      }
+    }
+  }
+}

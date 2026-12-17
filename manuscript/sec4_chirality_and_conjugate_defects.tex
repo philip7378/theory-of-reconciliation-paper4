@@ -1,0 +1,63 @@
+\section{Scalar Spin Chirality, Dihedral Selection, and Cycle-Locked Conjugate Defects}
+\label{sec:chirality}
+
+\subsection{Exact Chirality Sign and \texorpdfstring{$\Theta$}{Theta} vs.\ Planar-Mirror Superoperator Parity (\cert{PR-P4-3})}
+\label{sec:chirality-sign}
+
+Under the standard right-handed Levi-Civita convention $\varepsilon_{xyz} = +1$ ($[S^x,S^y] = +\mathrm{i}S^z$), the two-bond corner current across $(a,b)$ and $(b,c)$ satisfies (\cert{Edit E4}, retracting an earlier pre-\cert{r10.3} memo minus sign)
+\begin{equation}
+\label{eq:chirality-sign}
+\hat{J}_{abc} := +\mathrm{i}\bigl[h_{ab},\, h_{bc}\bigr] = +\mathbf{S}_a\cdot(\mathbf{S}_b\times\mathbf{S}_c) = +\chi_{abc}
+\quad \bigl(\cert{max\_abs}=\chiSignMaxAbs,\; \|\chi_{abc}\|_F^2 = 48\bigr),
+\end{equation}
+with $[J_{\mathrm{tot}}^a, \chi_{abc}] = 0$ on $N=3$. Defining spin time reversal $\Theta(X) := R X^{\mathsf T}R^\dagger$ via $R = (e^{-\mathrm{i}\pi S^y})^{\otimes N} \in \mathrm{SU}(2)^{\otimes N}$ gives $X^{\mathsf T} = R^\dagger\Theta(X)R$ (\cert{max\_abs} $4.65\times 10^{-17}$) and $\Theta(\chi_{abc}) = -\chi_{abc}$ (\cert{fro} $5.54\times 10^{-15}$), identifying Paper~III's $\mathbb{Z}_2$ transpose map $\rho\mapsto\rho^{\mathsf T}$ up to global $\mathrm{SU}(2)$ rotation with physical spin time reversal $\Theta$.
+
+Crucially, adding chiral defect couplings $H_{\bm{\eta}} := \sum_\alpha \eta_\alpha \hat{\chi}_\alpha$ to $\mathcal{L}_{r,\bm{\eta}}(\rho) := -\mathrm{i}[r H_G + H_{\bm{\eta}}, \rho] + \mathcal{D}_{\bm{\gamma}}(\rho)$ separates antiunitary $\Theta$ from unitary planar mirror reflection $\Pi_{\mathrm{glob}}$: because $\Theta(-\mathrm{i}[A,X]) = +\mathrm{i}[\Theta(A),\Theta(X)]$, $\Theta$-even $H_G$ yields a $\Theta$-odd superoperator ($r\mapsto -r$), whereas $\Theta$-odd $\hat{\chi}_\alpha$ yields a \textbf{$\Theta$-even} superoperator ($+\bm{\eta}\mapsto +\bm{\eta}$, forcing $\langle\hat{\chi}_\alpha\rangle_{r=0} \equiv 0$ at pure \cert{cov3}):
+\begin{align}
+\label{eq:theta-vs-pi}
+\mathcal{L}_{-r,+\bm{\eta}}\bigl(\Theta(X)\bigr) &= \Theta\bigl(\mathcal{L}_{+r,+\bm{\eta}}(X)\bigr) &&(\cert{fro}\;\thetaLiouvFro), \\
+\mathcal{L}_{+r,-\bm{\eta}}\bigl(\Pi_{\mathrm{glob}}X\Pi_{\mathrm{glob}}^\dagger\bigr) &= \Pi_{\mathrm{glob}}\mathcal{L}_{+r,+\bm{\eta}}(X)\Pi_{\mathrm{glob}}^\dagger &&(\cert{fro}\;\piLiouvFro).
+\end{align}
+
+\subsection{Dihedral Selection Rule on \texorpdfstring{$C_5$}{C5}, Chiral Continuity, and \texorpdfstring{$O(r^{-1})$}{O(r\^-1)} Response (\cert{PR-P4-7})}
+\label{sec:c5-chiral}
+
+Gate \cert{PR-P4-7} (\cert{pr\_p4\_7\_c5\_chiral\_selection\_and\_response.json}) closes \textbf{Paper~III Appendix~C Entry~\#1} with two exact \E{4} operator theorems and an out-of-sample validated \E{3} response table:
+\begin{enumerate}[leftmargin=1.8em,nosep]
+\item \textbf{Dihedral reflection selection rule (\E{4}):} On uniform $C_5$, vertex reflection $\Pi: j \mapsto (-j)\bmod 5$ commutes with $H_{C_5}$ (\cert{fro} $6.22\times 10^{-15}$) and $\mathcal{D}_{\mathrm{cov3}}$ (\cert{fro} $1.42\times 10^{-15}$) while inverting every corner chirality and the cyclic sum $K_{\mathrm{rot}}(C_5) := \sum_{j=0}^4 \chi_{j-1,j,j+1}$ ($\Pi K_{\mathrm{rot}}(C_5)\Pi^\dagger = -K_{\mathrm{rot}}(C_5)$, \cert{fro} $1.41\times 10^{-14}$, $\|K_{\mathrm{rot}}(C_5)\|_{\mathrm{nHS}}^2 = \tfrac{80}{9}$), forcing $\langle\chi_{j-1,j,j+1}\rangle_{\rho^*(r)} \equiv 0$ and $\langle K_{\mathrm{rot}}(C_5)\rangle_{\rho^*(r)} \equiv 0$ identically on uniform $C_5$ (\cert{max\_abs} $\le 2.74\times 10^{-15}$).
+\item \textbf{Stationary chiral continuity law and $C_3$ darkness (\E{4}):} On any weighted cycle $H_{\mathbf{w}} = \sum_j w_j h_j$, $\mathrm{i}[H_{\mathbf{w}}, h_j] = w_{j-1}\chi_{j-1,j,j+1} - w_{j+1}\chi_{j,j+1,j+2}$ (\cert{fro} $4.27\times 10^{-15}$), locking NESS corner differences at every $r\ne 0$ to bond-energy drain (\cert{max\_abs} $\le 2.53\times 10^{-15}$):
+\begin{equation}
+\label{eq:chiral-continuity}
+w_{j-1}\langle\chi_{j-1,j,j+1}\rangle_{\rho^*(r)} - w_{j+1}\langle\chi_{j,j+1,j+2}\rangle_{\rho^*(r)} = -\frac{1}{r}\bigl\langle\mathcal{D}_{\bm{\gamma}}^\dagger(h_j)\bigr\rangle_{\rho^*(r)}.
+\end{equation}
+On $C_3$, the 1D $J=0$ Levi-Civita singlet $|\Psi_{C_3}\rangle$ is a simultaneous eigenstate of every bond $h_{ab}$ ($P_b^{(2)}=0$), keeping $C_3$ permanently dark for all $(w_j,\gamma_j)$ ($C_5$ is the minimal active odd ring).
+\item \textbf{Profile-activated $O(r^{-1})$ chiral response on $C_5$ (\E{4} odd-$r$ parity + \E{3} window fits, $r=200$ out-of-sample validated; Table~\ref{tab:c5-models}):} Breaking dihedral reflection solely via an asymmetric $\Theta$-even dissipation profile $\bm{\gamma}$ at uniform $w_j\equiv 1$ (\textbf{Model~I}) activates a genuine \textbf{divergence-free persistent ring current} $c_1(K_{\mathrm{rot}}) = \cFiveModOneKrotCone$ ($r=200$ out-of-sample $|200\langle K_{\mathrm{rot}}\rangle - \text{pred}| = \cFiveModOneOosErr$), while reflecting $(w_j,\gamma_j)$ under $\Pi$ (\textbf{Model~III vs.\ $\Pi$-Control}) inverts $c_1(K_{\mathrm{rot}}) = \cFiveModThreeKrotCone \mapsto \cFiveModThreeReflKrotCone$ to \cert{max\_abs} $= 0.0$.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Dihedral selection and profile-activated $O(r^{-1})$ NESS chiral response on $C_5$ (\cert{PR-P4-7}, closing Paper~III Appendix~C Entry~\#1; fits on $r\in\{20,50,100\}$ validated out-of-sample at $r=200$).}
+\label{tab:c5-models}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccc@{}}
+\toprule
+\textbf{$C_5$ Model} & \textbf{Symmetry Status} & \textbf{$c_1(\chi_{012})$} & \textbf{$c_1(K_{\mathrm{rot}})$} & \textbf{$r{=}200$ OOS $|200 K_{\mathrm{rot}}-\text{pred}|$} \\
+\midrule
+Uniform ($w_j{=}1,\gamma_j{=}1$) & $D_5$-symmetric ($\Pi$-even) & $0$ (\E{4} exact) & $0$ (\E{4} exact) & $0.0$ \\
+Model~I ($\gamma$-gradient, $w_j{=}1$) & $\Pi$-broken, divergence-free & $\cFiveModOneChiCone$ & $\cFiveModOneKrotCone$ & $\cFiveModOneOosErr$ \\
+Model~II ($w$-gradient, $\gamma_j{=}1$) & $\Pi$-broken Hamiltonian & $\cFiveModTwoChiCone$ & $\cFiveModTwoKrotCone$ & $\cFiveModTwoOosErr$ \\
+Model~III (joint $w,\gamma$-gradient) & $\Pi$-broken joint & $\cFiveModThreeChiCone$ & $\cFiveModThreeKrotCone$ & $\cFiveModThreeOosErr$ \\
+Model~III $\Pi$-reflected control & Inverted orientation & --- & $\cFiveModThreeReflKrotCone$ & $\cFiveModThreeOosErr$ (inv.\ err $0.0$) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Cut-Bridge Gauge Equivalence vs.\ 2-Connected Cycle-Locked Conjugate Defects (\cert{PR-P4-3})}
+\label{sec:conjugate-defects}
+
+Comparing aligned ($++$) versus opposite ($+-$) chiral orientations across two defects reveals a sharp graph-connectivity theorem (\cert{pr\_p4\_3\_conjugate\_chiral\_defects.json}):
+\begin{itemize}[leftmargin=1.8em,nosep]
+\item \textbf{Cut-bridge relative-chirality gauge equivalence (\E{4}):} Whenever two chiral defects are joined across a single cut-bridge or cut-vertex admitting a local graph automorphism $\Pi_R \in \mathrm{Aut}(G)$ that fixes $G_L$ while inverting $\hat{\chi}_R \mapsto -\hat{\chi}_R$, the unitary superoperator $\mathcal{U}_{\Pi_R}$ intertwines $\mathcal{L}_{++}$ and $\mathcal{L}_{+-}$, forcing \textbf{exact NESS burden degeneracy $\Delta\bar{M}_G^\chi := \bar{M}_{+-} - \bar{M}_{++} \equiv 0$ and net chiral flux neutrality $Q_{\chi,\mathrm{net}}^{+-} := \langle\hat{\chi}_L + \hat{\chi}_R\rangle_{\rho_{+-}^*} \equiv 0$} while local $|\langle\hat{\chi}_L\rangle|$ remains completely unquenched ($|\chi_L|_{+-}/|\chi_L|_{++} = 1$; verified to \cert{abs} $\le 1.55\times 10^{-15}$ on \cert{dumbbell\_N6} and \cert{single\_bridge\_triangles\_N6}).
+\item \textbf{2-connected cycle-locked splitting (\E{4} neutrality + \E{3} splitting):} When $\ge 2$ vertex-disjoint rails lock relative orientation ($|\mathrm{Aut}_{\mathrm{fix}}(G_L)|=1$: $d=0$ \cert{diamond\_N4} sharing bond $(1,2)$ and $d=1$ \cert{two\_rail\_prism\_N6} with rails $(1,4),(2,5)$), global mirror-swap $\Pi_-\in\mathrm{Aut}(G)$ still enforces exact net flux neutrality $Q_{\chi,\mathrm{net}}^{+-}(r) \equiv 0$ (\cert{abs} $\le 1.61\times 10^{-15}$), while opposite orientations break gauge equivalence and induce genuine NESS burden splitting $\Delta\bar{M}_G^\chi(d; r) \ne 0$. Separating \textbf{Protocol~A} (uniform $\gamma\equiv 1$, pure $\pm\eta\hat{\chi}$ coupling, $\eta=0.30$) from \textbf{Protocol~B} (cyclic $\Theta$-even \cert{cov3} rate gradients $\delta=0.35$, subtracting its static $r=0$ scalar vertex-pairing offset): at $d=0$ (\cert{diamond\_N4}), counter-propagating currents collide on shared bond $(1,2)$, quenching local circulation by $51\times$--$1{,}101\times$ across $r\ge 1$ and yielding $r=1.0$ splittings $\diamProtAroneRaw$ raw ($\diamProtAroneSub$ minus $r=0$) in Protocol~A and $\diamProtBroneRaw$ raw ($\diamProtBroneSub$ minus $r=0$) in Protocol~B (attenuating at $d=1$ \cert{two\_rail\_prism\_N6} to $\prismProtAroneRaw$ and $\prismProtBroneRaw$ raw at $r=1.0$). All relativistic CPT, Dirac spinor, and ``antimatter'' identifications remain strictly fenced at \E{0}.
+\end{itemize}

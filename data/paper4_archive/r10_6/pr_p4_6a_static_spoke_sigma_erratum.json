@@ -1,0 +1,20 @@
+{
+  "erratum_for": "r10_6/R10_6B_GATES_4B_5_AND_6A.md lines 107 & 112 (static spoke Sigma_b^{agr})",
+  "rule_7_note": "Certifies the two static spoke Sigma_b^{agr} values omitted from pr_p4_6a_u5_3d_cluster_halo.json; Paper IV Table 6 retains '---' so main.pdf remains strictly bound to the 14 primary gate JSONs.",
+  "K4_plus_4spokes_L1_N8_static_J0": {
+    "lambda_0_total": 2.001780608,
+    "per_spoke_m_b": 0.018592948,
+    "per_spoke_Sigma_agr": -0.2448099727,
+    "four_spoke_Sigma_spread": 0.0,
+    "independent_Sz0_crosscheck_abs_diff": 4.651756757567682e-11,
+    "retracted_unlogged_markdown_entry": "+0.495992 (corrected in both sign and magnitude to -0.244810)"
+  },
+  "TRI7_plus_3spokes_L1_N10_static_J2": {
+    "lambda_0_total": 0.8204712809,
+    "per_spoke_m_b": 0.0311538422,
+    "per_spoke_Sigma_agr": 0.2263024543,
+    "three_spoke_Sigma_spread": 0.0,
+    "independent_Sz2_crosscheck_abs_diff": 3.834785267109453e-11,
+    "retracted_unlogged_markdown_entry": "+0.170456 (corrected in magnitude to +0.226302)"
+  }
+}

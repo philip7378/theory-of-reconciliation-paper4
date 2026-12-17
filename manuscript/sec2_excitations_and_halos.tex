@@ -1,0 +1,95 @@
+\section{Periodic Ring Dispersion, Two-Channel Link Equation of State, and Spatial Halos}
+\label{sec:excitations}
+
+\subsection{Even-Ring Triplon Dispersion and Absence of Static Bound States (\texorpdfstring{$C_4$--$C_{12}$}{C4--C12}, \cert{PR-P4-1B})}
+\label{sec:ring-dispersion}
+
+Joint $(S_{\mathrm{tot}}^z, k)$ diagonalization of $\hat{M}_{C_N} = \sum_{j=0}^{N-1} P_{j,j+1}^{(2)}$ across periodic rings $C_4, C_6, C_8, C_{10}, C_{12}$ ($3^{12} = 531{,}441$; \cert{pr\_p4\_1b\_ring\_c10.json}) establishes the static dispersion baseline summarized in Table~\ref{tab:ring-dispersion}:
+\begin{enumerate}[leftmargin=1.8em,nosep]
+\item \textbf{Single-triplon Haldane-type burden gap (\E{4} finite-$N$ / \E{3} extrapolation):} Above the unique $(S^z=0, k=0)$ reconciled vacuum (\cert{abs} $|E_0|\le 8.06\times 10^{-15}$), the single-triplon branch ($J=1$) attains its minimum at $k=\pi$: $E_1(\pi) = \tfrac{1}{3}$ ($C_4$), $\ringCsixEonePi$ ($C_6$), $\ringCeightEonePi$ ($C_8$), $\ringCtenEonePi$ ($C_{10}$), and $\ringCtwelveEonePi$ ($C_{12}$). Consecutive gap-increment ratios ($\ringGapRatioTenEight$ and $\ringGapRatioTwelveTen$) approach $3^{-2} = \tfrac{1}{9}$, yielding the finite-ring Aitken extrapolation $\Delta_\infty = \ringDeltaInf$ (\E{3}; formal $N\to\infty$ thermodynamic limit fenced). At $k=\pi$, initial recoil resistance $\mathcal{R}_M := \langle\hat{W}_{C_N}\rangle/\langle\hat{M}_{C_N}\rangle$ exceeds $100\%$ ($\tfrac{109}{72} = 151.3889\%$ on $C_4$, $\ringCtenRmpct\%$ on $C_{10}$), so $\dot{M}(0) > 0$ initially before relaxing to the unique ring vacuum. (On odd rings $C_5, C_7$, $k=\pi\notin\tfrac{2\pi}{N}\mathbb{Z}$ lifts the finite-ring minimum to $0.453956599$ and $0.401725160$.)
+\item \textbf{Sector-exhausted absence of static two-triplon bound states (\E{4}) and finite-$N$ shift crossover (\E{3}):} Exhausting \emph{all} $S^z \in \{0,1,2\}$ across all $k$ on $C_4\dots C_{10}$ (and checked $S^z=2$ / excited $J=0,k=0$ sectors on $C_{12}$) yields $(0,0,0)$ eigenvalues strictly below the two-triplon threshold $2E_1(\pi)$. Both lowest two-triplon branches sit strictly above $2E_1(\pi)$ ($\delta_{J=2}(N) := E_{J=2,k=0} - 2E_1(\pi) > 0$, $\delta_{J=0}(N) > 0$). Across $C_4\dots C_{12}$, $\delta_{J=2}(N)$ exhibits local log-log exponents $1.565, 1.629, 1.561, 1.577$---a $1/N \leftrightarrow 1/N^2$ finite-$N$ crossover where single-term $c_1/N$ fails (\cert{rmse} $5.83\times 10^{-3}$ vs.\ two-term $c_1/N + c_2/N^2$ \cert{rmse} $8.56\times 10^{-5}$); the true $N\to\infty$ exponent remains fenced as \E{3}-open.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Periodic even-ring reconciled vacuum weights, single-triplon gap $E_1(\pi)$, bound-state census, and positive two-triplon shifts $\delta_{J=2}(N), \delta_{J=0}(N)$ across $C_4$--$C_{12}$ (\cert{PR-P4-1B}, \cert{pr\_p4\_1b\_ring\_c10.json}).}
+\label{tab:ring-dispersion}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Ring ($3^N$)} & \textbf{Exact $\langle P_b^{(0)}\rangle, \langle P_b^{(1)}\rangle$} & \textbf{$E_1(\pi)$} & \textbf{Below $2E_1(\pi)$} & \textbf{$\delta_{J=2}(N)$ ($k{=}0$)} & \textbf{$\delta_{J=0}(N)$ ($k{=}0$)} \\
+\midrule
+$C_4$ ($81$) & $\tfrac{3}{7},\; \tfrac{4}{7}$ & $\tfrac{1}{3} = 0.333333333$ & $(0,0,0)$ (\E{4}) & $+\ringJtwoShiftFour$ & $+\tfrac{5}{3} = 1.6666667$ \\
+$C_6$ ($729$) & $\tfrac{21}{61},\; \tfrac{40}{61}$ & $\ringCsixEonePi$ & $(0,0,0)$ (\E{4}) & $+\ringJtwoShiftSix$ & $+\ringJzeroShiftSix$ \\
+$C_8$ ($6{,}561$) & $\tfrac{183}{547},\; \tfrac{364}{547}$ & $\ringCeightEonePi$ & $(0,0,0)$ (\E{4}) & $+\ringJtwoShiftEight$ & $+\ringJzeroShiftEight$ \\
+$C_{10}$ ($59{,}049$) & $\tfrac{1641}{4921},\; \tfrac{3280}{4921}$ & $\ringCtenEonePi$ & $(0,0,0)$ (\E{4}) & $+\ringJtwoShiftTen$ & $+\ringJzeroShiftTen$ \\
+$C_{12}$ ($531{,}441$) & $\tfrac{14763}{44287},\; \tfrac{29524}{44287}$ & $\ringCtwelveEonePi$ & $0$ (checked) & $+\ringJtwoShiftTwelve$ & $+\ringJzeroShiftTwelve$ \\
+\midrule
+Aitken (\E{3}) & $\to \tfrac{1}{3},\; \tfrac{2}{3}$ & $\Delta_\infty = \ringDeltaInf$ & --- & \multicolumn{2}{c}{$1/N \leftrightarrow 1/N^2$ crossover (\E{3}-open)} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Two-Channel Link Equation of State and Agreement-Shear Scar Law (\cert{PR-P4-1A})}
+\label{sec:link-eos}
+
+Within the rank-4 resolved-agreement subspace $\hat{A}_b = P_b^{(0)} + P_b^{(1)} = \mathbb{I}_9 - \hat{M}_b$, define the \textbf{infinite-AKLT vacuum-centered agreement shear}
+\begin{equation}
+\label{eq:sigma-agr}
+\hat{\Sigma}_b^{\mathrm{agr}} := 2P_b^{(0)} - P_b^{(1)}, \qquad
+\hat{M}_b\,\hat{\Sigma}_b^{\mathrm{agr}} = 0, \qquad
+P_b^{(0)} = \frac{1}{3}\bigl(\hat{A}_b + \hat{\Sigma}_b^{\mathrm{agr}}\bigr), \qquad
+P_b^{(1)} = \frac{1}{3}\bigl(2\hat{A}_b - \hat{\Sigma}_b^{\mathrm{agr}}\bigr).
+\end{equation}
+
+\begin{theorem}[Two-Channel Link Equation of State and Agreement-Shear Scar Law, \E{4}]
+\label{thm:link-eos}
+On every spin-1 bond $b=(u,v)$ with Heisenberg exchange $h_b = \mathbf{S}_u\cdot\mathbf{S}_v = -2P_b^{(0)} - P_b^{(1)} + P_b^{(2)}$,
+\begin{align}
+\label{eq:link-eos}
+h_b + \frac{4}{3}\mathbb{I}_9 &= \frac{7}{3}\hat{M}_b - \frac{1}{3}\hat{\Sigma}_b^{\mathrm{agr}}
+&&(\cert{max\_abs}=\eosMaxAbs,\; \cert{fro}=\eosFro), \\
+\label{eq:scar-law}
+\mathcal{D}_b^\dagger\bigl(\hat{\Sigma}_b^{\mathrm{agr}}\bigr) &= -\hat{M}_b
+&&(\cert{max\_abs}=\scarMaxAbs,\; \cert{fro}=\scarFro).
+\end{align}
+\end{theorem}
+\begin{proof}
+Using $\mathbb{I}_9 = P_b^{(0)} + P_b^{(1)} + P_b^{(2)}$, $h_b + \tfrac{4}{3}\mathbb{I}_9 = -\tfrac{2}{3}P_b^{(0)} + \tfrac{1}{3}P_b^{(1)} + \tfrac{7}{3}P_b^{(2)} = \tfrac{7}{3}\hat{M}_b - \tfrac{1}{3}(2P_b^{(0)} - P_b^{(1)})$. Next, since $\mathcal{D}_b^\dagger(P_b^{(0)}) = 0$ and $\mathcal{D}_b^\dagger(P_b^{(1)}) = +P_b^{(2)} = \hat{M}_b$, linearity gives $\mathcal{D}_b^\dagger(2P_b^{(0)} - P_b^{(1)}) = -\hat{M}_b$.
+\end{proof}
+
+\noindent\textbf{Guardrails 1 \& 2 (Regularity and Trace Centering):} (i) The correlation diagnostic $-\ln(|E_b|/|E_{\mathrm{vac}}|)/\ln 3$ diverges at $E_b = 0$ ($M_b = 4/7$ at $\Sigma_b^{\mathrm{agr}}=0$) and folds sign for $E_b > 0$; it is \emph{never} called ``Paper~II proper link length.'' Globally regular bond observables are $(M_b, A_b = 1-M_b, \Delta\Sigma_b^{\mathrm{agr}}, \Delta I_{\mathrm{mut}})$. (ii) Raw $\hat{\Sigma}_b^{\mathrm{agr}}$ satisfies $\langle\hat{\Sigma}_b^{\mathrm{agr}}\rangle_{\mathrm{AKLT},\infty} = 2(\tfrac{1}{3}) - \tfrac{2}{3} = 0$, whereas $\Tr_9(\hat{\Sigma}_b^{\mathrm{agr}}) = 2(1) - 3 = -1 \ne 0$: it is \emph{not} matrix-traceless on $\mathbb{C}^9$. Any matrix-traceless operator projection on $\mathbb{C}^9$ must use $\hat{\Sigma}_b^{\mathrm{agr}} + \tfrac{1}{9}\mathbb{I}_9$, while scalar vacuum shifts use $\Delta\Sigma_b^{\mathrm{agr}} := \langle\hat{\Sigma}_b^{\mathrm{agr}}\rangle_\rho - \langle\hat{\Sigma}_b^{\mathrm{agr}}\rangle_{\mathrm{AKLT},\infty}$ (and traceless 3D quadrupole stress requires contrasting orthogonal bond axes at a vertex; Einstein sourcing $G_{\mu\nu}$ and $A_b$ clock lapse remain fenced at \E{0}).
+
+\subsection{Exact Infinite-AKLT Back-Action Rationals of \texorpdfstring{$\Phi_0^+(\rho_{\mathrm{AKLT},\infty})$}{Phi\_0\^+(rho\_AKLT,inf)} (\E{4})}
+\label{sec:aklt-backaction}
+
+Applying the single-bond creation map $\Phi_0^+(\rho) := \sum_{q\in\{x,y,z\}} L_{0,q}^\dagger \rho L_{0,q}/\Tr(\cdots)$ to the translation-invariant infinite-chain AKLT state $\rho_{\mathrm{AKLT},\infty}$ (evaluated via exact $\mathbb{Q}(\sqrt{2})$ finite-window MPS reduction and Schur's Lemma on $\mathrm{SU}(2)$-invariant two-site RDMs $\rho_{uv} = p_0 P^{(0)} + \tfrac{p_1}{3}P^{(1)} + \tfrac{p_2}{5}P^{(2)}$) yields the exact compact back-action profile in Table~\ref{tab:aklt-backaction}. Notably, at $\mathrm{dx}=0$, $\dot{M}_0(0) = -\tfrac{1487}{1296} \approx -1.1474 < -1$ clears faster than an isolated bond ($-1$) because neighbor disagreement $M_{\pm 1} = \tfrac{5}{36}$ activates the $J_{\mathrm{tot}}=3$ net $-\tfrac{1}{4}$ co-clearing channel (Table~\ref{tab:branching}), while $\mathrm{dx}=2$ has $M_2 = \Delta\Sigma_2^{\mathrm{agr}} = \Delta I_{\mathrm{mut}}(2) = 0$ yet strictly positive one-step redistribution $\dot{M}_2(0) = \tfrac{125}{2592}$ and $\langle\hat{S}_{\mathrm{cross},2}\rangle = \tfrac{25}{216}$.
+
+\begin{table}[htbp]
+\centering
+\caption{Exact \E{4} infinite-chain AKLT back-action profile of $\Phi_0^+(\rho_{\mathrm{AKLT},\infty})$ by bond distance $\mathrm{dx}$ (\cert{PR-P4-1A}, \cert{pr\_p4\_1a\_spatial\_halo\_and\_link\_eos.json}). Vacuum mutual information is $I_{\mathrm{mut},\infty} = \tfrac{1}{3}\ln 3 + \tfrac{2}{3}\ln 2 = \akltImutVac\text{ nats}$ ($\Delta I_{\mathrm{mut}}(0) = \akltDeltaImutDxZero\text{ nats}$); at $\mathrm{dx}=1$, $I_{\mathrm{mut}}(1) = \tfrac{5}{18}\ln 5 + \tfrac{7}{12}\ln 7 - \tfrac{31}{18}\ln 2 = \akltImutDxOne\text{ nats}$ ($\Delta I_{\mathrm{mut}}(1) = \akltDeltaImutDxOne\text{ nats}$).}
+\label{tab:aklt-backaction}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+\textbf{Distance $\mathrm{dx}$} & \textbf{$P_{\mathrm{dx}}^{(0)}$ ($\Delta P^{(0)}$)} & \textbf{$P_{\mathrm{dx}}^{(1)}$ ($\Delta P^{(1)}$)} & \textbf{$M_{\mathrm{dx}}$} & \textbf{$\Sigma_{\mathrm{dx}}^{\mathrm{agr}}$} & \textbf{$E_{\mathrm{dx}}$ ($\Delta E$)} & \textbf{$I_{\mathrm{mut}}$ (\cert{nats})} & \textbf{$\dot{M}_{\mathrm{dx}}(0)$} & \textbf{$\langle\hat{S}_{\mathrm{cross},\mathrm{dx}}\rangle$} \\
+\midrule
+Vacuum ($\infty$) & $\tfrac{1}{3}$ ($0$) & $\tfrac{2}{3}$ ($0$) & $0$ & $0$ & $-\tfrac{4}{3}$ ($0$) & $\akltImutVac$ & $0$ & $0$ \\
+$\mathrm{dx}=0$ & $0$ ($-\tfrac{1}{3}$) & $0$ ($-\tfrac{2}{3}$) & $1$ & $0$ & $+1$ ($+\tfrac{7}{3}$) & $\ln\tfrac{9}{5}=\akltImutDxZero$ & $-\tfrac{1487}{1296}$ & $-\tfrac{13}{36}$ \\
+$\mathrm{dx}=1$ & $\tfrac{5}{18}$ ($-\tfrac{1}{18}$) & $\tfrac{7}{12}$ ($-\tfrac{1}{12}$) & $\mathbf{\tfrac{5}{36}}$ & $\mathbf{-\tfrac{1}{36}}$ & $\mathbf{-1}$ ($+\tfrac{1}{3}$) & $\akltImutDxOne$ & $+\tfrac{5}{72}$ & $+\tfrac{1}{2}$ \\
+$\mathrm{dx}=2$ & $\tfrac{1}{3}$ ($0$) & $\tfrac{2}{3}$ ($0$) & $0$ & $0$ & $-\tfrac{4}{3}$ ($0$) & $\akltImutVac$ & $\mathbf{\tfrac{125}{2592}}$ & $\mathbf{\tfrac{25}{216}}$ \\
+$\mathrm{dx}\ge 3$ & $\tfrac{1}{3}$ ($0$) & $\tfrac{2}{3}$ ($0$) & $0$ & $0$ & $-\tfrac{4}{3}$ ($0$) & $\akltImutVac$ & $0$ & $0$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Excitation Dichotomy and Single-Defect Spatial Halo Localization (\texorpdfstring{$2\ln 3$ vs.\ $\ln 3$}{2 ln 3 vs. ln 3})}
+\label{sec:single-halo}
+
+Real-time evolution under $\mathcal{L}_r$ sharply separates transient $z\le 2$ excitations from persistent $z\ge 3$ topological defects:
+\begin{itemize}[leftmargin=1.8em,nosep]
+\item \textbf{Transient $z\le 2$ chain clearing vs.\ $z=3$ \cert{No-Go VIII} persistence:} On open \cert{chain\_N5} at $r=0$, $\Phi_1^+(\rho_{\ker})$ clears monotonically from $M_G(0) = \tfrac{37417}{29286} = 1.277641$ to $2.11\times 10^{-5}$ at $t=40$ ($\to 0$), scarring $\Sigma_1^{\mathrm{agr}}(t)$ to $-0.444377$ at $t=1.0$ before relaxing into $K_5$. By contrast, on the 4-site $z=3$ star $K_{1,3}$ (\cert{star\_N4}), the static spectral frustration floor $\lambda_0(K_{1,3}) = \yOneOneOneLam$ (mult~$5$, $J=2$) bounds $M_G(t)$ strictly below for all $t\ge 0$, while active reconciliation relaxes upward to two distinct stationary NESS objects: the \textbf{pure-\cert{cov3} NESS lock} $\bar{M}_{\mathrm{NESS}}(0) = \starFourMbarZero > \lambda_0(K_{1,3})$ at $r=0$, and the \textbf{driven NESS burden} $\bar{M}_{\mathrm{NESS}}(1) = \starFourMbarOne$ at $r=1$ ($0.503766$ at $t=40$).
+\item \textbf{Symmetric 3-arm trees vs.\ \cert{star+tail($t$)} ($t=1\dots 9$, $N=4\dots 12$, Wigner--Eckart check $\weCrosscheckErr$):} Symmetric 3-arm trees \cert{Y($L,L,L$)} (distinct from Paper~III's 9-edge 3-plaquette cubic corner \cert{TRI\_7}, $\lambda_0=\triSevenStaticLam$ \cite{rcf-paper3}) have $\lambda_0 = \yOneOneOneLam$ ($L=1, J=2$), $\yTwoTwoTwoLam$ ($L=2, J=1$), and $\yThreeThreeThreeLam$ ($L=3, J=2$). On asymmetric \cert{star+tail($t$)} ($t=1\dots 9$, $\lambda_0(9)=\starTailNineLam$), the frustrated spin-$\tfrac{3}{2}$ hub+leaves core couples across the $t$-bond tail to the dangling right-tip spin-$\tfrac{1}{2}$ to form an 8-state quasi-degenerate cluster $\tfrac{3}{2}\otimes\tfrac{1}{2} = 1\oplus 2$ (isolated by $\starTailNineGapAbove$ at $t=9$) whose internal spin splitting alternates $J_{\mathrm{gs}}=2\leftrightarrow 1$ and decays at \textbf{$\ln 3 = \lnThreeRef$ ($\xi_{\mathrm{AKLT}}$)} ($\Delta E_{\mathrm{spin}}(9) = \starTailNineSplit$, step ratio $2.9987\to 3$). Meanwhile, because $P_b^{(2)}K_{\mathrm{tail}} = 0$ eliminates the linear $O(3^{-k})$ cross-term, \textbf{tail burden $m_b(k) \propto (3^{-k})^2 = 9^{-k}$ decays at exact rate $2\ln 3 = \ln 9 = \twoLnThreeRef$ ($\tfrac{1}{2}\xi_{\mathrm{AKLT}}$)} (local slopes $2.1938, 2.2044, 2.2009, 2.1893, 2.2382, 2.1969$ for $k=4\dots 9$, ruling out $\ln 3$ and $\ln(3/2)=0.405465$). Once the distant tip spin is traced out in the semi-infinite $1\oplus 2$ cluster, Schur's Lemma on the right virtual $\mathbb{C}^2$ wire eliminates the finite-$t$ hub-to-tip polarization plateau ($+1.261\times 10^{-3}\propto 3^{-t}$ in pure $J=2$) and forces both $\Delta\Sigma_b^{\mathrm{agr}}(k)$ (slopes $1.984$--$2.229$) and $|\Delta I_{\mathrm{mut}}(k)|\propto k\,9^{-k}$ onto the \textbf{same $9^{-k}$ ($2\ln 3$) screening envelope} as $m_b(k)$ (\emph{Guardrail~3}: clearing gap $\Gamma_1(K_{\mathrm{cm}}=0)>0$ and 1D valence-bond gaps keep static tree halos exponential pending Part~II Paper~VI's 3D continuum Green's functions).
+\end{itemize}

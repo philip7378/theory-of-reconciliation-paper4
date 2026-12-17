@@ -1,0 +1,107 @@
+\section{Bulk Screening, Two-Defect Non-Additivity, and Medium Propagation}
+\label{sec:screening}
+
+\subsection{Exact \texorpdfstring{$\mathbb{Q}$}{Q}-Rational Chain Screening and the Range-2 Bulk Theorem (\cert{PR-P4-4A})}
+\label{sec:bulk-screening}
+
+For two bond excitations created via $\Phi_b^+(\rho) = \sum_q L_{b,q}^\dagger \rho L_{b,q}$ on open-chain kernel reference states $\rho_0 \in \{\rho_{J=0}, \rho_{J=1}, \rho_{\ker}\}$ ($B(\sigma) := \Tr(\hat{M}_N\sigma)/\Tr(\sigma)$), define symmetrized two-defect burden non-additivity $I_{\mathrm{sym}}(b_1,b_2;\rho_0) := \tfrac{1}{2}[I(b_1\to b_2) + I(b_2\to b_1)]$ with $I(b_1\to b_2) := B(\Phi_{b_2}^+(\Phi_{b_1}^+(\rho_0))) - B(\Phi_{b_1}^+(\rho_0)) - B(\Phi_{b_2}^+(\rho_0))$ (\cert{Edits E1, E2, E5, E6}; force/Yukawa fenced \E{0}). At $N=5$ (\cert{P0}), end-adjacent $I_{\mathrm{sym}}(0,1;\rho_{\ker}) = -\tfrac{358856021}{555799470}$ ($\Delta_{\mathrm{p2p}} = \tfrac{64631}{1024830}$), bulk-adjacent $I_{\mathrm{sym}}(1,2;\rho_{\ker}) = -\tfrac{1079158267}{1667398410}$ ($\Delta_{\mathrm{p2p}}=0$), and end-to-end $(0,3)$ exhibits a $6.534\times$ trace-reweighting suppression from $\tfrac{1}{4}I_{J=0}+\tfrac{3}{4}I_{J=1} = +\tfrac{1}{280}$ to $I_{\mathrm{full}}(0,3) = +\tfrac{241}{440917}$. Extending exact $\mathbb{Q}(\sqrt{2})$ arithmetic through $N=6\dots 9$ ($3^9 = 19{,}683$; \cert{pr\_p4\_4a\_bulk\_screening\_rational.json}) proves an exact compact screening theorem:
+
+\begin{theorem}[Compact Range-2 Bulk Screening in the Infinite-AKLT Limit and Finite-$N$ Gram Plateau, \E{4}]
+\label{thm:bulk-screening}
+In the translation-invariant $N\to\infty$ AKLT bulk, single-excitation burden is $B_\infty = \tfrac{23}{18}$ ($1 + 2\cdot\tfrac{5}{36}$) and two-excitation burden non-additivity at bond separation $\Delta b := |b_2 - b_1|$ is
+\begin{equation}
+\label{eq:compact-screening}
+I_{\mathrm{sym},\infty}(1) = -\frac{2447}{3780}, \qquad
+I_{\mathrm{sym},\infty}(2) = -\frac{5}{144}, \qquad
+I_{\mathrm{sym},\infty}(\Delta b) \equiv 0 \quad \text{identically for all } \Delta b \ge 3,
+\end{equation}
+with $\Delta_{\mathrm{p2p},\infty}(\Delta b) \equiv 0$. On finite open chains ($N=7,8,9$), centered $\Delta b = 1,2$ values converge monotonically to Eq.~\eqref{eq:compact-screening} ($\bulkDbOneNnineFloat$ and $\bulkDbTwoNnineFloat$ at $N=9$), while \textbf{every} interior bulk pair with $\Delta b\ge 3$ at fixed $N$ takes the \textbf{exact same $\Delta b$-independent rational value}: $+\tfrac{39330}{2936584897} = +\bulkDbThreeNsevenFloat$ ($N=7, \Delta b=3$), $+\tfrac{354402}{238445126557} = +\bulkDbThreeNeightFloat$ ($N=8, \Delta b\in\{3,4\}$ identically), and $+\tfrac{3188322}{19298370303997} = +\bulkDbThreeNnineFloat$ ($N=9, \Delta b\in\{3,4,5\}$ identically), decaying by $3^{-2} = \tfrac{1}{9}$ per site of $N$ from global $J=0\oplus 1$ boundary-spin Gram renormalization.
+\end{theorem}
+\begin{proof}[Proof of $\Delta b\ge 3$ vanishing]
+Each $\Phi_b^+$ is globally $\mathrm{SU}(2)$-covariant on physical sites $\{b,b+1\}$. For $\Delta b\ge 3$: (i) the creation supports $\{b_1,b_1+1\}$ and $\{b_2,b_2+1\}$ are separated by at least one untouched virtual spin-$\tfrac{1}{2}$ wire $\mathbb{C}^2$, where Schur's Lemma on irreducible $\mathbb{C}^2$ reduces the contracted creation transfer map to $\Tr(\Phi^+)\cdot\mathbb{I}_2$, factoring the normalization trace; and (ii) \emph{each individual bond projector $P_b^{(2)}$} on $\{b,b+1\}$ is separated by at least one untouched virtual $\mathbb{C}^2$ wire from at least one creation support, annihilating all virtual Pauli modes ($\lambda = -1/3$) across that cut and forcing $B_\infty(b_1,b_2) = B_\infty(b_1) + B_\infty(b_2)$.
+\end{proof}
+
+\subsection{Leaf-Controlled \texorpdfstring{$z=3$}{z=3} Static Floor Sub-Additivity (\cert{PR-P4-4B})}
+\label{sec:leaf-controlled}
+
+Extending the two outer leaves of each $z=3$ star hub from $L_{\mathrm{leaf}}=1$ (\cert{P4}, retained strictly as \cert{PREFLIGHT\_EXPLORATORY}) to $L_{\mathrm{leaf}}=2$ (\cert{Y($2,2,t$)}, $t=1\dots 7$; \cert{pr\_p4\_4b\_leaf\_controlled\_floor.json}) shifts each hub+leaves core's Lieb--Mattis sublattice imbalance \cite{liebmattis1962} from $|N_A-N_B|\in\{0,3\}$ to $\{0,1\}$, screening one boundary virtual spin and collapsing the effective hub core from spin-$\tfrac{3}{2}$ to \textbf{spin-$\tfrac{1}{2}$} ($\tfrac{1}{2}\otimes\tfrac{1}{2} = 0\oplus 1$). Across $t=1\dots 7$, $\lambda_0(Y(2,2,t))$ rises from $\yTwoTwoOneLam$ ($t=1$) and $\yTwoTwoTwoLamTen$ ($t=2$, \cert{Y(2,2,2)}) to $\yTwoTwoSevenLam$ ($t=7$), yielding the Aitken isolated-hub asymptote $\lambda_0(Y(2,2,\infty)) = \yTwoTwoInfLam$ (\E{3}), corroborated independently to $2.8\times 10^{-6}$ by the $t=7$ $0\oplus 1$ cluster centroid $\bar{\lambda}(7) = \lambda_0(7) + \tfrac{3}{4}\Delta E_{01}(7) = \yTwoTwoSevenCentroid$.
+
+On two-defect \cert{dumbbell($d; L_{\mathrm{leaf}}=2$)} ($d=1\dots 5$, $N=10\dots 14$, $D_{S^z=0}$ up to $616{,}227$; Table~\ref{tab:pr-p4-4b}), separating \textbf{primary $\Delta\lambda_0^{(\infty)}(d;2)$} (vs.\ Aitken $2\lambda_0(Y(2,2,\infty))$, \E{3}), \textbf{finite-$t$ $\Delta\lambda_0^{(7)}(d;2)$} (vs.\ $2\lambda_0(Y(2,2,7))$, \E{3}), and \textbf{naive $\Delta\lambda_0^{(Y222)}(d;2)$} (vs.\ $2\lambda_0(Y(2,2,2))$, which adds a $+0.01806817$ $t=2$ open-tip offset turning positive for $d\ge 3$) confirms \textbf{strict static sub-additivity ($\Delta\lambda_0^{(\infty)}(d;2) < 0$, $\Delta\lambda_0^{(7)}(d;2) < 0$) across all $d=1\dots 5$}, with $|\Delta\lambda_0^{(\infty)}(5;2)| = 0.001293$ sitting $>200\times$ above baseline uncertainty. Unlike a single defect's $9^{-k}$ ($2\ln 3$) tail burden, the $d=1\dots 5$ spectrum is modeled (\textbf{\E{3} window/model evidence}, not an \E{4} theorem) by the staggered effective spin Hamiltonian
+\begin{equation}
+\label{eq:heff-staggered}
+H_{\mathrm{eff}}(d) = (-1)^{d-1}J_{\mathrm{eff}}(d)\,\mathbf{S}_{\mathrm{eff},L}\cdot\mathbf{S}_{\mathrm{eff},R}
+\qquad \bigl(J_{\mathrm{eff}}(d) > 0,\; J_{\mathrm{eff}}(d) \propto 3^{-d}\bigr),
+\end{equation}
+whose \textbf{signed ground-state energy coefficient} alternates between $-\tfrac{3}{4}J_{\mathrm{eff}}(d)$ at odd $d$ ($J_{\mathrm{gs}}=0$, $\langle\mathbf{S}_L\cdot\mathbf{S}_R\rangle = -\tfrac{3}{4}$) and $-\tfrac{1}{4}J_{\mathrm{eff}}(d)$ at even $d$ ($J_{\mathrm{gs}}=1$, where $\langle\mathbf{S}_L\cdot\mathbf{S}_R\rangle = +\tfrac{1}{4}$ and $(-1)^{d-1}(+\tfrac{1}{4}) = -\tfrac{1}{4}$), accounting for the $3:1$ step zig-zag while the finite-window same-parity two-step rate $-\tfrac{1}{2}\ln\bigl(\Delta\lambda_0^{(\infty)}(5;2)/\Delta\lambda_0^{(\infty)}(3;2)\bigr) = \dbLtwoSameParityRate$ approaches $\ln 3 = \lnThreeRef$ ($\xi_{\mathrm{AKLT}}$, \E{3}; force/binding/Yukawa fenced at \E{0}).
+
+\begin{table}[htbp]
+\centering
+\caption{Leaf-controlled $L_{\mathrm{leaf}}=2$ two-defect static floor non-additivity across $d=1\dots 5$ (\cert{PR-P4-4B}, \cert{pr\_p4\_4b\_leaf\_controlled\_floor.json}), separating Aitken (\E{3}), finite-$t{=}7$ (\E{3}), naive $Y(2,2,2)$, and exploratory $L_{\mathrm{leaf}}=1$ baselines (force/Yukawa fenced \E{0}).}
+\label{tab:pr-p4-4b}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+\textbf{Bridge $d$ ($N, D_{S^z=0}$)} & \textbf{$\lambda_0(d; 2)$ ($J_{\mathrm{gs}}$)} & \textbf{Primary $\Delta\lambda_0^{(\infty)}(d;2)$ (\E{3})} & \textbf{Finite-$t{=}7$ $\Delta\lambda_0^{(7)}(d;2)$ (\E{3})} & \textbf{Naive $\Delta\lambda_0^{(Y222)}(d;2)$} & \textbf{Explor.\ $L_{\mathrm{leaf}}{=}1$ $\Delta\lambda_0^{(\infty)}$} \\
+\midrule
+$d=1$ ($10,\; 8{,}953$) & $\dbLtwoDOneLam$ ($0$) & $\mathbf{\dbLtwoDOneDlamInf}$ & $\dbLtwoDOneDlamSeven$ & $\dbLtwoDOneDlamYtwo$ & $\dbLoneDOneDlamInf$ ($0$) \\
+$d=2$ ($11,\; 25{,}653$) & $\dbLtwoDTwoLam$ ($1$) & $\mathbf{\dbLtwoDTwoDlamInf}$ & $\dbLtwoDTwoDlamSeven$ & $\dbLtwoDTwoDlamYtwo$ & $\dbLoneDTwoDlamInf$ ($3$) \\
+$d=3$ ($12,\; 73{,}789$) & $\dbLtwoDThreeLam$ ($0$) & $\mathbf{\dbLtwoDThreeDlamInf}$ & $\dbLtwoDThreeDlamSeven$ & $\dbLtwoDThreeDlamYtwo$ (tip) & $\dbLoneDThreeDlamInf$ ($0$) \\
+$d=4$ ($13,\; 212{,}941$) & $\dbLtwoDFourLam$ ($1$) & $\mathbf{\dbLtwoDFourDlamInf}$ & $\dbLtwoDFourDlamSeven$ & $\dbLtwoDFourDlamYtwo$ (tip) & $\dbLoneDFourDlamInf$ ($3$) \\
+$d=5$ ($14,\; 616{,}227$) & $\dbLtwoDFiveLam$ ($0$) & $\mathbf{\dbLtwoDFiveDlamInf}$ & $\dbLtwoDFiveDlamSeven$ & $\dbLtwoDFiveDlamYtwo$ (tip) & $\dbLoneDFiveDlamInf$ ($0$) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Continuous-GKSL Driven Two-Defect NESS Non-Additivity and Bridge Shear Reversal (\cert{PR-P4-5})}
+\label{sec:driven-ness}
+
+Gate \cert{PR-P4-5} (\cert{pr\_p4\_5\_driven\_two\_defect\_ness.json}) solves the \textbf{identical continuous-time driven GKSL equation} $\mathcal{L}_r(\rho^*) = -\mathrm{i}r[H_G,\rho^*] + \mathcal{D}_{\mathrm{cov3}}(\rho^*) = 0$ across all two-defect \cert{dumbbell($d; L_{\mathrm{leaf}}=1$)} cells ($d\in\{1,2,3\}$, $N=6,7,8$, $D\le 6{,}561$), single-defect \cert{star+tail($t$)} ($t=3,4$), open reference chains ($3\dots 7$ bonds, $N=4\dots 8$), and periodic $C_6$ for $r\in\{0,0.25,0.5,1,2,5,10\}$ (never mixing with any strobed two-link discrete map). \emph{Regime distinction:} whereas \S\ref{sec:leaf-controlled} evaluates static floors in the leaf-screened $L_{\mathrm{leaf}}=2$ ($S_{\mathrm{eff}}=\tfrac{1}{2}$) geometry ($N=10\dots 14$), full-space continuous-GKSL NESS solving here operates in the $L_{\mathrm{leaf}}=1$ ($S_{\mathrm{eff}}=\tfrac{3}{2}$) geometry ($N\le 8$, $D^2\le 4.30\times 10^7$), so the two regimes are distinct physical cuts and are never conflated. Every reconstructed full-$3^N$ state satisfies $\|\mathcal{L}_r(\rho^*)\|_{\mathrm{fro}} \le \pFiveMaxFro$ and direct-anchor Universal Graph First Law $|\langle\hat{S}_{\mathrm{cross}}\rangle_{\rho^*} - 2\bar{M}_G(\rho^*)| \le \pFiveMaxFirstLawErr$. Using the topological-invariant-matched connected cluster subtraction
+\begin{equation}
+\label{eq:delta-m-conn}
+\Delta\bar{M}_G^{\mathrm{conn}, t}(d; r) := \bar{M}_{\mathrm{dumbbell}(d)}(r) - \Bigl[2\bar{M}_{\mathrm{star+tail}(t)}(r) - \bar{M}_{\mathrm{chain}(2t-d\text{ bonds})}(r)\Bigr]
+\end{equation}
+(matching $2$ hubs, $4$ leaves, $2(1)-2 = 0$ open chain tips, $5+d$ vertices, and $4+d$ edges identically; contrasted with $\Delta\lambda_0$ as a distinct open-system Liouvillian NESS object; Table~\ref{tab:pr-p4-5}):
+\begin{enumerate}[leftmargin=1.8em,nosep]
+\item \textbf{Pure \cert{cov3} ($r=0$) unconverged tail halo and $t$-independent increment ratio (\E{3} window fact):} At $r=0$ ($\bar{M}_{\mathrm{chain}}(0)=0$), the constant offset $-0.04953478 = -2\times 0.02476739$ between $t=4$ and $t=3$ across all $d=1,2,3$ shows that the single-defect $r=0$ tail halo is still growing ($\bar{M}_{\mathrm{star+tail}(1,3,4)}(0) = \starFourMbarZero \to 0.538121 \to 0.562888$, adding $+0.024767$ on the 4th tail bond vs.\ static $m_b(4) = 6.45\times 10^{-5}$). Omitting $t$-dependent decay rates, the unambiguous $t$-independent dumbbell increment ratio on $d\in\{1,2,3\}$ is $[\bar{M}_{\mathrm{db}(2)}(0)-\bar{M}_{\mathrm{db}(1)}(0)]/[\bar{M}_{\mathrm{db}(3)}(0)-\bar{M}_{\mathrm{db}(2)}(0)] = \nessRzeroDbIncRatio$ (pre-asymptotic window fact), demonstrating active $r=0$ tail pumping $5\times$--$7\times$ longer-ranged than static $9^{-k}$ screening.
+\item \textbf{Driven NESS ($r>0$) sub-additivity and parity attribution of the $d=2$ trough:} Across all $(d,r)$, both $\Delta\bar{M}_{\mathrm{conn}}^{(t=4)}(d;r) < 0$ and $\Delta\bar{M}_{\mathrm{conn}}^{(t=3)}(d;r) < 0$ remain strictly sub-additive while coherent exchange partially screens $d=1,3$. Crucially, the apparent $r=1.0$ dip at $d=2$ ($\nessDbOneRoneDconnFour,\; \nessDbTwoRoneDconnFour,\; \nessDbThreeRoneDconnFour$) is a \textbf{finite-chain even/odd-$N$ parity oscillation, not an attractive potential well at $d=2$}: $+\bar{M}_{\mathrm{chain}(8-d\text{ bonds})}(1.0)$ enters Eq.~\eqref{eq:delta-m-conn} with a plus sign ($N=8,7,6$ for $d=1,2,3$; ladder $\chainBondsThreeRone, \chainBondsFourRone, \chainBondsFiveRone, \chainBondsSixRone, \chainBondsSevenRone$ for $N=4\dots 8$), and odd-site \cert{chain\_N7} ($\chainBondsSixRone$) dips $\chainSevenParityDipRone$ below the midpoint of even-site \cert{chain\_N6} and \cert{chain\_N8}. Conversely, periodic-$C_6$ bulk subtraction ($\Delta\bar{M}_{\mathrm{ring}} > 0$ at $r>0$) over-subtracts bulk burden because open ends in \cert{star+tail(4)} carry lower per-bond burden ($0.10766$ on \cert{chain\_N7}) than translation-invariant $C_6$ ($0.14151$).
+\item \textbf{Dynamical bridge agreement-shear reversal (\E{3}):} Across every bridge $d=1\dots 3$, midpoint $\Sigma_b^{\mathrm{agr}}$ flips from a negative \cert{cov3} triplet scar at $r=0$ ($\nessDbOneRzeroSigMid, \nessDbTwoRzeroSigMid, \nessDbThreeRzeroSigMid$) to strictly positive singlet enrichment for $r\ge 1$ ($\nessDbOneRoneSigMid\to\nessDbOneRtenSigMid$ at $d=1$; $\nessDbThreeRoneSigMid\to\nessDbThreeRtenSigMid$ at $d=3$). Force, binding potential, and Yukawa interaction remain strictly fenced at \E{0}.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Representative continuous-GKSL two-defect NESS burden non-additivity and midpoint bridge shear $\Sigma_b^{\mathrm{agr}}$ across $d=1,2,3$ and $r\in\{0, 0.25, 1.0, 10.0\}$ (\cert{PR-P4-5}, \cert{pr\_p4\_5\_driven\_two\_defect\_ness.json}; full 7-point $r$-grid in JSON; \cert{fro} $\le\pFiveMaxFro$, First Law \cert{abs} $\le\pFiveMaxFirstLawErr$; force/Yukawa fenced \E{0}).}
+\label{tab:pr-p4-5}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcrrrrr@{}}
+\toprule
+\textbf{Cell ($d, N$)} & \textbf{Drive $r$} & \textbf{$\bar{M}_{\mathrm{dumbbell}}(r)$} & \textbf{Primary $\Delta\bar{M}_{\mathrm{conn}}^{(t=4)}$} & \textbf{Check $\Delta\bar{M}_{\mathrm{conn}}^{(t=3)}$} & \textbf{Ring Ctrl $\Delta\bar{M}_{\mathrm{ring}}$} & \textbf{Bridge $\Sigma_{\mathrm{mid}}^{\mathrm{agr}}$} \\
+\midrule
+$d=1$ ($N=6$) & $0.0$ & $\nessDbOneRzeroMbar$ & $\mathbf{\nessDbOneRzeroDconnFour}$ & $\nessDbOneRzeroDconnThree$ & $\nessDbOneRzeroDring$ & $\nessDbOneRzeroSigMid$ \\
+$d=1$ ($N=6$) & $0.25$ & $\nessDbOneRquarterMbar$ & $\mathbf{\nessDbOneRquarterDconnFour}$ & $\nessDbOneRquarterDconnThree$ & $\nessDbOneRquarterDring$ & $\nessDbOneRquarterSigMid$ \\
+$d=1$ ($N=6$) & $1.0$ & $\nessDbOneRoneMbar$ & $\mathbf{\nessDbOneRoneDconnFour}$ & $\nessDbOneRoneDconnThree$ & $\nessDbOneRoneDring$ & $\mathbf{\nessDbOneRoneSigMid}$ \\
+$d=1$ ($N=6$) & $10.0$ & $\nessDbOneRtenMbar$ & $\mathbf{\nessDbOneRtenDconnFour}$ & $\nessDbOneRtenDconnThree$ & $\nessDbOneRtenDring$ & $\mathbf{\nessDbOneRtenSigMid}$ \\
+\midrule
+$d=2$ ($N=7$) & $0.0$ & $\nessDbTwoRzeroMbar$ & $\mathbf{\nessDbTwoRzeroDconnFour}$ & $\nessDbTwoRzeroDconnThree$ & $\nessDbTwoRzeroDring$ & $\nessDbTwoRzeroSigMid$ \\
+$d=2$ ($N=7$) & $0.25$ & $\nessDbTwoRquarterMbar$ & $\mathbf{\nessDbTwoRquarterDconnFour}$ & $\nessDbTwoRquarterDconnThree$ & $\nessDbTwoRquarterDring$ & $\nessDbTwoRquarterSigMid$ \\
+$d=2$ ($N=7$) & $1.0$ & $\nessDbTwoRoneMbar$ & $\mathbf{\nessDbTwoRoneDconnFour}$ & $\nessDbTwoRoneDconnThree$ & $\nessDbTwoRoneDring$ & $\mathbf{\nessDbTwoRoneSigMid}$ \\
+$d=2$ ($N=7$) & $10.0$ & $\nessDbTwoRtenMbar$ & $\mathbf{\nessDbTwoRtenDconnFour}$ & $\nessDbTwoRtenDconnThree$ & $\nessDbTwoRtenDring$ & $\mathbf{\nessDbTwoRtenSigMid}$ \\
+\midrule
+$d=3$ ($N=8$) & $0.0$ & $\nessDbThreeRzeroMbar$ & $\mathbf{\nessDbThreeRzeroDconnFour}$ & $\nessDbThreeRzeroDconnThree$ & $\nessDbThreeRzeroDring$ & $\nessDbThreeRzeroSigMid$ \\
+$d=3$ ($N=8$) & $0.25$ & $\nessDbThreeRquarterMbar$ & $\mathbf{\nessDbThreeRquarterDconnFour}$ & $\nessDbThreeRquarterDconnThree$ & $\nessDbThreeRquarterDring$ & $\nessDbThreeRquarterSigMid$ \\
+$d=3$ ($N=8$) & $1.0$ & $\nessDbThreeRoneMbar$ & $\mathbf{\nessDbThreeRoneDconnFour}$ & $\nessDbThreeRoneDconnThree$ & $\nessDbThreeRoneDring$ & $\mathbf{\nessDbThreeRoneSigMid}$ \\
+$d=3$ ($N=8$) & $10.0$ & $\nessDbThreeRtenMbar$ & $\mathbf{\nessDbThreeRtenDconnFour}$ & $\nessDbThreeRtenDconnThree$ & $\nessDbThreeRtenDring$ & $\mathbf{\nessDbThreeRtenSigMid}$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Peirce Drag, Two-Channel Dispersion, and Three-Way Junction Opacity (\cert{PR-P4-8})}
+\label{sec:propagation}
+
+On a 3-site segment $(0,1,2)$, the burden current $\hat{J}_{0\to 1}^{(M)} := \mathrm{i}[h_0, P_1^{(2)}]$ ($\|\hat{J}_{0\to 1}^{(M)}\|_F^2 = 10$) obeys exact Peirce drag $\mathcal{D}_1^\dagger(\hat{J}_{0\to 1}^{(M)}) = -\tfrac{1}{2}\hat{J}_{0\to 1}^{(M)}$ (\cert{fro} $1.14\times 10^{-15}$) and $\mathcal{D}_0^\dagger(\hat{J}_{0\to 1}^{(M)})|_{J_{\mathrm{tot}}=2} = -\tfrac{1}{2}\hat{J}_{0\to 1}^{(M)}|_{J_{\mathrm{tot}}=2}$ (\cert{fro} $9.74\times 10^{-16}$), with Hilbert--Schmidt projections $-\tfrac{31}{72}$ (bond~$0$) and $-\tfrac{67}{72}$ (bonds~$0+1$; \cert{P6}). Gate \cert{PR-P4-8} (\cert{pr\_p4\_8\_transport\_and\_dispersion.json}, \cert{pr\_p4\_8\_secular\_and\_gamma0\_controls.json}) certifies three dynamical regimes (vacuum inertial mass, WEP, and electromagnetic light fenced at \E{0}):
+\begin{enumerate}[leftmargin=1.8em,nosep]
+\item \textbf{Two-channel Liouvillian dispersion and exact \E{4} $C_4$ optical secular asymptote:} In the collective scalar sector ($J_{\mathrm{super}}=0$), $K_{\mathrm{cm}}=0$ stays strictly overdamped ($\omega(0;r)\equiv 0$, Branch~I), while $K_{\min}=2\pi/N$ splits at $r>0$ into an underdamped acoustic pair ($C_4, K=\pi/2$: $|\omega_1|\approx 2.00\,r, \Gamma_1\to 0.5401$; $C_6, K=\pi/3$: $|\omega_1|\approx 1.775\,r, \Gamma_1\to 0.5564$). In the $\Delta S^z=+1$ single-triplon optical coherence sector on $C_4$, exact Casimir decomposition $H_{C_4} = \tfrac{1}{2}(\mathbf{J}_{\mathrm{tot}}^2 - \mathbf{J}_{02}^2 - \mathbf{J}_{13}^2)$ proves (\E{4}) that $|E_H=-6\rangle_{J=0,k=0}$ has $\langle\hat{M}_{C_4}\rangle = \tfrac{1}{9}$ and vanishing diagonal jump element ($\langle -6|L_{b,q}|-6\rangle = 0$ by Wigner--Eckart), while $|E_H=-5\rangle_{J=1,k=\pi}$ has $\langle\hat{M}_{C_4}\rangle = \tfrac{1}{3}$ (and $|E_H=-3\rangle$ sits at $k=\pm\pi/2$), locking $|\omega_{\mathrm{coh}}(\pi;r)|\to 1\cdot r$, $|\omega_{\mathrm{coh}}(\pi/2;r)|\to 3\cdot r$, and $\Gamma_{\mathrm{coh}}(\pi; r\to\infty) = \tfrac{1}{2}(\tfrac{1}{9}+\tfrac{1}{3}) = \mathbf{\tfrac{2}{9}}$.
+\item \textbf{Homogeneous \cert{(H-enh)} transmission vs.\ three-way $N=6$ midpoint T-junction opacity:} Across rising homogeneous NESS drive $r\in[0.25, 30]$, launch-normalized transmission rises monotonically (\cert{(H-enh)}: $0.135355\to 0.700290$ on $N=5$; $0.041932\to 0.387579$ on $N=6$) via ballistic arrival speedup $t_{\mathrm{peak}}\propto 1/r$ at $>85\%$ bond headroom. Attaching a $z=3$ leaf at the midpoint $v=2$ of a 5-site $r=1$ spine ($N=6$) suppresses launch-normalized state transmission relative to the \textbf{matched 5-site $z=2$ spine} across three controlled layers: \textbf{$\tjuncGroundPct\%$} for $\gamma=0$ unitary $H_{XXX}$ ground-state T-branching, \textbf{$\tjuncPrepPct\%$} for $\gamma=0$ unitary transit through the pre-prepared $(\gamma=1,r=1)$ NESS state, and \textbf{$\tjuncActivePct\%$} ($\tjuncActiveZtwo\to\tjuncActiveZthree$ vs.\ the matched 5-site $z=2$ spine at $r=1$; $-72.34\%$ burden) under full active $\gamma=1,r=1$ \cert{cov3} clearing.
+\item \textbf{Background-subtracted \cert{U1-clock} audit:} At the $z=3$ midpoint junction, $93.9\%$ of raw spending $\tau_{\mathrm{mid}}^{\mathrm{EXC}} = \tjuncTauExc$ is idle background ticking $\tau_{\mathrm{mid}}^{\mathrm{BG}} = \tjuncTauBg$, leaving a smaller excess $\Delta\tau_{\mathrm{mid}} = \tjuncDeltaTau$ (vs.\ $+0.210000$ on the $z=2$ spine) at $t_{\mathrm{peak}} = 1.54$ (dimensionless $\gamma^{-1}$ units, $\gamma=1$; reduced from $1.76$ on the $z=2$ spine)---forbidding any naive refractive-slowdown claim from unsubtracted $\tau_{\mathrm{mid}}^{\mathrm{EXC}}$.
+\end{enumerate}

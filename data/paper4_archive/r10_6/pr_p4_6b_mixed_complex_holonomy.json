@@ -1,0 +1,341 @@
+{
+  "gate": "PR-P4-6B",
+  "closes_generativity_item": "Paper III Appendix C Entry #2 \u2014 adjudicates split-free cyclic K_rot vs alternating K_alt on mixed odd/even 2-complexes.",
+  "baseline_commit": {
+    "Rcf-Theory": "140869f",
+    "artifacts-": "8437bf7"
+  },
+  "residual_norm_rule": "All operator covariance and Jacobi residuals declare explicit fro norms; curvature invariants reported as exact Q-rationals in nHS.",
+  "adjudication_verdict": {
+    "canonical_mixed_complex_operator": "K_rot(C_L) = sum_{t=0}^{L-1} chi_{v_{t-1}, v_t, v_{t+1}}",
+    "structural_reasons_E4": [
+      "1. Partition-free well-definedness on all odd and even cycles L >= 3 (whereas K_alt does not exist on odd cycles and fragments C_5-C_5 (p=1) into multi-valued split orbits).",
+      "2. Exact 2-chain transformation law: K_rot is invariant (+1) under cyclic vertex relabeling and strictly odd (-1) under face orientation reversal on every L >= 3, whereas K_alt flips sign (-1) under 1-step cyclic shift and is EVEN (+1) under edge-fixing reflection.",
+      "3. Exact asymptotic agreement at large cycle lengths: M_rot(L_A, L_B; p) == M_alt(L_A, L_B; p) == 18 (p=0), 75/2 (p=2), and 83/2 (p >= 3) for L_A, L_B >= p + 4, differing only at p = 1 (29 - 4 delta_{L_A,4} - 4 delta_{L_B,4} vs 29 + 4 delta_{L_A,4} + 4 delta_{L_B,4}) and L = 3, 4, 5 finite-cycle interference."
+    ],
+    "scope_of_K_alt": "Retained as the exact bipartite sublattice curvature operator on purely even-cycle 2-skeletons (sealing Paper III \u00a73's integer/dyadic table)."
+  },
+  "part1_orientation_and_shift_covariance": {
+    "C_3": {
+      "K_rot_nHS_norm_squared": "16",
+      "K_rot_cyclic_shift_plus_fro_residual": 0.0,
+      "K_rot_orientation_reversal_minus_fro_residual": 0.0
+    },
+    "C_4": {
+      "K_rot_nHS_norm_squared": "64/9",
+      "K_rot_cyclic_shift_plus_fro_residual": 0.0,
+      "K_rot_orientation_reversal_minus_fro_residual": 0.0,
+      "K_alt_nHS_norm_squared": "64/9",
+      "K_alt_cyclic_shift_minus_fro_residual": 0.0,
+      "K_alt_edge01_reflection_PLUS_even_anomaly_fro_residual": 0.0,
+      "K_rot_edge01_reflection_MINUS_odd_fro_residual": 0.0
+    },
+    "C_5": {
+      "K_rot_nHS_norm_squared": "80/9",
+      "K_rot_cyclic_shift_plus_fro_residual": 0.0,
+      "K_rot_orientation_reversal_minus_fro_residual": 0.0
+    },
+    "C_6": {
+      "K_rot_nHS_norm_squared": "32/3",
+      "K_rot_cyclic_shift_plus_fro_residual": 0.0,
+      "K_rot_orientation_reversal_minus_fro_residual": 0.0,
+      "K_alt_nHS_norm_squared": "32/3",
+      "K_alt_cyclic_shift_minus_fro_residual": 0.0,
+      "K_alt_edge01_reflection_PLUS_even_anomaly_fro_residual": 0.0,
+      "K_rot_edge01_reflection_MINUS_odd_fro_residual": 0.0
+    }
+  },
+  "part2_mixed_2cell_exact_rationals": {
+    "C4_C5": {
+      "p=0": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "256/9",
+          "R_inv_sq": "9/20",
+          "R_inv_sq_float": 0.45,
+          "M": "18",
+          "M_float": 18.0
+        },
+        "hybrid_Kalt_Krot": {
+          "comm_nHS2": "256/9",
+          "R_inv_sq": "9/20",
+          "R_inv_sq_float": 0.45,
+          "M": "18",
+          "M_float": 18.0
+        }
+      },
+      "p=1": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "3200/81",
+          "R_inv_sq": "5/8",
+          "R_inv_sq_float": 0.625,
+          "M": "25",
+          "M_float": 25.0
+        },
+        "hybrid_Kalt_Krot": {
+          "comm_nHS2": "1408/27",
+          "R_inv_sq": "33/40",
+          "R_inv_sq_float": 0.825,
+          "M": "33",
+          "M_float": 33.0
+        }
+      },
+      "p=2": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "400/9",
+          "R_inv_sq": "45/64",
+          "R_inv_sq_float": 0.703125,
+          "M": "225/8",
+          "M_float": 28.125
+        },
+        "hybrid_Kalt_Krot": {
+          "comm_nHS2": "4432/81",
+          "R_inv_sq": "277/320",
+          "R_inv_sq_float": 0.865625,
+          "M": "277/8",
+          "M_float": 34.625
+        }
+      }
+    },
+    "C5_C5": {
+      "p=0": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "256/9",
+          "R_inv_sq": "9/25",
+          "R_inv_sq_float": 0.36,
+          "M": "18",
+          "M_float": 18.0
+        }
+      },
+      "p=1": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "3712/81",
+          "R_inv_sq": "29/50",
+          "R_inv_sq_float": 0.58,
+          "M": "29",
+          "M_float": 29.0
+        }
+      },
+      "p=2": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "4288/81",
+          "R_inv_sq": "67/100",
+          "R_inv_sq_float": 0.67,
+          "M": "67/2",
+          "M_float": 33.5
+        }
+      },
+      "p=3": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "3808/81",
+          "R_inv_sq": "119/200",
+          "R_inv_sq_float": 0.595,
+          "M": "119/4",
+          "M_float": 29.75
+        }
+      }
+    },
+    "C5_C6": {
+      "p=0": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "256/9",
+          "R_inv_sq": "3/10",
+          "R_inv_sq_float": 0.3,
+          "M": "18",
+          "M_float": 18.0
+        },
+        "hybrid_Krot_Kalt": {
+          "comm_nHS2": "256/9",
+          "R_inv_sq": "3/10",
+          "R_inv_sq_float": 0.3,
+          "M": "18",
+          "M_float": 18.0
+        }
+      },
+      "p=1": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "3712/81",
+          "R_inv_sq": "29/60",
+          "R_inv_sq_float": 0.483333333,
+          "M": "29",
+          "M_float": 29.0
+        },
+        "hybrid_Krot_Kalt": {
+          "comm_nHS2": "3712/81",
+          "R_inv_sq": "29/60",
+          "R_inv_sq_float": 0.483333333,
+          "M": "29",
+          "M_float": 29.0
+        }
+      },
+      "p=2": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "4544/81",
+          "R_inv_sq": "71/120",
+          "R_inv_sq_float": 0.591666667,
+          "M": "71/2",
+          "M_float": 35.5
+        },
+        "hybrid_Krot_Kalt": {
+          "comm_nHS2": "4544/81",
+          "R_inv_sq": "71/120",
+          "R_inv_sq_float": 0.591666667,
+          "M": "71/2",
+          "M_float": 35.5
+        }
+      },
+      "p=3": {
+        "canonical_Krot_Krot": {
+          "comm_nHS2": "4288/81",
+          "R_inv_sq": "67/120",
+          "R_inv_sq_float": 0.558333333,
+          "M": "67/2",
+          "M_float": 33.5
+        },
+        "hybrid_Krot_Kalt": {
+          "comm_nHS2": "6464/81",
+          "R_inv_sq": "101/120",
+          "R_inv_sq_float": 0.841666667,
+          "M": "101/2",
+          "M_float": 50.5
+        }
+      }
+    }
+  },
+  "part2_C5_C5_p1_100_split_fragmentation": {
+    "32/9_x_32/9": {
+      "33/32": 2,
+      "25/32": 2,
+      "17/32": 8,
+      "3/4": 4,
+      "9/32": 4,
+      "1/2": 5
+    },
+    "32/9_x_64/9": {
+      "25/32": 2,
+      "21/32": 2,
+      "41/64": 4,
+      "29/32": 2,
+      "13/32": 4,
+      "25/64": 4,
+      "17/32": 2,
+      "5/8": 2,
+      "1/2": 2,
+      "3/4": 1
+    },
+    "64/9_x_32/9": {
+      "25/32": 2,
+      "21/32": 2,
+      "13/32": 4,
+      "5/8": 2,
+      "41/64": 4,
+      "25/64": 4,
+      "1/2": 2,
+      "29/32": 2,
+      "17/32": 2,
+      "3/4": 1
+    },
+    "64/9_x_64/9": {
+      "19/32": 2,
+      "17/32": 2,
+      "33/64": 8,
+      "23/32": 4,
+      "57/128": 4,
+      "41/64": 4,
+      "29/32": 1
+    }
+  },
+  "part2_large_cycle_saturation_check": {
+    "p=0": {
+      "M_rot_8x8": "18",
+      "M_alt_8x8": "18"
+    },
+    "p=1": {
+      "M_rot_8x8": "29",
+      "M_alt_8x8": "29"
+    },
+    "p=2": {
+      "M_rot_8x8": "75/2",
+      "M_alt_8x8": "75/2"
+    },
+    "p=3": {
+      "M_rot_8x8": "83/2",
+      "M_alt_8x8": "83/2"
+    },
+    "p=4": {
+      "M_rot_8x8": "83/2",
+      "M_alt_8x8": "83/2"
+    }
+  },
+  "part3_three_face_C3_C4_C4_complexes": {
+    "wedge_5vertex_C3_C4_C4": {
+      "N": 5,
+      "faces_oriented_coherent": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          1,
+          4,
+          3
+        ]
+      ],
+      "jacobi_holonomy_fro_residual": 7.996072558960619e-14,
+      "pairwise_R_inv_sq_Krot": {
+        "F0_C3__F1_C4": "13/16",
+        "F0_C3__F2_C4": "13/16",
+        "F1_C4__F2_C4": "15/16"
+      },
+      "pairwise_R_inv_sq_hybrid_KrotC3_KaltC4": {
+        "F0_C3__F1_C4": "21/16",
+        "F0_C3__F2_C4": "21/16",
+        "F1_C4__F2_C4": "51/32"
+      },
+      "sum_individual_Krot_nHS2": "272/9",
+      "coherent_2chain_sum_Krot_nHS2": "80/3"
+    },
+    "prism_cap_6vertex_C3_C4_C4": {
+      "N": 6,
+      "faces_oriented_coherent": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          1,
+          4,
+          5
+        ]
+      ],
+      "jacobi_holonomy_fro_residual": 9.71287164825011e-14,
+      "pairwise_R_inv_sq_Krot": {
+        "F0_C3__F1_C4": "13/16",
+        "F0_C3__F2_C4": "13/16",
+        "F1_C4__F2_C4": "21/32"
+      },
+      "pairwise_R_inv_sq_hybrid_KrotC3_KaltC4": {
+        "F0_C3__F1_C4": "21/16",
+        "F0_C3__F2_C4": "21/16",
+        "F1_C4__F2_C4": "37/32"
+      },
+      "sum_individual_Krot_nHS2": "272/9",
+      "coherent_2chain_sum_Krot_nHS2": "272/9"
+    }
+  }
+}

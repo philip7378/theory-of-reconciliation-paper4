@@ -1,0 +1,121 @@
+{
+  "block": "P4-D1",
+  "prereg_sha256": "bf1a1f34525640ddfbe4a80ba2f588ceb362cede876f687fcd21c37f042be735",
+  "gate_D1_pass": true,
+  "exact_Q_proof": {
+    "exact_q_runtime_sec": 57.867,
+    "single_bond_H_eff_zero": true,
+    "exact_coefficients_Q": {
+      "i[P1^(2),P0^(2)]": "673/5184",
+      "i([P1^(1),P0^(2)]+[P1^(2),P0^(1)])": "275/46656",
+      "i[P1^(1),P0^(1)]": "125/46656"
+    },
+    "antisymmetric_reversal_exact": true,
+    "theta_odd_exact": true,
+    "norm2_H_bch_Q": "8095145/272097792",
+    "norm_H_bch_float": 0.17248439404357638,
+    "norm2_chi012_Q": "48",
+    "inner_chi_H_bch_Q": "-12025/11664",
+    "overlap_sq_chi012_Q": "28920125/38856696",
+    "overlap_chi012_float": -0.8627146005334908,
+    "K3_exit_norm2_Q": "15625/714256704",
+    "K3_exit_norm_float": 0.004677166714591743,
+    "K3_in_block_zero": true,
+    "K3_full_commutator_zero_on_all_16_basis_ops": true
+  },
+  "kossakowski_and_finite_tau": {
+    "D0_kossakowski_min": -3.4925236632750376e-15,
+    "D0_kossakowski_max": 5.0,
+    "C10_indefinite": true,
+    "C10_kossakowski_min": -0.7081381028319147,
+    "C10_kossakowski_max": 0.7081381028319151,
+    "C10_choi_herm_err": 1.7378243169561502e-16,
+    "finite_tau_audit": [
+      {
+        "tau": 0.05,
+        "n_neg_real_eigs": 0,
+        "min_real_eig": 0.9048374180359534,
+        "max_abs_arg_rad": 4.629033579758727e-15,
+        "principal_branch_clean": true,
+        "logm_expm_err": 1.4014528638521768e-13,
+        "H_eff_norm_F": 0.008624387953623023,
+        "H_eff_over_tau_H_bch": 1.0000195091788031,
+        "bch1_L_err_F": 0.0014542082339149768,
+        "kossakowski_min": -0.025863784033871788,
+        "kossakowski_max": 5.694870513909275,
+        "choi_herm_err": 3.5326902158209315e-12
+      },
+      {
+        "tau": 0.1,
+        "n_neg_real_eigs": 0,
+        "min_real_eig": 0.8187307530779746,
+        "max_abs_arg_rad": 1.677101338139867e-15,
+        "principal_branch_clean": true,
+        "logm_expm_err": 1.2329920840305247e-13,
+        "H_eff_norm_F": 0.01724978514872403,
+        "H_eff_over_tau_H_bch": 1.0000780212246945,
+        "bch1_L_err_F": 0.0058177222678362376,
+        "kossakowski_min": -0.05169199188202311,
+        "kossakowski_max": 5.696149328739431,
+        "choi_herm_err": 1.6726889698165816e-12
+      },
+      {
+        "tau": 0.2,
+        "n_neg_real_eigs": 0,
+        "min_real_eig": 0.6703200460356349,
+        "max_abs_arg_rad": 3.568863360416452e-15,
+        "principal_branch_clean": true,
+        "logm_expm_err": 1.223931083708375e-13,
+        "H_eff_norm_F": 0.03450763621492592,
+        "H_eff_over_tau_H_bch": 1.000311837087358,
+        "bch1_L_err_F": 0.023285107015817746,
+        "kossakowski_min": -0.10328386905014945,
+        "kossakowski_max": 5.701273701421691,
+        "choi_herm_err": 8.919710571922311e-13
+      },
+      {
+        "tau": 0.5,
+        "n_neg_real_eigs": 0,
+        "min_real_eig": 0.3678794411714357,
+        "max_abs_arg_rad": 1.9647879436513043e-15,
+        "principal_branch_clean": true,
+        "logm_expm_err": 8.854419318005849e-14,
+        "H_eff_norm_F": 0.08640934742981234,
+        "H_eff_over_tau_H_bch": 1.0019381510884044,
+        "bch1_L_err_F": 0.14615076174120564,
+        "kossakowski_min": -0.25829513885930944,
+        "kossakowski_max": 5.737557120211287,
+        "choi_herm_err": 3.633276229154975e-13
+      },
+      {
+        "tau": 1.0,
+        "n_neg_real_eigs": 0,
+        "min_real_eig": 0.1353352832366112,
+        "max_abs_arg_rad": 3.788860155207027e-15,
+        "principal_branch_clean": true,
+        "logm_expm_err": 7.719876271699578e-14,
+        "H_eff_norm_F": 0.17379502866717175,
+        "H_eff_over_tau_H_bch": 1.007598569313258,
+        "bch1_L_err_F": 0.5932593295729315,
+        "kossakowski_min": -0.5224003961851797,
+        "kossakowski_max": 5.873265645633904,
+        "choi_herm_err": 2.9951408016368975e-13
+      },
+      {
+        "tau": 2.0,
+        "n_neg_real_eigs": 0,
+        "min_real_eig": 0.01831563888873399,
+        "max_abs_arg_rad": 6.579076253019132e-14,
+        "principal_branch_clean": true,
+        "logm_expm_err": 5.439248603935845e-14,
+        "H_eff_norm_F": 0.3546231188151906,
+        "H_eff_over_tau_H_bch": 1.0279860992108043,
+        "bch1_L_err_F": 2.4996377566981334,
+        "kossakowski_min": -1.1086734544492176,
+        "kossakowski_max": 6.517955115729536,
+        "choi_herm_err": 3.8254849460514765e-13
+      }
+    ],
+    "all_principal_branch_clean": true
+  }
+}

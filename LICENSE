@@ -1,0 +1,28 @@
+Dual License — The Theory of Reconciliation (Part I, Paper III)
+Copyright (c) 2026 Philip D. Efiong (ORCID: 0009-0001-8613-7969)
+
+This repository uses a dual license standard for open-science mathematical
+physics publications:
+
+1. Manuscripts, Companion Proof Note, Documentation, and Certified Data (CC-BY-4.0)
+   All manuscript text and LaTeX source files (`manuscript/`, `companion/`),
+   compiled PDFs (`manuscript/paper3.pdf`, `companion/paper3_ext_proofs.pdf`),
+   Markdown governance and pre-registration records (`*.md`), and certified
+   JSON datasets (`data/`) are licensed under the Creative Commons Attribution
+   4.0 International License (SPDX-License-Identifier: CC-BY-4.0).
+
+   See `LICENSE-CC-BY-4.0` or:
+   https://creativecommons.org/licenses/by/4.0/legalcode
+
+2. Verification and Analysis Software (MIT)
+   All Python source code and notebooks (`verify_all.py`, `proofs/*.py`,
+   `proofs/colab_runner/*`) are licensed under the MIT License
+   (SPDX-License-Identifier: MIT).
+
+   See `LICENSE-MIT`.
+
+When citing this work, please credit:
+  Philip D. Efiong (2026). The Theory of Reconciliation — Part I: Algebraic
+  Reconciliation, Paper III: Energy Bookkeeping, Curvature Quantization, and
+  the Z2 Drive-Parity Theorem (Revision v2.1) & Companion Proof Note (PR-P3-EXT).
+  DOI: https://doi.org/10.5281/zenodo.25290741

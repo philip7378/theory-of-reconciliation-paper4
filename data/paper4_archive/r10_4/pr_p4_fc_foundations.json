@@ -1,0 +1,138 @@
+{
+  "artifact": "r10.4_conditional_foundations_FC1_FC2_FC2b",
+  "evidence_grade": "E4_conditional_input_relocation (declared inputs explicit; sealed Papers I-III untouched)",
+  "FC1_disagreement_closure": {
+    "declared_inputs": [
+      "complex_star_scalars_C",
+      "binary_pole_rank2_axes_anticommutator_delta_ab",
+      "DC1_nontrivial_disagreement",
+      "DC2_internal_disagreement_closure_D_in_JD"
+    ],
+    "associative_split_XY_minus_XoY_plus_iD_fro_err": 5.382005793715205e-16,
+    "hermitian_disagreement_fro_err": 0.0,
+    "universal_clifford_D1_to_D8": {
+      "D=1": {
+        "embed_dim": 2,
+        "gram_id_fro_err": 0.0,
+        "disagreement_nonzero": false
+      },
+      "D=2_universal_Cl_2": {
+        "embed_dim": 2,
+        "gram_id_fro_err": 0.0,
+        "d12_rel_orth_dist_to_J_D": 1.0
+      },
+      "D=3_universal_Cl_3": {
+        "embed_dim": 4,
+        "gram_id_fro_err": 0.0,
+        "d12_rel_orth_dist_to_J_D": 1.0
+      },
+      "D=4_universal_Cl_4": {
+        "embed_dim": 4,
+        "gram_id_fro_err": 0.0,
+        "d12_rel_orth_dist_to_J_D": 1.0
+      },
+      "D=5_universal_Cl_5": {
+        "embed_dim": 8,
+        "gram_id_fro_err": 0.0,
+        "d12_rel_orth_dist_to_J_D": 1.0
+      },
+      "D=6_universal_Cl_6": {
+        "embed_dim": 8,
+        "gram_id_fro_err": 0.0,
+        "d12_rel_orth_dist_to_J_D": 1.0
+      },
+      "D=7_universal_Cl_7": {
+        "embed_dim": 16,
+        "gram_id_fro_err": 0.0,
+        "d12_rel_orth_dist_to_J_D": 1.0
+      },
+      "D=8_universal_Cl_8": {
+        "embed_dim": 16,
+        "gram_id_fro_err": 0.0,
+        "d12_rel_orth_dist_to_J_D": 1.0
+      }
+    },
+    "D3_simple_M2C_handedness_quotients": {
+      "chi=+1": {
+        "max_disagreement_closure_fro_residual": 0.0,
+        "volume_element_omega_fro_residual": 0.0
+      },
+      "chi=-1": {
+        "max_disagreement_closure_fro_residual": 0.0,
+        "volume_element_omega_fro_residual": 0.0
+      }
+    },
+    "H3C_degree3_rank2_violation_fro": 0.816496581
+  },
+  "FC2_pure_frame_invariance_singlet_equivalence": {
+    "declared_inputs": [
+      "global_purity_SvN_eq_0",
+      "SU2_frame_invariance_F_frame_eq_0"
+    ],
+    "variance_identity_max_abs_err": 7.105427357601002e-15,
+    "spin_scan_N1_N2_N3": {
+      "S=0.5": {
+        "N1_min_F_frame_exact": 1.0,
+        "N2_counterpart_singlet_F_frame": 0.0,
+        "N3_singlet_dim": 0
+      },
+      "S=1.0": {
+        "N1_min_F_frame_exact": 2.0,
+        "N2_counterpart_singlet_F_frame": 2.075128967269143e-35,
+        "N3_singlet_dim": 1
+      },
+      "S=1.5": {
+        "N1_min_F_frame_exact": 3.0,
+        "N2_counterpart_singlet_F_frame": 0.0,
+        "N3_singlet_dim": 0
+      },
+      "S=2.0": {
+        "N1_min_F_frame_exact": 4.0,
+        "N2_counterpart_singlet_F_frame": 1.120656578372106e-33,
+        "N3_singlet_dim": 1
+      }
+    },
+    "purity_load_bearing_witness_I9_over_9": {
+      "F_frame": 0.0,
+      "M_bond": 0.555555555556,
+      "M_bond_exact": "5/9"
+    }
+  },
+  "FC2b_finite_N_counterpart_capacity_and_static_boundary": {
+    "static_zero_alone_does_not_force_infinity_Var_H_XXX_on_J0_kernel": {
+      "N=2": 0.0,
+      "N=3": 0.0,
+      "N=4": 1.061224489796,
+      "N=5": 0.36
+    },
+    "riordan_singlet_dimensions_N1_to_N10": {
+      "N=1": 0,
+      "N=2": 1,
+      "N=3": 1,
+      "N=4": 3,
+      "N=5": 6,
+      "N=6": 15,
+      "N=7": 36,
+      "N=8": 91,
+      "N=9": 232,
+      "N=10": 603
+    },
+    "max_balanced_counterpart_spin_floor_N_over_2": {
+      "N=1": 0,
+      "N=2": 1,
+      "N=3": 1,
+      "N=4": 2,
+      "N=5": 2,
+      "N=6": 3,
+      "N=7": 3,
+      "N=8": 4,
+      "N=9": 4,
+      "N=10": 5
+    },
+    "fenced_open_items": [
+      "O-6_completed_infinite_Hilbert_space_kernel_obstruction",
+      "O-0a_lambda_N_to_lambda_inf_asymptotic_gap_E2_open",
+      "O-0_Level1_Hamiltonian_beta_M_parameter"
+    ]
+  }
+}

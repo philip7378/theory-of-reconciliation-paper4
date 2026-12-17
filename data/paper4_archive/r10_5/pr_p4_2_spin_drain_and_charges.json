@@ -1,0 +1,427 @@
+{
+  "gate": "PR-P4-2",
+  "baseline_commit": {
+    "Rcf-Theory": "1c04d64",
+    "artifacts-": "771429f"
+  },
+  "residual_norm_rule": "All operator residuals report explicit raw max_abs, three_comp_fro, and scale-normalized rel_max_abs / rel_three_comp_fro (< 1e-14).",
+  "e0_fence": "U(1) gauge charge and Standard Model gauge multiplets remain strictly fenced at E0.",
+  "part1_universal_and_weighted_graph_spin_drain_and_Qtop": {
+    "chain_N3": {
+      "N": 3,
+      "hilbert_dim": 27,
+      "degree_sequence": [
+        1,
+        2,
+        1
+      ],
+      "Q_top_valence_excess": 0,
+      "dim_ker_M_G": 4,
+      "lambda_0_static_floor": 0.0,
+      "floor_multiplicity": 4,
+      "unit_rate_lemma_raw_max_abs_residual": 2.220446049250313e-15,
+      "unit_rate_lemma_rel_max_abs_residual": 1.1102230246251554e-15,
+      "unit_rate_lemma_raw_three_comp_fro_residual": 7.539210409338036e-15,
+      "unit_rate_lemma_rel_three_comp_fro_residual": 9.442473387858979e-16,
+      "Ddag_Sz_fro_norm": 4.609772,
+      "Ddag_Stot_three_comp_fro_norm": 7.98436,
+      "weighted_lemma_rates_gamma": [
+        1.17,
+        1.34
+      ],
+      "weighted_lemma_raw_max_abs_residual": 3.1086244689504383e-15,
+      "weighted_lemma_rel_three_comp_fro_residual": 9.694858052600883e-16,
+      "Ddag_gamma_Stot_three_comp_fro_norm": 10.029831
+    },
+    "chain_N4": {
+      "N": 4,
+      "hilbert_dim": 81,
+      "degree_sequence": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "Q_top_valence_excess": 0,
+      "dim_ker_M_G": 4,
+      "lambda_0_static_floor": 0.0,
+      "floor_multiplicity": 4,
+      "unit_rate_lemma_raw_max_abs_residual": 5.329070518200751e-15,
+      "unit_rate_lemma_rel_max_abs_residual": 1.7763568394002473e-15,
+      "unit_rate_lemma_raw_three_comp_fro_residual": 2.2026505545869725e-14,
+      "unit_rate_lemma_rel_three_comp_fro_residual": 1.241052991926204e-15,
+      "Ddag_Sz_fro_norm": 10.246951,
+      "Ddag_Stot_three_comp_fro_norm": 17.748239,
+      "weighted_lemma_rates_gamma": [
+        1.17,
+        1.34,
+        1.51
+      ],
+      "weighted_lemma_raw_max_abs_residual": 7.105427357601002e-15,
+      "weighted_lemma_rel_three_comp_fro_residual": 1.2508755408683386e-15,
+      "Ddag_gamma_Stot_three_comp_fro_norm": 23.864524
+    },
+    "chain_N5": {
+      "N": 5,
+      "hilbert_dim": 243,
+      "degree_sequence": [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      "Q_top_valence_excess": 0,
+      "dim_ker_M_G": 4,
+      "lambda_0_static_floor": 0.0,
+      "floor_multiplicity": 4,
+      "unit_rate_lemma_raw_max_abs_residual": 8.881784197001252e-15,
+      "unit_rate_lemma_rel_max_abs_residual": 2.2204460492503083e-15,
+      "unit_rate_lemma_raw_three_comp_fro_residual": 5.641233863006903e-14,
+      "unit_rate_lemma_rel_three_comp_fro_residual": 1.5549087665638133e-15,
+      "Ddag_Sz_fro_norm": 20.94636,
+      "Ddag_Stot_three_comp_fro_norm": 36.28016,
+      "weighted_lemma_rates_gamma": [
+        1.17,
+        1.34,
+        1.51,
+        1.68
+      ],
+      "weighted_lemma_raw_max_abs_residual": 1.2434497875801753e-14,
+      "weighted_lemma_rel_three_comp_fro_residual": 1.5415489857016493e-15,
+      "Ddag_gamma_Stot_three_comp_fro_norm": 52.040057
+    },
+    "ring_C4": {
+      "N": 4,
+      "hilbert_dim": 81,
+      "degree_sequence": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "Q_top_valence_excess": 0,
+      "dim_ker_M_G": 1,
+      "lambda_0_static_floor": 0.0,
+      "floor_multiplicity": 1,
+      "unit_rate_lemma_raw_max_abs_residual": 7.105427357601002e-15,
+      "unit_rate_lemma_rel_max_abs_residual": 1.7763568394002473e-15,
+      "unit_rate_lemma_raw_three_comp_fro_residual": 3.8688083300563807e-14,
+      "unit_rate_lemma_rel_three_comp_fro_residual": 1.7389000293471041e-15,
+      "Ddag_Sz_fro_norm": 12.845233,
+      "Ddag_Stot_three_comp_fro_norm": 22.248595,
+      "weighted_lemma_rates_gamma": [
+        1.17,
+        1.34,
+        1.51,
+        1.68
+      ],
+      "weighted_lemma_raw_max_abs_residual": 8.881784197001252e-15,
+      "weighted_lemma_rel_three_comp_fro_residual": 1.8578444583883227e-15,
+      "Ddag_gamma_Stot_three_comp_fro_norm": 31.832177
+    },
+    "ring_C5": {
+      "N": 5,
+      "hilbert_dim": 243,
+      "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "Q_top_valence_excess": 0,
+      "dim_ker_M_G": 1,
+      "lambda_0_static_floor": 0.0,
+      "floor_multiplicity": 1,
+      "unit_rate_lemma_raw_max_abs_residual": 1.0658141036401503e-14,
+      "unit_rate_lemma_rel_max_abs_residual": 2.131628207280296e-15,
+      "unit_rate_lemma_raw_three_comp_fro_residual": 8.619868559670209e-14,
+      "unit_rate_lemma_rel_three_comp_fro_residual": 2.000702018018142e-15,
+      "Ddag_Sz_fro_norm": 24.874686,
+      "Ddag_Stot_three_comp_fro_norm": 43.08422,
+      "weighted_lemma_rates_gamma": [
+        1.17,
+        1.34,
+        1.51,
+        1.68,
+        1.85
+      ],
+      "weighted_lemma_raw_max_abs_residual": 1.509903313490213e-14,
+      "weighted_lemma_rel_three_comp_fro_residual": 2.1299193347005064e-15,
+      "Ddag_gamma_Stot_three_comp_fro_norm": 65.505405
+    },
+    "star_K13_N4": {
+      "N": 4,
+      "hilbert_dim": 81,
+      "degree_sequence": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "Q_top_valence_excess": 1,
+      "dim_ker_M_G": 0,
+      "lambda_0_static_floor": 0.152872912,
+      "floor_multiplicity": 5,
+      "unit_rate_lemma_raw_max_abs_residual": 4.440892098500626e-15,
+      "unit_rate_lemma_rel_max_abs_residual": 1.4802973661668733e-15,
+      "unit_rate_lemma_raw_three_comp_fro_residual": 4.364887971014072e-14,
+      "unit_rate_lemma_rel_three_comp_fro_residual": 2.2653737845451906e-15,
+      "Ddag_Sz_fro_norm": 11.124298,
+      "Ddag_Stot_three_comp_fro_norm": 19.267849,
+      "weighted_lemma_rates_gamma": [
+        1.17,
+        1.34,
+        1.51
+      ],
+      "weighted_lemma_raw_max_abs_residual": 5.773159728050814e-15,
+      "weighted_lemma_rel_three_comp_fro_residual": 2.3728857316887384e-15,
+      "Ddag_gamma_Stot_three_comp_fro_norm": 25.862954
+    },
+    "dumbbell_N6": {
+      "N": 6,
+      "hilbert_dim": 729,
+      "degree_sequence": [
+        1,
+        1,
+        3,
+        3,
+        1,
+        1
+      ],
+      "Q_top_valence_excess": 2,
+      "dim_ker_M_G": 0,
+      "lambda_0_static_floor": 0.240819491,
+      "floor_multiplicity": 1,
+      "unit_rate_lemma_raw_max_abs_residual": 1.3322676295501878e-14,
+      "unit_rate_lemma_rel_max_abs_residual": 2.6645352591003686e-15,
+      "unit_rate_lemma_raw_three_comp_fro_residual": 1.9110336058957459e-13,
+      "unit_rate_lemma_rel_three_comp_fro_residual": 2.4518572595429554e-15,
+      "Ddag_Sz_fro_norm": 45.0,
+      "Ddag_Stot_three_comp_fro_norm": 77.942286,
+      "weighted_lemma_rates_gamma": [
+        1.17,
+        1.34,
+        1.51,
+        1.68,
+        1.85
+      ],
+      "weighted_lemma_raw_max_abs_residual": 1.9539925233402755e-14,
+      "weighted_lemma_rel_three_comp_fro_residual": 2.4442459160511585e-15,
+      "Ddag_gamma_Stot_three_comp_fro_norm": 118.683181
+    }
+  },
+  "part2_strong_commutant_vs_conserved_observable_kernel": {
+    "chain_N3": {
+      "strong_commutant_dim_r0_jumps_only": 1,
+      "gram_commutant_lambda2_r0": 0.48974831,
+      "strong_commutant_dim_r1_with_H": 1,
+      "gram_commutant_lambda2_r1": 0.54050421,
+      "conserved_observable_dim_ker_Ldag_r0": 16,
+      "conserved_observable_dim_ker_Ldag_r1_uniform_H": 1
+    },
+    "chain_N4": {
+      "strong_commutant_dim_r0_jumps_only": 1,
+      "gram_commutant_lambda2_r0": 0.5635656,
+      "strong_commutant_dim_r1_with_H": 1,
+      "gram_commutant_lambda2_r1": 0.62359139,
+      "conserved_observable_dim_ker_Ldag_r0": 16,
+      "conserved_observable_dim_ker_Ldag_r1_uniform_H": 1
+    },
+    "ring_C4": {
+      "strong_commutant_dim_r0_jumps_only": 1,
+      "gram_commutant_lambda2_r0": 0.83319688,
+      "strong_commutant_dim_r1_with_H": 1,
+      "gram_commutant_lambda2_r1": 0.89976694,
+      "conserved_observable_dim_ker_Ldag_r0": 1,
+      "conserved_observable_dim_ker_Ldag_r1_uniform_H": 1
+    },
+    "star_K13_N4": {
+      "strong_commutant_dim_r0_jumps_only": 1,
+      "gram_commutant_lambda2_r0": 0.58245337,
+      "strong_commutant_dim_r1_with_H": 1,
+      "gram_commutant_lambda2_r1": 0.65337631,
+      "conserved_observable_dim_ker_Ldag_r0": 1,
+      "conserved_observable_dim_ker_Ldag_r1_uniform_H": 1
+    }
+  },
+  "part3_realtime_spin_drain_trajectories": {
+    "chain_N4": {
+      "r=0.0": {
+        "times": [
+          0.0,
+          5.0,
+          10.0,
+          15.0,
+          20.0,
+          25.0
+        ],
+        "ferro_Sz4_trajectory": [
+          4.0,
+          0.97168678,
+          0.69522173,
+          0.65269902,
+          0.64620477,
+          0.64522051
+        ],
+        "mixed_Sz1_trajectory": [
+          1.0,
+          0.76516557,
+          0.71175558,
+          0.70268612,
+          0.70125156,
+          0.70103405
+        ]
+      },
+      "r=1.0": {
+        "times": [
+          0.0,
+          5.0,
+          10.0,
+          15.0,
+          20.0,
+          25.0
+        ],
+        "ferro_Sz4_trajectory": [
+          4.0,
+          0.72565716,
+          0.37764665,
+          0.25546925,
+          0.18372244,
+          0.13372136
+        ],
+        "mixed_Sz1_trajectory": [
+          1.0,
+          0.38118871,
+          0.23011839,
+          0.16205933,
+          0.11722269,
+          0.08549044
+        ]
+      }
+    },
+    "ring_C4": {
+      "r=0.0": {
+        "times": [
+          0.0,
+          5.0,
+          10.0,
+          15.0,
+          20.0,
+          25.0
+        ],
+        "ferro_Sz4_trajectory": [
+          4.0,
+          0.33568293,
+          0.05075962,
+          0.00882725,
+          0.00165855,
+          0.00032195
+        ],
+        "mixed_Sz1_trajectory": [
+          1.0,
+          0.06221899,
+          0.00902513,
+          0.00155404,
+          0.00029125,
+          5.65e-05
+        ]
+      },
+      "r=1.0": {
+        "times": [
+          0.0,
+          5.0,
+          10.0,
+          15.0,
+          20.0,
+          25.0
+        ],
+        "ferro_Sz4_trajectory": [
+          4.0,
+          0.27800325,
+          0.0445316,
+          0.00840316,
+          0.00166827,
+          0.00033632
+        ],
+        "mixed_Sz1_trajectory": [
+          1.0,
+          0.06638257,
+          0.01007285,
+          0.00184694,
+          0.00036308,
+          7.298e-05
+        ]
+      }
+    },
+    "star_K13_N4": {
+      "r=0.0": {
+        "times": [
+          0.0,
+          5.0,
+          10.0,
+          15.0,
+          20.0,
+          25.0
+        ],
+        "ferro_Sz4_trajectory": [
+          4.0,
+          0.99320034,
+          0.57195392,
+          0.34739341,
+          0.2112599,
+          0.12849787
+        ],
+        "mixed_Sz1_trajectory": [
+          1.0,
+          0.09874318,
+          0.05373154,
+          0.0294202,
+          0.01664166,
+          0.00967664
+        ]
+      },
+      "r=1.0": {
+        "times": [
+          0.0,
+          5.0,
+          10.0,
+          15.0,
+          20.0,
+          25.0
+        ],
+        "ferro_Sz4_trajectory": [
+          4.0,
+          0.91417233,
+          0.47327705,
+          0.26212687,
+          0.14590278,
+          0.08129693
+        ],
+        "mixed_Sz1_trajectory": [
+          1.0,
+          0.2071688,
+          0.10599609,
+          0.05726157,
+          0.03152612,
+          0.01748516
+        ]
+      }
+    }
+  },
+  "quantum_number_summary": {
+    "strong_symmetry_noether_generators": "NONE (dim A_strong = 1 at r = 0 and r = 1; gram_commutant_lambda2 is the 2nd eigenvalue of G_comm = sum_A ad_A^dag ad_A, NOT a Liouvillian gap)",
+    "conserved_observable_kernel_ker_Ldag": "dim ker L_{r=0}^dag = 16 on open chains (absorbing dark space K_N = 0 (+) 1, Frigerio 1978: NOT Evans-irreducible at r = 0 without a full-rank stationary state), collapsing via T-MISMATCH at r > 0 on N >= 4 chains to dim ker L_r^dag = 1; dim ker L_r^dag = 1 for all r >= 0 on rings (dim K_{C_N} = 1) and Q_top >= 1 frustrated graphs (No-Go VIII)",
+    "weak_superoperator_symmetries": [
+      "Global SU(2) spin rotations U_g(.)U_g^dag (Row F1a; Sz_tot drains to 0 outside K_G)",
+      "Graph automorphisms P_sigma(.)P_sigma^dag (crystal momentum K_cm on rings, reflection Pi)",
+      "Z_2 = Theta drive-parity L_{-r}(Theta(rho)) = Theta(L_r(rho))"
+    ],
+    "surviving_structural_invariants": [
+      "Topological graph valence excess Q_top(G) = sum_v max(0, deg(v) - 2) (No-Go VIII floor lambda_0 > 0)",
+      "Static r=0 open-chain dark-kernel census K_N = 0 (+) 1 (dim ker L_0^dag = 16; drains to 0 at r > 0 for N >= 4)",
+      "Profile-activated stationary T-odd chiral current flux Q_chi(rho*(r)) = O(r^{-1}) when reflection Pi is broken (PR-P4-7)"
+    ]
+  }
+}
