@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this manuscript, its companion proof note, its certified datasets, or its verification suite, please cite it using the metadata below."
 type: software
 title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity (Revision v2.1)"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-17"
-doi: "10.5281/zenodo.25328722"
+doi: "10.5281/zenodo.25370521"
 url: "https://github.com/philip7378/theory-of-reconciliation-paper4"
 repository-code: "https://github.com/philip7378/theory-of-reconciliation-paper4"
 license:
@@ -54,8 +54,8 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0001-8613-7969"
   year: 2026
   month: 12
-  doi: "10.5281/zenodo.25328722"
-  url: "https://doi.org/10.5281/zenodo.25328722"
+  doi: "10.5281/zenodo.25370521"
+  url: "https://doi.org/10.5281/zenodo.25370521"
 references:
   - type: article
     title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper I: The Algebra of Reconciliation"

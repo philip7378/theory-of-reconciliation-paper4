@@ -4,12 +4,14 @@
 
 **Author:** Philip D. Efiong  
 **ORCID:** [0009-0001-8613-7969](https://orcid.org/0009-0001-8613-7969)  
-**Zenodo Preprint DOI:** [10.5281/zenodo.25328722](https://doi.org/10.5281/zenodo.25328722)  
+**Zenodo Preprint DOI:** [10.5281/zenodo.25370521](https://doi.org/10.5281/zenodo.25370521)  
 **Series Continuity:**
 - Paper I: [10.5281/zenodo.24982546](https://doi.org/10.5281/zenodo.24982546) ([theory-of-reconciliation-paper1](https://github.com/philip7378/theory-of-reconciliation-paper1))
 - Paper II (Rev. v2.1 + `PR-G`): [10.5281/zenodo.25139844](https://doi.org/10.5281/zenodo.25139844) ([theory-of-reconciliation-paper2](https://github.com/philip7378/theory-of-reconciliation-paper2))
 - Paper III (Rev. v2.1 + `PR-P3-EXT`): [10.5281/zenodo.25290741](https://doi.org/10.5281/zenodo.25290741) ([theory-of-reconciliation-paper3](https://github.com/philip7378/theory-of-reconciliation-paper3))
-- **Paper IV (Rev. v2.1 + `PR-P4-EXT`):** [10.5281/zenodo.25328722](https://doi.org/10.5281/zenodo.25328722) *(this repository)*
+- **Paper IV (Rev. v2.1 + `PR-P4-EXT`):** [10.5281/zenodo.25370521](https://doi.org/10.5281/zenodo.25370521) *(this repository)*
+
+**Release note (v1.0.1):** restamps the final Zenodo-assigned DOI `10.5281/zenodo.25370521` (replacing the withdrawn reserved DOI `10.5281/zenodo.25328722` baked into `v1.0.0`) in the manuscript, companion note, metadata, and verifier banner. Scientific content, page counts (26 pp. / 8 pp.), macros (283/283), and all certified data are unchanged from `v1.0.0`.
 
 ---
 

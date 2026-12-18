@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-17",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "language": "eng",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -54,5 +54,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "Reserved DOI: 10.5281/zenodo.25328722. Continues Paper III (DOI 10.5281/zenodo.25290741) and cites Paper II (DOI 10.5281/zenodo.25139844) and Paper I (DOI 10.5281/zenodo.24982546). Dual license: CC-BY-4.0 (manuscripts, PDFs, documentation, certified JSON datasets) and MIT (Python verification software). Synced from private Part I archival repository Rcf-Theory (immutable Part I seal tag part1-v2.0-seal @ 1a0c7d3; Paper IV Zenodo sync tag part1-v2.1-paper4-zenodo @ 4f80a51)."
+  "notes": "Reserved DOI: 10.5281/zenodo.25370521. Continues Paper III (DOI 10.5281/zenodo.25290741) and cites Paper II (DOI 10.5281/zenodo.25139844) and Paper I (DOI 10.5281/zenodo.24982546). Dual license: CC-BY-4.0 (manuscripts, PDFs, documentation, certified JSON datasets) and MIT (Python verification software). Synced from private Part I archival repository Rcf-Theory (immutable Part I seal tag part1-v2.0-seal @ 1a0c7d3; Paper IV Zenodo sync tag part1-v2.1-paper4-zenodo @ 4f80a51)."
 }
