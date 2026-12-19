@@ -10,8 +10,9 @@
 - Paper II (Rev. v2.1 + `PR-G`): [10.5281/zenodo.25139844](https://doi.org/10.5281/zenodo.25139844) ([theory-of-reconciliation-paper2](https://github.com/philip7378/theory-of-reconciliation-paper2))
 - Paper III (Rev. v2.1 + `PR-P3-EXT`): [10.5281/zenodo.25290741](https://doi.org/10.5281/zenodo.25290741) ([theory-of-reconciliation-paper3](https://github.com/philip7378/theory-of-reconciliation-paper3))
 - **Paper IV (Rev. v2.1 + `PR-P4-EXT`):** [10.5281/zenodo.25370521](https://doi.org/10.5281/zenodo.25370521) *(this repository)*
+- Paper V (Rev. v2.1 + `PR-P5-EXT`): [10.5281/zenodo.25394331](https://doi.org/10.5281/zenodo.25394331) ([theory-of-reconciliation-paper5](https://github.com/philip7378/theory-of-reconciliation-paper5))
 
-**Release note (v1.0.1):** restamps the final Zenodo-assigned DOI `10.5281/zenodo.25370521` (replacing the withdrawn reserved DOI `10.5281/zenodo.25328722` baked into `v1.0.0`) in the manuscript, companion note, metadata, and verifier banner. Scientific content, page counts (26 pp. / 8 pp.), macros (283/283), and all certified data are unchanged from `v1.0.0`.
+**Release note (v1.0.2):** pre-upload polish updating Ref. `[5]` to the final Paper V (Rev. v2.1, 19 pp. + 11 pp. Companion Proof Note, DOI `10.5281/zenodo.25394331`), syncing Appendix A Table 12 Row 4 (`35/35 -> 37/37` to match `audit_paper4_manuscript.py`), and adding a one-clause pointer in §7.1 to the Abstract's §6.3 `PR-P4-EXT` summary. Scientific content, page counts (26 pp. / 8 pp.), macros (283/283), and all certified data are unchanged from `v1.0.0`/`v1.0.1` (`v1.0.1` restamped the final Zenodo DOI `10.5281/zenodo.25370521`).
 
 ---
 
