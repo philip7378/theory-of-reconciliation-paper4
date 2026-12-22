@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this manuscript, its companion proof note, its certified datasets, or its verification suite, please cite it using the metadata below."
 type: software
-title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity (Revision v2.1)"
-version: "1.0.2"
-date-released: "2026-12-19"
-doi: "10.5281/zenodo.25370521"
+title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity (Revision v2.2)"
+version: "1.1.0"
+date-released: "2026-12-21"
+doi: "10.5281/zenodo.25509674"
 url: "https://github.com/philip7378/theory-of-reconciliation-paper4"
 repository-code: "https://github.com/philip7378/theory-of-reconciliation-paper4"
 license:
@@ -27,24 +27,24 @@ keywords:
   - "silent-vacuum coupling"
   - "reproducible verification"
 abstract: >-
-  Paper IV (Revision v2.1) and PR-P4-EXT Companion Proof Note of The Theory of
-  Reconciliation (Part I: Algebraic Reconciliation). Establishes the discrete
-  excitation, current, defect, and substrate back-action layer across 11
-  pre-registered gates (Two-Channel Link Equation of State, Agreement-Shear Scar
-  Law, even-ring single-triplon gap and bound-state census, Universal and
-  Rate-Weighted Graph Spin-Drain Lemma, C5 dihedral chiral selection and O(1/r)
-  out-of-sample response, compact range-2 bulk screening, leaf-controlled and
-  continuous-GKSL two-defect sub-additivity, z=3 T-junction opacity, U5-discrete
-  3D K4 and TRI_7 cluster burden halos including exact Q^81 K4 NESS = 221/127,
-  and canonical split-free K_rot mixed-complex holonomy), together with the
-  pure-CPU PR-P4-EXT dossier: exact Q proof of the sequential H=0 BCH effective
+  Paper IV (Revision v2.2; synced with PART1_ERRATA.md) and PR-P4-EXT Companion
+  Proof Note of The Theory of Reconciliation (Part I: Algebraic Reconciliation).
+  Establishes the discrete excitation, current, defect, and substrate
+  back-action layer across 11 pre-registered gates and a 25-row claim register
+  (Two-Channel Link Equation of State, Agreement-Shear Scar Law, even-ring
+  single-triplon gap and bound-state census, Universal and Rate-Weighted Graph
+  Spin-Drain Lemma, C5 dihedral chiral selection and O(1/r) out-of-sample
+  response, compact range-2 bulk screening, leaf-controlled and continuous-GKSL
+  two-defect sub-additivity, z=3 T-junction opacity, U5-discrete 3D K4 and TRI_7
+  cluster burden halos including exact Q^81 K4 NESS = 221/127, and canonical
+  split-free K_rot mixed-complex holonomy), together with the pure-CPU
+  PR-P4-EXT dossier: exact Q proof of the sequential H=0 BCH effective
   Hamiltonian (86.3% chi_012 overlap, indefinite traceless-Choi Kossakowski
-  spectrum), basis-independent No-Go XIV (forbidding stationary scalar spin
-  chirality under any pure-H=0 schedule despite permanent occurrence-order
-  chirality) plus 6-graph Finite-Graph Overdamping Bound (Q_slow <= 0.2687 < 1),
-  the linear Silent-Vacuum Lemma (H_sand P_K = 0, Q_slow = 1.679 > 1 with zero
-  idle vacuum heating), and a transparent cross-paper errata note on Paper III
-  Companion Table 1 (5/3 -> 221/127 on K4).
+  spectrum under principal-branch logm), basis-independent No-Go XIV plus
+  6-graph Finite-Graph Overdamping Bound (Q_slow <= 0.2687 < 1), the linear
+  Silent-Vacuum Lemma (H_sand P_K = 0, oscillatory eigenmodes Q_slow = 1.679 > 1
+  with zero idle vacuum heating), and a transparent cross-paper errata note on
+  Paper III Companion Table 1 (5/3 -> 221/127 on K4, fixed in Paper III v2.2).
 preferred-citation:
   type: article
   title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity"
@@ -54,8 +54,8 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0001-8613-7969"
   year: 2026
   month: 12
-  doi: "10.5281/zenodo.25370521"
-  url: "https://doi.org/10.5281/zenodo.25370521"
+  doi: "10.5281/zenodo.25509674"
+  url: "https://doi.org/10.5281/zenodo.25509674"
 references:
   - type: article
     title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper I: The Algebra of Reconciliation"
@@ -75,8 +75,8 @@ references:
         orcid: "https://orcid.org/0009-0001-8613-7969"
     year: 2026
     month: 12
-    doi: "10.5281/zenodo.25139844"
-    url: "https://doi.org/10.5281/zenodo.25139844"
+    doi: "10.5281/zenodo.25509558"
+    url: "https://doi.org/10.5281/zenodo.25509558"
   - type: article
     title: "The Theory of Reconciliation — Part I: Algebraic Reconciliation, Paper III: Energy Bookkeeping, Curvature Quantization, and the Z2 Drive-Parity Theorem"
     authors:
@@ -85,5 +85,5 @@ references:
         orcid: "https://orcid.org/0009-0001-8613-7969"
     year: 2026
     month: 12
-    doi: "10.5281/zenodo.25290741"
-    url: "https://doi.org/10.5281/zenodo.25290741"
+    doi: "10.5281/zenodo.25509617"
+    url: "https://doi.org/10.5281/zenodo.25509617"

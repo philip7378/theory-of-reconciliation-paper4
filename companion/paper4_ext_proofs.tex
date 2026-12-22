@@ -19,7 +19,7 @@
   unicode=true,
   pdftitle={The Theory of Reconciliation (Part I, Paper IV Companion): PR-P4-EXT Drive-Free Dynamics, No-Go XIV, and Quiet-Vacuum Coupling},
   pdfauthor={Philip D. Efiong},
-  pdfsubject={Companion Proof Note to The Theory of Reconciliation, Part I: Algebraic Reconciliation, Paper IV (Revision v2.1)}
+  pdfsubject={Companion Proof Note to The Theory of Reconciliation, Part I: Algebraic Reconciliation, Paper IV (Revision v2.2)}
 ]{hyperref}
 \setlength{\emergencystretch}{2em}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
@@ -48,20 +48,20 @@
 \title{\bfseries Drive-Free Reconciliation Dynamics ($H \equiv 0$), No-Go~XIV,\\
 and Quiet-Vacuum Locally Triggered Coupling:\\[4pt]
 {\large Complete \texttt{PR-P4-EXT} Pure-CPU Verification Dossier and Cross-Paper Errata}\\[4pt]
-\normalsize\normalfont Companion Proof Note to \emph{The Theory of Reconciliation}, Part~I: \emph{Algebraic Reconciliation}, Paper~IV (Revision~v2.1)}
+\normalsize\normalfont Companion Proof Note to \emph{The Theory of Reconciliation}, Part~I: \emph{Algebraic Reconciliation}, Paper~IV (Revision~v2.2)}
 \author{Philip D. Efiong}
 \date{December 2026\\[4pt]
 {\small ORCID: \href{https://orcid.org/0009-0001-8613-7969}{\texttt{0009-0001-8613-7969}}
 \quad$\cdot$\quad
-DOI: \href{https://doi.org/10.5281/zenodo.25370521}{\texttt{10.5281/zenodo.25370521}}}}
+DOI: \href{https://doi.org/10.5281/zenodo.25509674}{\texttt{10.5281/zenodo.25509674}}}}
 \maketitle
 
 \begin{abstract}
 \noindent
-This standalone companion proof note records the complete symbolic derivations, basis-independent proofs, 6-graph spectroscopy tables, linear and nonlinear locally triggered coupling results, and cross-paper errata of Pre-Registration~\texttt{PR-P4-EXT} supporting Paper~IV (Revision~v2.1) of \emph{The Theory of Reconciliation} (Part~I: \emph{Algebraic Reconciliation}). All acceptance criteria and decision rules were SHA-256 locked prior to execution, leaving published Papers~I--III (DOIs~\texttt{10.5281/zenodo.24982546}, \texttt{10.5281/zenodo.25139844}, \texttt{10.5281/zenodo.25290741}) and immutable seal tag \texttt{part1-v2.0-seal} untouched. Three pure-CPU gates pass at machine precision ($10^{-16}$--$10^{-14}$):
-\textbf{(1) Block~\texttt{P4-D1} (\S\ref{sec:d1}, \E4{}/\E3{}):} exact symbolic $\mathbb{Q}$-arithmetic proves the 4-term Baker--Campbell--Hausdorff effective Hamiltonian $H_{\mathrm{bch}} := H_{\mathrm{eff}}(\tfrac{1}{2}[\mathcal{D}_1,\mathcal{D}_0])$ generated purely by causal ordering of two overlapping $H\equiv 0$ \texttt{cov3} bonds (zero symbolic residual; $\|H_{\mathrm{bch}}\|_F^2 = 8{,}095{,}145 / 272{,}097{,}792 \approx 0.029751$, $\|H_{\mathrm{bch}}\|_F \approx 0.172484$, exact $\chi_{012}$ overlap $-\sqrt{28{,}920{,}125 / 38{,}856{,}696} \approx -0.862715$), proves exact cancellation $[\mathcal{D}_1,\mathcal{D}_0](\mathcal{B}(K_3)) \equiv 0$, and certifies indefinite Hall--Cresser--Li--Andersson traceless-Choi Kossakowski spectra ($[-0.708138,+0.708138]$) and clean principal-branch \texttt{logm} across $\tau\in[0.05, 2.0]$;
+This standalone companion proof note records the complete symbolic derivations, basis-independent proofs, 6-graph spectroscopy tables, linear and nonlinear locally triggered coupling results, and cross-paper errata of Pre-Registration~\texttt{PR-P4-EXT} supporting Paper~IV (Revision~v2.2; post-audit synchronization with \texttt{PART1\_ERRATA.md}) of \emph{The Theory of Reconciliation} (Part~I: \emph{Algebraic Reconciliation}). All acceptance criteria and decision rules were SHA-256 locked prior to execution, leaving published Paper~I (\texttt{10.5281/zenodo.24982546}), all locked pre-registrations, all sealed JSON certificates, and immutable seal tag \texttt{part1-v2.0-seal} untouched. Three pure-CPU gates pass at machine precision ($10^{-16}$--$10^{-14}$):
+\textbf{(1) Block~\texttt{P4-D1} (\S\ref{sec:d1}, \E4{}/\E3{}):} exact symbolic $\mathbb{Q}$-arithmetic proves the 4-term Baker--Campbell--Hausdorff effective Hamiltonian $H_{\mathrm{bch}} := H_{\mathrm{eff}}(\tfrac{1}{2}[\mathcal{D}_1,\mathcal{D}_0])$ generated purely by causal ordering of two overlapping $H\equiv 0$ \texttt{cov3} bonds (zero symbolic residual; $\|H_{\mathrm{bch}}\|_F^2 = 8{,}095{,}145 / 272{,}097{,}792 \approx 0.029751$, $\|H_{\mathrm{bch}}\|_F \approx 0.172484$, exact $\chi_{012}$ overlap $-\sqrt{28{,}920{,}125 / 38{,}856{,}696} \approx -0.862715$), proves exact cancellation $[\mathcal{D}_1,\mathcal{D}_0](\mathcal{B}(K_3)) \equiv 0$, and certifies indefinite Hall--Cresser--Li--Andersson traceless-Choi Kossakowski spectra ($[-0.708138,+0.708138]$) for the BCH commutator and for the principal matrix logarithm across $\tau\in[0.05, 2.0]$;
 \textbf{(2) Block~\texttt{P4-D2} (\S\ref{sec:d2}, \E4{}/\E3{}):} basis-independent \textbf{No-Go~XIV} (\E4{}, extending Paper~II Companion's No-Gos~IX--XIII ledger) proves $\langle\chi_{ijk}\rangle_{\mathrm{NESS}} \equiv 0$ under every pure-$H\equiv 0$ \texttt{cov3} schedule and every $\Theta$-odd linear drive ($H_{\mathrm{curr}}$) despite permanently broken occurrence-order chirality ($\|\bar{\rho}_{\mathrm{fwd}}-\bar{\rho}_{\mathrm{rev}}\|_{\mathrm{HS}} = 0.0143$--$0.1008$), while 6-graph exact spectroscopy through \texttt{star\_N4+tail(2)} ($N=6, \dim 4{,}213$, exact dynamical $F=2.812750$) and \texttt{TRI\_7} ($N=7, \dim 30{,}537$) establishes the \E3{} \emph{Finite-Graph Overdamping Bound} $\max Q_{\mathrm{slow}} = 0.268722 < 1$; and
-\textbf{(3) Block~\texttt{P4-D3} (\S\ref{sec:d3}, \E4{}/\E3{}):} the linear \textbf{Silent-Vacuum Lemma} (\E4{}, $\|H_{\mathrm{sand}}P_{K_N}\|_F \le 3.16\times 10^{-15}$ on $P_3$--$P_5$) certifies strictly 3-site burden-sandwiched linear GKSL couplings ($r=1$) with $0.00\%$ idle vacuum heating that inject coherent Lie flux across all 3 tail bonds of \texttt{star\_N4+tail(3)} ($N=7$), lift outer tail ratios from $0.4092$ to $0.5967$ (native) and $0.7216$ (\texttt{XXX}), and cross into underdamped linear propagation ($N=5$ $Q_{\mathrm{slow}} = 1.6794 > 1$, vs.\ $Q_{\mathrm{slow}}=3.4424$ and sub-Poissonian $F=0.9355$ for core-only $\Hcurr$), separated strictly from the fenced nonlinear trigger $r_b = \alpha M_b(\rho^*)$ (\texttt{P4-D3b}, $16/16$ converged to $\le 5.02\times 10^{-14}$). Section~\ref{sec:errata} logs a transparent cross-paper errata note on Paper~III Companion Table~1 ($5/3 \to 221/127$ on $K_4$).
+\textbf{(3) Block~\texttt{P4-D3} (\S\ref{sec:d3}, \E4{}/\E3{}):} the linear \textbf{Silent-Vacuum Lemma} (\E4{}, $\|H_{\mathrm{sand}}P_{K_N}\|_F \le 3.16\times 10^{-15}$ on $P_3$--$P_5$) certifies strictly 3-site burden-sandwiched linear GKSL couplings ($r=1$) with $0.00\%$ idle vacuum heating that inject coherent Lie flux across all 3 tail bonds of \texttt{star\_N4+tail(3)} ($N=7$), lift outer tail ratios from $0.4092$ to $0.5967$ (native) and $0.7216$ (\texttt{XXX}), and cross into underdamped oscillatory eigenmodes ($N=5$ $Q_{\mathrm{slow}} = 1.6794 > 1$, vs.\ $Q_{\mathrm{slow}}=3.4424$ and sub-Poissonian $F=0.9355$ for core-only $\Hcurr$), separated strictly from the fenced nonlinear trigger $r_b = \alpha M_b(\rho^*)$ (\texttt{P4-D3b}, $16/16$ converged to $\le 5.02\times 10^{-14}$). Section~\ref{sec:errata} logs the cross-paper errata note on Paper~III~v2.1 Companion Table~1 ($5/3 \to 221/127$ on $K_4$, fixed in Paper~III~v2.2).
 \end{abstract}
 
 \tableofcontents
@@ -85,12 +85,12 @@ All mathematical hypotheses, graph edge lists, solver tolerances, and pass/fail 
   \item \texttt{data/pr\_p4\_ext\_d3\_results.json} (\texttt{GATE D3: PASS}):\\
   \texttt{\footnotesize 7e8925989e6c11cf107989f09e3bb2a9e6edc95c6175222b9cd61b1d3eab6430}
   \end{itemize}
-\item \textbf{Non-Modification Guarantee:} Published Paper~I (\texttt{10.5281/\allowbreak zenodo.24982546}), Paper~II (\texttt{10.5281/\allowbreak zenodo.25139844}), Paper~III (\texttt{10.5281/\allowbreak zenodo.25290741}), the frozen pre-registration \texttt{PREREGISTRATION\_\allowbreak PAPER4.md}, \texttt{Rcf-document @ 505d269}, \texttt{artifacts- @ d482627}, and all prior \texttt{Rcf-Theory} release tags remain 100\% untouched.
+\item \textbf{Non-Modification Guarantee:} Published Paper~I (\texttt{10.5281/\allowbreak zenodo.24982546}, \texttt{v1.0.0}), the frozen pre-registrations \texttt{PREREGISTRATION\_\allowbreak PAPER4.md} and \texttt{PreRegistration\_\allowbreak PR\_\allowbreak P4\_\allowbreak EXT.md}, all sealed JSON archives, \texttt{Rcf-document @ 505d269}, \texttt{artifacts- @ d482627}, and all prior \texttt{Rcf-Theory} release tags remain 100\% untouched.
 \end{itemize}
 
 \paragraph{Binding Series Bridges (\cert{r8.5} Metric Split, Vocabulary Bridge~A9, \& ``The Past Is Not a Location'').}
 Synchronizing with Paper~II~\S5.2--\S5.3 \cite{PaperII}, Paper~III~\S1.6 \cite{PaperIII}, and Paper~IV~\S1.2 \cite{PaperIV}:
-(i)~$g_{\mathrm{cov}}$ designates the internal single-site covariance metric ($L_* \approx 0.993848$), whereas $S = D\Gamma D$ ($D_{\mathrm{scale}} = 2.383511$) designates \emph{the Spatial Scaling Metric};
+(i)~$g_{\mathrm{cov}}$ designates the internal single-site covariance metric (uniformly coercive on $\mathcal{M}_{\mathrm{full}}$, candidate global infimum $L_* \approx 0.993848$), whereas $S = D\Gamma D$ ($D_{\mathrm{scale}} = 2.383511$) designates \emph{the Spatial Scaling Metric};
 (ii)~burden $\Mhat_G = \sum_b P_b^{(2)}$ is strictly a link-disagreement measure and per-bond budget balance ($M_b = W_b + J_b$), never a fluid; $K_G = \ker\Mhat_G$ is the zero-burden configuration set (structurally blocked on $z\ge 3$ graphs, never ``emptied'' as a spatial container); and
 (iii)~``the past'' is a completed irreversible occurrence ordering, never a stored spatial location (Paper~III~\S1.6).
 
@@ -114,7 +114,7 @@ matching the exact formula to $|\Delta F| = 2.22\times 10^{-16}$ and matching in
 \label{sec:d1}
 % =========================================================================
 
-On a 3-site two-bond segment $P_3 = (0,1,2)$ with bonds $b=0:(0,1)$ and $b=1:(1,2)$ ($\dim\mathcal{H} = 27$), each single-bond \texttt{cov3} generator $\mathcal{D}_b(\rho) = \sum_q L_{b,q}\rho L_{b,q}^\dagger - \tfrac{1}{2}\{P_b^{(2)},\rho\}$ has strictly zero canonical GKS coherent part ($H_{\mathrm{eff}}(\mathcal{D}_b) \equiv 0$). Following Hall, Cresser, Li, and Andersson~\cite{Hall2014}, any trace-preserving Hermiticity-preserving superoperator $\mathcal{L}$ on $\mathbb{C}^{d\times d}$ admits a unique traceless canonical effective Hamiltonian $H_{\mathrm{eff}}(\mathcal{L})$ and traceless-Choi Kossakowski projection $K_{\mathrm{traceless}}(\mathcal{L})$:
+On a 3-site two-bond segment $P_3 = (0,1,2)$ with bonds $b=0:(0,1)$ and $b=1:(1,2)$ ($\dim\mathcal{H} = 27$), each single-bond \texttt{cov3} generator $\mathcal{D}_b(\rho) = \sum_q L_{b,q}\rho L_{b,q}^\dagger - \tfrac{1}{2}\{P_b^{(2)},\rho\}$ has strictly zero canonical GKS coherent part ($H_{\mathrm{eff}}(\mathcal{D}_b) \equiv 0$). Following Hall, Cresser, Li, and Andersson~\cite{Hall2014} and Hayden and Sorce~\cite{HaydenSorce2022}, any trace-preserving Hermiticity-preserving superoperator $\mathcal{L}$ on $\mathbb{C}^{d\times d}$ admits a unique traceless canonical effective Hamiltonian $H_{\mathrm{eff}}(\mathcal{L})$ and traceless-Choi Kossakowski projection $K_{\mathrm{traceless}}(\mathcal{L})$:
 \begin{align}
 \label{eq:gks-canon}
 Q(\mathcal{L}) &:= \frac{1}{d}\sum_{i,j=1}^d \mathcal{L}\bigl(|i\rangle\langle j|\bigr)\,|j\rangle\langle i|,
@@ -158,8 +158,8 @@ while with $\chi_{012} := \mathbf{S}_0 \cdot (\mathbf{S}_1 \times \mathbf{S}_2)$
 \end{enumerate}
 \end{theorem}
 
-\begin{remark}[Indefinite Kossakowski Spectrum \& Finite-$\tau$ Principal Branch]
-Whereas a single bond $\mathcal{D}_0$ is strictly GKSL ($K_{\mathrm{traceless}}(\mathcal{D}_0) \in [-3.49\times 10^{-15},\, 5.0]$), the BCH commutator $\mathcal{C}_{10}$ has symmetric indefinite traceless-Choi spectrum $[-0.708138, +0.708138]$ (Choi Hermiticity error $1.74\times 10^{-16}$). Table~\ref{tab:d1-tau} certifies the exact finite-step effective generator $\mathcal{L}_{\mathrm{eff}}(\tau) := \tfrac{1}{\tau}\ln(e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0})$ across $\tau\in[0.05, 2.0]$: all 729 eigenvalues of $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$ remain strictly positive real (zero branch-cut ambiguity), $\|H_{\mathrm{eff}}(\tau)\|_F = \tau\|H_{\mathrm{bch}}\|_F + O(\tau^3)$, and $\lambda_{\min}(K_{\mathrm{traceless}}) < 0$ for every $\tau > 0$ (confirming $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$ is a CP map that is not divisible into a single time-independent Markovian Lindbladian).
+\begin{remark}[Indefinite Kossakowski Spectrum \& Finite-$\tau$ Principal-Branch Scope (\texttt{T2-9})]
+Whereas a single bond $\mathcal{D}_0$ is strictly GKSL ($K_{\mathrm{traceless}}(\mathcal{D}_0) \in [-3.49\times 10^{-15},\, 5.0]$), the BCH commutator $\mathcal{C}_{10}$ has symmetric indefinite traceless-Choi spectrum $[-0.708138, +0.708138]$ (Choi Hermiticity error $1.74\times 10^{-16}$). Table~\ref{tab:d1-tau} certifies the finite-step \emph{principal matrix logarithm} $\mathcal{L}_{\mathrm{eff}}(\tau) := \tfrac{1}{\tau}\ln_{\mathrm{prin}}(e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0})$ across $\tau\in[0.05, 2.0]$: all 729 eigenvalues of $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$ remain strictly positive real (zero principal-branch cut ambiguity), $\|H_{\mathrm{eff}}(\tau)\|_F = \tau\|H_{\mathrm{bch}}\|_F + O(\tau^3)$, and $\lambda_{\min}(K_{\mathrm{traceless}}(\mathcal{L}_{\mathrm{eff}}(\tau))) < 0$ for every tested $\tau > 0$. \textbf{Scope fence:} the negative-Choi check certifies strictly that the \emph{principal} matrix logarithm is not GKSL at the tested $\tau$ values; because degenerate positive eigenvalues can in principle admit non-principal complex-conjugate logarithm branches~\cite{Wolf2008}, \texttt{logm} alone does not rule out all hypothetical non-principal branches, and the two-stage composition $e^{\tau\mathcal{D}_1}e^{\tau\mathcal{D}_0}$ is time-dependent CP-divisible by construction (each factor being a valid GKSL semigroup).
 \end{remark}
 
 \begin{table}[htbp]
@@ -387,10 +387,10 @@ Explicitly fenced \emph{outside} linear GKSL convexity, we test the state-depend
 \label{sec:errata}
 % =========================================================================
 
-\paragraph{Cross-Paper Errata Note on Paper~III Companion Proof Note Table~1 \cite{PaperIII}.}
-Without modifying the published Paper~III Zenodo record (\texttt{10.5281/zenodo.25290741}, per No-Retrofit discipline), we record one table misprint caught during independent clean-room verification:
+\paragraph{Cross-Paper Errata Note on Paper~III~v2.1 Companion Proof Note Table~1 \cite{PaperIII} (\texttt{PART1\_ERRATA.md} \cert{T1-7}).}
+Recording the table misprint originally caught in Paper~III Revision~v2.1 (subsequently fixed in Paper~III Revision~v2.2 and logged in \texttt{PART1\_ERRATA.md} without retrofitting archived v2.1 releases):
 \begin{itemize}[leftmargin=1.5em,nosep]
-\item In Paper~III Companion Proof Note (\texttt{paper3\_ext\_proofs.pdf}) Table~1, the $K_4$ Casimir-freeze row ($H\equiv 0$, $H_{\mathrm{XXX}}$, $\Hland$, $\Hcurr$) printed $\bar{M} = 1.666667 = \tfrac{5}{3}$, which is the \emph{static ground-state floor} $\lambda_{\min}(\Mhat_{K_4}) = \tfrac{5}{3}$ rather than the exact pure-\texttt{cov3} stationary NESS burden.
+\item In Paper~III~v2.1 Companion Proof Note (\texttt{paper3\_ext\_proofs.pdf}) Table~1, the $K_4$ Casimir-freeze row ($H\equiv 0$, $H_{\mathrm{XXX}}$, $\Hland$, $\Hcurr$) printed $\bar{M} = 1.666667 = \tfrac{5}{3}$, which is the \emph{static ground-state floor} $\lambda_{\min}(\Mhat_{K_4}) = \tfrac{5}{3}$ rather than the exact pure-\texttt{cov3} stationary NESS burden.
 \item The exact pure-\texttt{cov3} NESS burden on $K_4$ is $\bar{M}_{\mathrm{NESS}}(K_4; r=0) = \tfrac{221}{127} = 1.740157480315$, proved symbolically over $\mathbb{Q}^{81}$ in Paper~IV~\S6.1 \cite{PaperIV} and re-certified in Block~\texttt{P4-D2} to $|\Delta| = 2.22\times 10^{-15}$ (with inline dynamical jump-counting Eq.~\eqref{eq:fano-def} $F = 1.048924$).
 \item The Casimir-bypass row on $K_4$ under $\Lamloc$ ($r=1$) in Paper~III Companion Table~1 is unaffected and re-verified here to machine precision: $\bar{M} = 1.877536$, $J = 0.193240$, dynamical $F = 1.012282$, and $\max|\langle\chi_{ijk}\rangle| = 0.183312$.
 \end{itemize}
@@ -400,22 +400,28 @@ Running \texttt{python3 verify\_all.py} inside a fresh isolated clone of \href{h
 (1)~Paper~IV's core \E4{} algebraic identities (Two-Channel Link EoS, Agreement-Shear Scar Law, Universal Spin-Drain Lemma, exact $\mathbb{Q}^{81}$ bare $K_4$ NESS $= 221/127$, \texttt{star\_z3\_N4} $r=0$), all 15 archival Paper~IV JSON certificates, and 283/283 \texttt{numbers.tex} macro sync; and
 (2)~all \texttt{PR-P4-EXT} SHA-256 digests, live \texttt{P4-D1} BCH / Kossakowski / $K_3$ cancellation checks, live 2-state Fano validation ($2.22\times 10^{-16}$), live basis-independent No-Go~XIV and $K_4$ / $\Lamloc$ controls, live \texttt{star\_z3\_N4} sync/async($\infty$)/random spectroscopy, live Silent-Vacuum Lemma ($P_3$--$P_5$) and \texttt{star\_N4+tail(1)} linear \texttt{H\_sand} / \texttt{core\_H\_curr} checks, and complete residual/gate verification of all three certified JSONs (\texttt{exit 0}, 0-byte git diff). The complete pure-CPU generator scripts (\texttt{pr\_p4\_ext\_\{common,d1\_symbolic,d2\_spectroscopy,d3\_triggered\}.py}) are bundled in \texttt{proofs/full\_runs/} with zero hard-coded host paths.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{12}
 
 \bibitem{PaperI}
-P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~I: The Algebra of Reconciliation}, Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.24982546}{\texttt{10.5281/zenodo.24982546}}.
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~I: The Algebra of Reconciliation} (\texttt{v1.0.0} frozen with \texttt{PART1\_ERRATA.md}), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.24982546}{\texttt{10.5281/zenodo.24982546}}.
 
 \bibitem{PaperII}
-P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~II: Emergent 3D Link Space, Time, and the Scaling Metric} (Revision~v2.1 + \texttt{PR-G} Companion Proof Note), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25139844}{\texttt{10.5281/zenodo.25139844}}.
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~II: Emergent 3D Link Space, Time, and the Scaling Metric} (Revision~v2.2 + \texttt{PR-G} Companion Proof Note), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25509558}{\texttt{10.5281/zenodo.25509558}}.
 
 \bibitem{PaperIII}
-P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~III: Energy Bookkeeping, Curvature Quantization, and the $\mathbb{Z}_2$ Drive-Parity Theorem} (Revision~v2.1 + \texttt{PR-P3-EXT} Companion Proof Note), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25290741}{\texttt{10.5281/zenodo.25290741}}.
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~III: Energy Bookkeeping, Curvature Quantization, and the $\mathbb{Z}_2$ Drive-Parity Theorem} (Revision~v2.2 + \texttt{PR-P3-EXT} Companion Proof Note), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25509617}{\texttt{10.5281/zenodo.25509617}}.
 
 \bibitem{PaperIV}
-P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity} (Revision~v2.1), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25370521}{\texttt{10.5281/zenodo.25370521}}; public repository: \href{https://github.com/philip7378/theory-of-reconciliation-paper4}{\texttt{github.com/philip7378/theory-of-reconciliation-paper4}}.
+P.~D.~Efiong, \emph{The Theory of Reconciliation --- Part~I: Algebraic Reconciliation, Paper~IV: Excitations, Topological Defects, Chirality, and Burden Non-Additivity} (Revision~v2.2), Zenodo preprint (2026), DOI: \href{https://doi.org/10.5281/zenodo.25509674}{\texttt{10.5281/zenodo.25509674}}; public repository: \href{https://github.com/philip7378/theory-of-reconciliation-paper4}{\texttt{github.com/philip7378/theory-of-reconciliation-paper4}}.
 
 \bibitem{Hall2014}
 M.~J.~W.~Hall, J.~D.~Cresser, L.~Li, and E.~Andersson, ``Canonical form of master equations and characterization of non-Markovianity,'' \emph{Phys.\ Rev.\ A} \textbf{89}, 042120 (2014).
+
+\bibitem{HaydenSorce2022}
+P.~Hayden and J.~Sorce, ``A canonical Hamiltonian for open quantum systems,'' \emph{J.\ Phys.\ A: Math.\ Theor.} \textbf{55}, 225302 (2022).
+
+\bibitem{Wolf2008}
+M.~M.~Wolf, J.~Eisert, T.~S.~Cubitt, and J.~I.~Cirac, ``Assessing non-Markovian quantum dynamics,'' \emph{Phys.\ Rev.\ Lett.} \textbf{101}, 150402 (2008).
 
 \bibitem{Lindblad1976}
 G.~Lindblad, ``On the generators of quantum dynamical semigroups,'' \emph{Commun.\ Math.\ Phys.} \textbf{48}, 119--130 (1976).

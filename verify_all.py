@@ -36,8 +36,8 @@ SCRIPTS = [
 def main() -> None:
     t0 = time.time()
     print("=" * 88, flush=True)
-    print("THE THEORY OF RECONCILIATION — PART I, PAPER IV (REV. v2.1) + COMPANION PROOF NOTE", flush=True)
-    print("Standalone Offline Machine-Verification Suite | DOI: 10.5281/zenodo.25370521", flush=True)
+    print("THE THEORY OF RECONCILIATION — PART I, PAPER IV (REV. v2.2) + COMPANION PROOF NOTE", flush=True)
+    print("Standalone Offline Machine-Verification Suite | DOI: 10.5281/zenodo.25509674", flush=True)
     print("=" * 88, flush=True)
 
     for idx, rel, desc in SCRIPTS:
